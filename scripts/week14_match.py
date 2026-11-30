@@ -138,8 +138,10 @@ def main():
     cli.add_argument("--output", type=Path, default=ROOT / "week14" / "cache" / "matches")
     args = cli.parse_args()
     accepted, aliases, genera = wcvp_index(args.wcvp)
-    table1 = ROOT / "week14" / "osborne_table1_evidence.csv"
-    species, genus, unresolved = evidence_index([table1, *args.evidence], aliases)
+    sources = ROOT / "week14"
+    species, genus, unresolved = evidence_index([
+        sources / "osborne_table1_evidence.csv", sources / "neurachne_review_evidence.csv", *args.evidence,
+    ], aliases)
     args.output.mkdir(parents=True, exist_ok=True)
     write_csv(args.output / "photosynthesis.csv", FIELDS,
               resolve(accepted, genera, species, genus, args.reviewed_genus))

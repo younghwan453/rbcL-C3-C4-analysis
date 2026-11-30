@@ -1,0 +1,90 @@
+{
+  "utc": "2026-11-30T04:33:04.377086+00:00",
+  "mode": "pilot",
+  "limit": 12,
+  "queries": {
+    "rbcl_gene": "txid4479[Organism:exp] AND rbcL[Gene]",
+    "rbcl_title": "txid4479[Organism:exp] AND (rbcL[Title] OR (ribulose[Title] AND carboxylase[Title] AND \"large subunit\"[Title]))",
+    "rbcl_other": "txid4479[Organism:exp] AND (rbcL[Gene] OR (rbcL[Title] OR (ribulose[Title] AND carboxylase[Title] AND \"large subunit\"[Title]))) NOT ((chloroplast[Filter] OR chloroplast[Title] OR plastid[Title] OR plastome[Title]) AND (\"complete genome\"[Title] OR \"complete sequence\"[Title]) AND 50000:2147483647[SLEN])",
+    "plastome": "txid4479[Organism:exp] AND ((chloroplast[Filter] OR chloroplast[Title] OR plastid[Title] OR plastome[Title]) AND (\"complete genome\"[Title] OR \"complete sequence\"[Title]) AND 50000:2147483647[SLEN])",
+    "union": "txid4479[Organism:exp] AND ((rbcL[Gene] OR (rbcL[Title] OR (ribulose[Title] AND carboxylase[Title] AND \"large subunit\"[Title]))) OR ((chloroplast[Filter] OR chloroplast[Title] OR plastid[Title] OR plastome[Title]) AND (\"complete genome\"[Title] OR \"complete sequence\"[Title]) AND 50000:2147483647[SLEN]))",
+    "rbcl_complete_cds_sample": "txid4479[Organism:exp] AND (rbcL[Gene] OR (rbcL[Title] OR (ribulose[Title] AND carboxylase[Title] AND \"large subunit\"[Title]))) NOT ((chloroplast[Filter] OR chloroplast[Title] OR plastid[Title] OR plastome[Title]) AND (\"complete genome\"[Title] OR \"complete sequence\"[Title]) AND 50000:2147483647[SLEN]) AND \"complete cds\"[Title] AND 1400:2500[SLEN]"
+  },
+  "results": {
+    "rbcl_gene": {
+      "count": "19412",
+      "querytranslation": "txid4479[Organism:exp] AND rbcL[Gene]",
+      "idlist": [],
+      "warninglist": {}
+    },
+    "rbcl_title": {
+      "count": "13299",
+      "querytranslation": "txid4479[Organism:exp] AND (rbcL[Title] OR (ribulose[Title] AND carboxylase[Title] AND \"large subunit\"[Title]))",
+      "idlist": [],
+      "warninglist": {}
+    },
+    "rbcl_other": {
+      "count": "13880",
+      "querytranslation": "txid4479[Organism:exp] AND (rbcL[Gene] OR (rbcL[Title] OR (ribulose[Title] AND carboxylase[Title] AND \"large subunit\"[Title]))) NOT ((chloroplast[Filter] OR chloroplast[Title] OR plastid[Title] OR plastome[Title]) AND (\"complete genome\"[Title] OR \"complete sequence\"[Title]) AND 00000050000[SLEN] : 02147483647[SLEN])",
+      "idlist": [
+        "LC956278.1",
+        "LC956277.1",
+        "LC956276.1",
+        "LC956275.1",
+        "LC956274.1",
+        "LC956273.1",
+        "LC956272.1",
+        "LC956271.1",
+        "LC956270.1",
+        "LC956269.1",
+        "PZ669427.1",
+        "PZ669426.1"
+      ],
+      "warninglist": {}
+    },
+    "plastome": {
+      "count": "5730",
+      "querytranslation": "txid4479[Organism:exp] AND ((chloroplast[Filter] OR chloroplast[Title] OR plastid[Title] OR plastome[Title]) AND (\"complete genome\"[Title] OR \"complete sequence\"[Title]) AND 00000050000[SLEN] : 02147483647[SLEN])",
+      "idlist": [
+        "QB342008.1",
+        "QB284241.1",
+        "QB284240.1",
+        "PZ270598.1",
+        "PZ270597.1",
+        "PZ270596.1",
+        "QB144912.1",
+        "QB136064.1",
+        "KJ825856.1",
+        "PX213451.1",
+        "PX794958.2",
+        "PX794957.2"
+      ],
+      "warninglist": {}
+    },
+    "union": {
+      "count": "19610",
+      "querytranslation": "txid4479[Organism:exp] AND ((rbcL[Gene] OR (rbcL[Title] OR (ribulose[Title] AND carboxylase[Title] AND \"large subunit\"[Title]))) OR ((chloroplast[Filter] OR chloroplast[Title] OR plastid[Title] OR plastome[Title]) AND (\"complete genome\"[Title] OR \"complete sequence\"[Title]) AND 00000050000[SLEN] : 02147483647[SLEN]))",
+      "idlist": [],
+      "warninglist": {}
+    },
+    "rbcl_complete_cds_sample": {
+      "count": "485",
+      "querytranslation": "txid4479[Organism:exp] AND (rbcL[Gene] OR (rbcL[Title] OR (ribulose[Title] AND carboxylase[Title] AND \"large subunit\"[Title]))) NOT ((chloroplast[Filter] OR chloroplast[Title] OR plastid[Title] OR plastome[Title]) AND (\"complete genome\"[Title] OR \"complete sequence\"[Title]) AND 00000050000[SLEN] : 02147483647[SLEN]) AND \"complete cds\"[Title] AND 00000001400[SLEN] : 00000002500[SLEN]",
+      "idlist": [
+        "OR421934.1",
+        "OR421933.1",
+        "OR421932.1",
+        "OR421931.1",
+        "OR421930.1",
+        "OR421929.1",
+        "OR421928.1",
+        "OR421927.1",
+        "OR421926.1",
+        "OR421925.1",
+        "OR421924.1",
+        "OR421923.1"
+      ],
+      "warninglist": {}
+    }
+  }
+}

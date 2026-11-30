@@ -21,16 +21,20 @@ from week12_collect import ROOT, ACCESSION, RecordExcluded, validate_cds, write_
 
 BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 FAMILY = "txid4479[Organism:exp]"
-GENE = '(rbcL[Gene] OR rbcL[Title] OR "ribulose-1,5-bisphosphate carboxylase large subunit"[Title])'
+TITLE = '(rbcL[Title] OR (ribulose[Title] AND carboxylase[Title] AND "large subunit"[Title]))'
+GENE = f"(rbcL[Gene] OR {TITLE})"
 PLASTOME = ('(chloroplast[Filter] OR chloroplast[Title] OR plastid[Title] OR plastome[Title]) '
-            'AND ("complete genome"[Title] OR "complete sequence"[Title])')
+            'AND ("complete genome"[Title] OR "complete sequence"[Title]) '
+            'AND 50000:2147483647[SLEN]')
 QUERIES = {
     "rbcl_gene": f"{FAMILY} AND rbcL[Gene]",
-    "rbcl_title": f"{FAMILY} AND (rbcL[Title] OR \"ribulose-1,5-bisphosphate carboxylase large subunit\"[Title])",
+    "rbcl_title": f"{FAMILY} AND {TITLE}",
     "rbcl_other": f"{FAMILY} AND {GENE} NOT ({PLASTOME})",
     "plastome": f"{FAMILY} AND ({PLASTOME})",
     "union": f"{FAMILY} AND ({GENE} OR ({PLASTOME}))",
 }
+COMPLETE_CDS_SAMPLE = (f'{QUERIES["rbcl_other"]} AND "complete cds"[Title] '
+                       'AND 1400:2500[SLEN]')
 FIELDS = ("nucleotide_accession", "record_organism", "record_taxonomy_id", "record_length",
           "record_bytes", "record_kind", "status", "reason", "protein_accession",
           "cds_identity_evidence", "cds_location", "strand", "translation_table",
@@ -148,20 +152,25 @@ def audit(records):
         yield row
 
 
-def run_collection(mode, output, limit):
+def run_collection(mode, output, limit, sample_complete_cds=False):
     client = EntrezClient()
+    queries = QUERIES
+    fetch_labels = {"rbcl_other", "plastome"}
+    if sample_complete_cds:
+        queries = {**queries, "rbcl_complete_cds_sample": COMPLETE_CDS_SAMPLE}
+        fetch_labels.add("rbcl_complete_cds_sample")
     manifest = output / "snapshot.json"
     if manifest.exists():
         snapshot = json.loads(manifest.read_bytes())
-        if (snapshot["mode"], snapshot["limit"], snapshot["queries"]) != (mode, limit, QUERIES):
+        if (snapshot["mode"], snapshot["limit"], snapshot["queries"]) != (mode, limit, queries):
             raise RuntimeError("use a new output directory for a different search configuration")
     else:
         snapshot = {"utc": datetime.now(timezone.utc).isoformat(), "mode": mode,
-                    "limit": limit, "queries": QUERIES, "results": {}}
-    for label, query in QUERIES.items():
+                    "limit": limit, "queries": queries, "results": {}}
+    for label, query in queries.items():
         if label in snapshot["results"]:
             continue
-        fetch = label in {"rbcl_other", "plastome"}
+        fetch = label in fetch_labels
         result = client.search(query, limit if mode == "pilot" and fetch else 0,
                                history=mode == "bulk" and fetch)
         entry = {key: result[key] for key in ("count", "querytranslation", "idlist")}
@@ -209,8 +218,12 @@ def main():
     cli.add_argument("mode", choices=("counts", "pilot", "offline", "bulk"))
     cli.add_argument("--output", type=Path)
     cli.add_argument("--limit", type=int, default=12, help="pilot records per disjoint search")
+    cli.add_argument("--sample-complete-cds", action="store_true",
+                     help="also test short records with complete CDS in the title during the pilot")
     cli.add_argument("--genbank", type=Path, nargs="+")
     args = cli.parse_args()
+    if args.sample_complete_cds and args.mode != "pilot":
+        cli.error("--sample-complete-cds requires pilot mode")
     try:
         if args.mode == "offline":
             if not args.genbank or not args.output:
@@ -223,7 +236,8 @@ def main():
             if not 1 <= args.limit <= 100:
                 cli.error("--limit must be between 1 and 100 for pilot sampling")
             output = args.output or ROOT / "week14" / "cache" / args.mode
-            run_collection(args.mode, output, args.limit if args.mode == "pilot" else 0)
+            run_collection(args.mode, output, args.limit if args.mode == "pilot" else 0,
+                           args.sample_complete_cds)
     except RuntimeError as error:
         cli.exit(1, f"{error}\n")
 

@@ -1,0 +1,37 @@
+nucleotide_accession,record_organism,record_taxonomy_id,record_length,record_bytes,record_kind,status,reason,protein_accession,cds_identity_evidence,cds_location,strand,translation_table,translation_table_source,cds_length,protein_length,stop_codon,annotation_translation_match
+LC956278.1,Triticum aestivum,4565,361,2709,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+LC956277.1,Triticum aestivum,4565,596,3096,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+LC956276.1,Triticum aestivum,4565,546,3024,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+LC956275.1,Triticum aestivum,4565,547,3025,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+LC956274.1,Triticum aestivum,4565,379,2732,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+LC956273.1,Triticum aestivum,4565,436,2824,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+LC956272.1,Triticum aestivum,4565,374,2725,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+LC956271.1,Triticum aestivum,4565,464,2542,other,excluded,expected one CDS with verified rbcL identity,,,,,,,,,,
+LC956270.1,Triticum aestivum,4565,374,2725,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+LC956269.1,Triticum aestivum,4565,532,2994,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+PZ669427.1,Cenchrus setaceus,48735,553,3088,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+PZ669426.1,Cenchrus setaceus,48735,553,3093,other,excluded,CDS has a partial or invalid location,,,,,,,,,,
+QB342008.1,Oryza glaberrima,4538,134534,238855,plastome,validated,,YHI63372.1,gene=rbcL,[54102:55536](+),1,11,GenBank,1434,477,TAG,true
+QB284241.1,Zea mays,4577,140456,259955,plastome,validated,,YHH35935.1,gene=rbcL,[56864:58316](+),1,11,GenBank,1452,483,TAA,true
+QB284240.1,Zea mays,4577,140454,260044,plastome,validated,,YHH35852.1,gene=rbcL,[56862:58314](+),1,11,GenBank,1452,483,TAA,true
+PZ270598.1,Dendrocalamus sp. T78946-1,3699905,139182,244646,plastome,validated,,YDV61736.1,gene=rbcL,[56758:58192](+),1,11,GenBank,1434,477,TAG,true
+PZ270597.1,Dendrocalamus sp. T78946-1,3699905,139182,244646,plastome,validated,,YDV61654.1,gene=rbcL,[56758:58192](+),1,11,GenBank,1434,477,TAG,true
+PZ270596.1,Dendrocalamus sp. T78946-1,3699905,139182,244646,plastome,validated,,YDV61572.1,gene=rbcL,[56758:58192](+),1,11,GenBank,1434,477,TAG,true
+QB144912.1,Indocalamus longiauritus,548148,139584,248456,plastome,validated,,YHC79847.1,gene=rbcL,[24821:26255](-),-1,11,GenBank,1434,477,TAG,true
+QB136064.1,Panicum dichotomiflorum,29692,139833,247495,plastome,validated,,YHC79430.1,gene=rbcL,[56143:57574](+),1,11,GenBank,1431,476,TAA,true
+KJ825856.1,Phragmites australis subsp. americanus,2099396,137614,246231,plastome,validated,,AIL31837.1,gene=rbcL,[56565:57996](+),1,11,GenBank,1431,476,TAA,true
+PX213451.1,Oropetium thomaeum,1148796,135282,238818,plastome,validated,,YGX07245.1,gene=rbcL,[54956:56387](+),1,11,GenBank,1431,476,TAA,true
+PX794958.2,Elymus sibiricus,52830,135074,239885,plastome,validated,,YCQ59237.1,gene=rbcL,[54460:55891](+),1,11,GenBank,1431,476,TAA,true
+PX794957.2,Elymus sibiricus,52830,135075,239882,plastome,validated,,YCQ59154.1,gene=rbcL,[54460:55891](+),1,11,GenBank,1431,476,TAA,true
+OR421934.1,Campeiostachys nutans,400237,1432,4415,other,validated,,WNM90325.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421933.1,Campeiostachys nutans,400237,1432,4415,other,validated,,WNM90324.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421932.1,Campeiostachys nutans,400237,1432,4415,other,validated,,WNM90323.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421931.1,Campeiostachys nutans,400237,1432,4415,other,validated,,WNM90322.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421930.1,Campeiostachys nutans,400237,1432,4415,other,validated,,WNM90321.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421929.1,Campeiostachys nutans,400237,1432,4415,other,validated,,WNM90320.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421928.1,Campeiostachys nutans,400237,1432,4415,other,validated,,WNM90319.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421927.1,Campeiostachys nutans,400237,1432,4415,other,validated,,WNM90318.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421926.1,Campeiostachys nutans,400237,1432,4416,other,validated,,WNM90317.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421925.1,Campeiostachys nutans,400237,1432,4416,other,validated,,WNM90316.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421924.1,Campeiostachys nutans,400237,1432,4416,other,validated,,WNM90315.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
+OR421923.1,Campeiostachys nutans,400237,1432,4416,other,validated,,WNM90314.1,gene=rbcL,[1:1432](+),1,11,GenBank,1431,476,TAA,true
