@@ -1,0 +1,31 @@
+nucleotide_accession,record_organism,record_taxonomy_id,record_length,record_bytes,record_kind,status,reason,protein_accession,cds_identity_evidence,cds_location,strand,translation_table,translation_table_source,cds_length,protein_length,stop_codon,annotation_translation_match
+HQ534133.1,Flaveria pringlei,4226,1458,4651,other,excluded,source lineage lacks Poaceae,,,,,,,,,,
+HQ534139.1,Flaveria cronquistii,29717,1458,4664,other,excluded,source lineage lacks Poaceae,,,,,,,,,,
+HQ534146.1,Flaveria trinervia,4227,1458,4655,other,excluded,source lineage lacks Poaceae,,,,,,,,,,
+MK836182.1,Flaveria bidentis,4224,152230,286027,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+MW646089.1,Amaranthus retroflexus,124763,150710,273162,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+NC_000932.1,Arabidopsis thaliana,3702,154478,306741,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+NC_001320.1,Oryza sativa Japonica Group,39947,134525,297963,plastome,validated,,NP_039391.1,gene=rbcL,[54094:55528](+),1,11,GenBank,1434,477,TAG,true
+NC_001666.2,Zea mays,4577,140384,332013,plastome,validated,,NP_043033.1,gene=rbcL,[56873:58304](+),1,11,GenBank,1431,476,TAA,true
+NC_002762.1,Triticum aestivum,4565,134545,278333,plastome,validated,,NP_114267.1,gene=rbcL,[54909:56343](+),1,11,GenBank,1434,477,TAG,true
+NC_007942.1,Glycine max,3847,152218,313465,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+NC_008602.1,Sorghum bicolor,4558,140754,284269,plastome,validated,,YP_899415.1,gene=rbcL,[57692:59123](+),1,11,GenBank,1431,476,TAG,true
+NC_011032.1,Brachypodium distachyon,15368,135199,272918,plastome,validated,,YP_002000495.1,gene=rbcL,[54292:55723](+),1,11,GenBank,1431,476,TAA,true
+NC_015990.1,Panicum virgatum,38727,139619,280403,plastome,validated,,YP_004841957.1,gene=rbcL,[56144:57578](+),1,11,GenBank,1434,477,TAG,true
+NC_027468.1,Avena sativa,4498,135890,284049,plastome,validated,,YP_009156214.1,gene=rbcL,[53936:55370](+),1,11,GenBank,1434,477,TAG,true
+NC_028075.1,Setaria viridis,4556,138102,279704,plastome,validated,,YP_009172148.1,gene=rbcL,[55738:57166](+),1,11,GenBank,1428,475,TAG,true
+NC_028719.1,Echinochloa crus-galli,90397,139857,317400,plastome,validated,,YP_009192293.1,gene=rbcL,[56198:57632](+),1,11,GenBank,1434,477,TAG,true
+NC_030623.1,Dichanthelium acuminatum,220438,140122,289024,plastome,validated,,YP_009267984.1,gene=rbcL,[56470:57901](+),1,11,GenBank,1431,476,TAA,true
+NC_034364.1,Tarenaya hassleriana,28532,157688,308708,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+NC_034950.1,Chenopodium album,3559,152167,298338,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+NC_036702.1,Sacciolepis indica,158156,140118,290870,plastome,validated,,YP_009452285.1,gene=rbcL,[56620:58054](+),1,11,GenBank,1434,477,TAG,true
+NC_050170.1,Cyperus rotundus,512623,186119,336580,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+NC_052745.1,Euphorbia maculata,216479,162685,309954,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+NC_054276.1,Gynandropsis gynandra,190802,158152,308621,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+NC_056927.1,Eleusine coracana,4511,135144,271274,plastome,validated,,YP_010140361.1,gene=rbcL,[55309:56761](+),1,11,GenBank,1452,483,TAA,true
+NC_056985.1,Hordeum vulgare,4513,136485,271884,plastome,validated,,YP_010144433.1,gene=rbcL,[54479:55919](+),1,11,GenBank,1440,479,TAA,true
+NC_084791.1,Atriplex prostrata,190330,152215,301024,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+NC_086517.1,Bassia scoparia,83154,151278,300870,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+OZ205796.1,Chloris gayana,110876,135039,257836,plastome,validated,,CAM1091420.1,gene=rbcL,[23871:25302](-),-1,11,GenBank,1431,476,TAA,true
+PQ874698.1,Cyperus eragrostis,529430,184646,317234,plastome,excluded,source lineage lacks Poaceae,,,,,,,,,,
+X55831.1,Atriplex rosea,3552,1790,5783,other,excluded,source lineage lacks Poaceae,,,,,,,,,,
