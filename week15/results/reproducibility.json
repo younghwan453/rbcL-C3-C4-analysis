@@ -1,0 +1,73 @@
+{
+  "input_commit": "095380a9f3826dbcb0f387756895ee1efbaff075",
+  "platform": "Windows",
+  "python": "3.13.18",
+  "libraries": {
+    "biopython": "1.88",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "fresh_results_were_absent": true,
+  "original_input_files_used": "tracked week 12 and week 14 outputs",
+  "executions": [
+    {
+      "command": "python scripts/week15_statistics.py",
+      "exit_code": 0,
+      "stdout": "1003 species | 447 Welch comparison rows | 6 site rows | 2 mixed genera | 1 nuclear sister pairs",
+      "stderr": ""
+    },
+    {
+      "command": "python -W ignore::DeprecationWarning -W ignore::PendingDeprecationWarning -m unittest discover -s tests",
+      "exit_code": 0,
+      "stdout": "Analyzed 30 species. Wrote 5 CSV files and 5 PNG figures.",
+      "stderr": ".....................................\n----------------------------------------------------------------------\nRan 37 tests in 3.726s\n\nOK"
+    }
+  ],
+  "comparisons": [
+    {
+      "path": "figures/provisional_gc_and_residues.png",
+      "bytes": 113654,
+      "sha256": "564e42fee2fca0e9de16afb2d43bd04d3fd970f5df588204b2092e841c64a726",
+      "byte_identical": true
+    },
+    {
+      "path": "results/welch_tests.csv",
+      "bytes": 86999,
+      "sha256": "a0a05b5e37aa5747af3314dc5de48c346286ecb7e2f0759c70b4d004461a254f",
+      "byte_identical": true
+    },
+    {
+      "path": "results/site_fisher_tests.csv",
+      "bytes": 695,
+      "sha256": "ac1fc5375c56ea0925f29a5b53114553bd9d6bc078b75f3b035405459f187bd1",
+      "byte_identical": true
+    },
+    {
+      "path": "results/within_genus_differences.csv",
+      "bytes": 364,
+      "sha256": "93274c6fcafb0bdfaba7eeb1d62714b7bd3df25103e90b809e2d22a601682d5d",
+      "byte_identical": true
+    },
+    {
+      "path": "results/nuclear_sister_differences.csv",
+      "bytes": 260,
+      "sha256": "798883e79ac436111f84773f40ec4ee367bc69f280e9b5b6cbc4c46fcfe712f9",
+      "byte_identical": true
+    },
+    {
+      "path": "results/paired_sign_tests.csv",
+      "bytes": 427,
+      "sha256": "3797bfb4ce7d6b3cd1d32bddd292463ade7f4d799fb3ba20219a62cfb1c71d49",
+      "byte_identical": true
+    },
+    {
+      "path": "results/sensitivity_descriptives.csv",
+      "bytes": 2644,
+      "sha256": "571aad13b282920b9e7944a20ddebdfaebe785c89c0a3c6778b773147b7c9d2d",
+      "byte_identical": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+design,metric,n_units,positive,negative,ties,mean_delta,median_delta,p_value,p_bh
+mixed_genus,gc_pct,2,1,1,0,-0.0356531187649,-0.0356531187649,1,1
+mixed_genus,gc3_pct,2,0,2,0,-0.216463416794,-0.216463416794,0.5,1
+mixed_genus,309I,2,1,0,1,0.5,0.5,1,1
+discordant_nuclear_sisters,gc_pct,1,0,1,0,-0.0697350069735,-0.0697350069735,1,1
+discordant_nuclear_sisters,gc3_pct,1,0,0,1,0,0,,
+discordant_nuclear_sisters,309I,1,1,0,0,1,1,1,1
