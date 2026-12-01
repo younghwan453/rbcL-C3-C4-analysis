@@ -1,0 +1,33 @@
+{
+  "collection_mode": "bulk",
+  "snapshot_utc": "2026-12-01T01:53:19.747700+00:00",
+  "processed_accessions": 19610,
+  "record_status": {
+    "excluded": 12978,
+    "validated": 6632,
+    "unmatched_source_name": 646,
+    "source_name_matched": 5984,
+    "unverified_large_record": 209,
+    "no_eligible_archive_classification": 2820,
+    "eligible_records": 2955,
+    "ambiguous_source_name": 2
+  },
+  "provisional_species": {
+    "C3": 606,
+    "C4": 397
+  },
+  "provisional_subfamilies": {
+    "Pooideae": 280,
+    "Bambusoideae": 227,
+    "Chloridoideae": 99,
+    "Panicoideae": 293,
+    "Arundinoideae": 14,
+    "Anomochlooideae": 2,
+    "Aristidoideae": 12,
+    "Oryzoideae": 35,
+    "Danthonioideae": 9,
+    "Micrairoideae": 24,
+    "Puelioideae": 3,
+    "Pharoideae": 5
+  }
+}

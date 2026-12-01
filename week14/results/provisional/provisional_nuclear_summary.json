@@ -1,0 +1,13 @@
+{
+  "published_tree_tips": 1153,
+  "provisional_species": 1003,
+  "tree_match_status": {
+    "matched_unique_tip": 292,
+    "no_matched_nuclear_tip": 704,
+    "multiple_nuclear_tips": 7
+  },
+  "selected_group_counts": {
+    "C3": 150,
+    "C4": 142
+  }
+}

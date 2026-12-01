@@ -80,3 +80,7 @@ python scripts/week14_ncbi.py counts
 python scripts/week14_ncbi.py pilot --sample-complete-cds --output week14/cache/pilot_refined
 python scripts/week14_ncbi.py offline --genbank (Get-ChildItem data/raw -Filter *.gb | Sort-Object Name | ForEach-Object { $_.FullName }) --output week14/results/pilot_cds_revalidation.csv
 python -m unittest discover -s tests
+
+## 2026-12-01 후속 작업
+
+[후속 실행 보고서](continuation_2026-12-01.md)에 복구한 Taxonome 원본, WCVP 대조, 후속 논문 교차검증 및 정렬 결과를 기록했다.

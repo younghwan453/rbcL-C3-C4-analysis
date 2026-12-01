@@ -1,0 +1,21 @@
+{
+  "bulk_accessions": 19610,
+  "cds_audit": {
+    "excluded": 12978,
+    "validated": 6632
+  },
+  "provisional_species": 1003,
+  "protein_alignment_columns": 497,
+  "cds_alignment_columns": 1491,
+  "nuclear_tree_species": 292,
+  "variable_amino_acid_columns": 131,
+  "checks_passed": [
+    "exact snapshot",
+    "species and accession IDs",
+    "CDS translations",
+    "GC recalculation",
+    "codon gap projection",
+    "nuclear tree tips",
+    "300 dpi PNG"
+  ]
+}

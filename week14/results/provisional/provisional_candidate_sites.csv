@@ -1,0 +1,3 @@
+alignment_column,reference_position,reference_residue,observed_residues,coverage,c3_gaps,c3_residue_counts,c4_gaps,c4_residue_counts
+157,149,Q,6,1003,0,D:14|E:8|L:59|Q:525,0,H:7|N:2|Q:388
+317,309,M,2,1003,0,I:1|M:605,0,I:203|M:194
