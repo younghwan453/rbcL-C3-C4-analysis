@@ -1,0 +1,10 @@
+unit,c3_species,c4_species,metric,difference_c4_minus_c3
+425821|425814,Neurachne tenuifolia,Neurachne muelleri,gc_pct,-0.0697350069735
+425821|425814,Neurachne tenuifolia,Neurachne muelleri,gc3_pct,0
+425821|425814,Neurachne tenuifolia,Neurachne muelleri,309I,1
+468396|404065,Ellisochloa rangei,Centropodia glauca,gc_pct,-0.910364145658
+468396|404065,Ellisochloa rangei,Centropodia glauca,gc3_pct,-1.47058823529
+468396|404065,Ellisochloa rangei,Centropodia glauca,309I,1
+468156|446016,Sartidia dewinteri,Stipagrostis uniplumis,gc_pct,0
+468156|446016,Sartidia dewinteri,Stipagrostis uniplumis,gc3_pct,0.63025210084
+468156|446016,Sartidia dewinteri,Stipagrostis uniplumis,309I,0

@@ -1,0 +1,91 @@
+test_every_species_has_a_source (test_week11_metadata.CandidateMetadataTests.test_every_species_has_a_source) ... ok
+test_flaveria_pairing_and_document_link (test_week11_metadata.CandidateMetadataTests.test_flaveria_pairing_and_document_link) ... ok
+test_four_group_counts (test_week11_metadata.CandidateMetadataTests.test_four_group_counts) ... ok
+test_four_pilot_species_cover_all_groups (test_week11_metadata.CandidateMetadataTests.test_four_pilot_species_cover_all_groups) ... ok
+test_pending_rows_leave_sequence_fields_empty (test_week11_metadata.CandidateMetadataTests.test_pending_rows_leave_sequence_fields_empty) ... ok
+test_schema_and_row_width (test_week11_metadata.CandidateMetadataTests.test_schema_and_row_width) ... ok
+test_unique_species_and_identifiers (test_week11_metadata.CandidateMetadataTests.test_unique_species_and_identifiers) ... ok
+test_explicit_translation_table (test_week12.CdsTests.test_explicit_translation_table) ... ok
+test_internal_stop_and_annotation_mismatch_are_excluded (test_week12.CdsTests.test_internal_stop_and_annotation_mismatch_are_excluded) ... ok
+test_partial_and_ambiguous_cds_are_excluded (test_week12.CdsTests.test_partial_and_ambiguous_cds_are_excluded) ... ok
+test_refseq_selection_raw_preservation_and_duplicate_accession (test_week12.CdsTests.test_refseq_selection_raw_preservation_and_duplicate_accession) ... ok
+test_reverse_strand_and_default_table (test_week12.CdsTests.test_reverse_strand_and_default_table) ... ok
+test_source_taxonomy_must_match (test_week12.CdsTests.test_source_taxonomy_must_match) ... ok
+test_standalone_legacy_annotation_requires_both_title_and_product (test_week12.CdsTests.test_standalone_legacy_annotation_requires_both_title_and_product) ... ok
+test_file_integration_group_tables_and_300_dpi_figures (test_week12.GcTests.test_file_integration_group_tables_and_300_dpi_figures) ... C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+ok
+test_hand_calculation (test_week12.GcTests.test_hand_calculation) ... ok
+test_invalid_sequences_raise_errors (test_week12.GcTests.test_invalid_sequences_raise_errors) ... ok
+test_missing_fasta_id_is_rejected (test_week12.GcTests.test_missing_fasta_id_is_rejected) ... ok
+test_one_sense_codon_is_a_valid_boundary (test_week12.GcTests.test_one_sense_codon_is_a_valid_boundary) ... ok
+test_alternative_start_counts_original_codon (test_week13.CompositionTests.test_alternative_start_counts_original_codon) ... ok
+test_group_summary_is_species_weighted_and_skips_missing (test_week13.CompositionTests.test_group_summary_is_species_weighted_and_skips_missing) ... ok
+test_hand_calculation_and_missing_family (test_week13.CompositionTests.test_hand_calculation_and_missing_family) ... ok
+test_invalid_inputs (test_week13.CompositionTests.test_invalid_inputs) ... ok
+test_real_dataset_and_output (test_week13.CompositionTests.test_real_dataset_and_output) ... C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\matrix.py:243: PendingDeprecationWarning: The set_bad function will be deprecated in a future version. Use cmap.with_extremes(bad=...) or Colormap(bad=...) instead.
+  self.cmap.set_bad(bad)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+C:\Users\USER\anaconda3\envs\rbcL\Lib\site-packages\seaborn\categorical.py:700: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+ok
+test_rejects_unlinked_protein_id (test_week13.CompositionTests.test_rejects_unlinked_protein_id) ... ok
+test_actual_plastome_and_non_grass_and_truncated_reply (test_week14.BatchTest.test_actual_plastome_and_non_grass_and_truncated_reply) ... ok
+test_cached_batch_resume_and_corruption_recovery (test_week14.BatchTest.test_cached_batch_resume_and_corruption_recovery) ... ok
+test_table1_precedence_and_genus_transfer (test_week14.MatchTest.test_table1_precedence_and_genus_transfer) ... ok
+test_old_and_new_id_sets (test_week14_osborne.ActualDataTests.test_old_and_new_id_sets) ... ok
+test_population_and_exclusions_reconcile (test_week14_osborne.ActualDataTests.test_population_and_exclusions_reconcile) ... ok
+test_real_s2_continuation (test_week14_osborne.ActualDataTests.test_real_s2_continuation) ... ok
+test_real_s3_worksheet_mismatch (test_week14_osborne.ActualDataTests.test_real_s3_worksheet_mismatch) ... ok
+test_real_s4_evidence_levels (test_week14_osborne.ActualDataTests.test_real_s4_evidence_levels) ... ok
+test_reference_positions_and_aligned_coordinates (test_week14_osborne.ActualDataTests.test_reference_positions_and_aligned_coordinates) ... ok
+test_authority_resolves_historical_synonym_homonym (test_week14_osborne.ClassificationTests.test_authority_resolves_historical_synonym_homonym) ... ok
+test_conflicting_direct_evidence (test_week14_osborne.ClassificationTests.test_conflicting_direct_evidence) ... ok
+test_duplicate_accession_and_representative (test_week14_osborne.ClassificationTests.test_duplicate_accession_and_representative) ... ok
+test_isotope_does_not_overwrite_intermediate (test_week14_osborne.ClassificationTests.test_isotope_does_not_overwrite_intermediate) ... ok
+test_large_verified_plastid_cds_vs_mitochondrial_source (test_week14_osborne.ClassificationTests.test_large_verified_plastid_cds_vs_mitochondrial_source) ... ok
+test_mixed_genus_with_and_without_exception (test_week14_osborne.ClassificationTests.test_mixed_genus_with_and_without_exception) ... ok
+test_ncbi_ancestor_can_link_infraspecific_record (test_week14_osborne.ClassificationTests.test_ncbi_ancestor_can_link_infraspecific_record) ... ok
+test_species_over_genus (test_week14_osborne.ClassificationTests.test_species_over_genus) ... ok
+test_taxonomic_inference_stays_separate (test_week14_osborne.ClassificationTests.test_taxonomic_inference_stays_separate) ... ok
+test_translation_gc_and_gap_projection (test_week14_osborne.ClassificationTests.test_translation_gc_and_gap_projection) ... ok
+test_unknown_over_genus (test_week14_osborne.ClassificationTests.test_unknown_over_genus) ... ok
+test_variable_species (test_week14_osborne.ClassificationTests.test_variable_species) ... ok
+test_codon_mapping_preserves_frame_and_rejects_bad_alignment (test_week14_screen.Week14ScreenTests.test_codon_mapping_preserves_frame_and_rejects_bad_alignment) ... ok
+test_no_heuristic_names_and_no_ambiguous_matches (test_week14_screen.Week14ScreenTests.test_no_heuristic_names_and_no_ambiguous_matches) ... ok
+test_reference_gap_does_not_advance_position (test_week14_screen.Week14ScreenTests.test_reference_gap_does_not_advance_position) ... ok
+test_conservative_name_mapping_and_ranks (test_week14_taxonome.TaxonomeTests.test_conservative_name_mapping_and_ranks) ... ok
+test_reviewed_versus_archive_evidence (test_week14_taxonome.TaxonomeTests.test_reviewed_versus_archive_evidence) ... ok
+test_bh_excludes_missing_and_partitions_families (test_week15_statistics.Week15StatisticsTests.test_bh_excludes_missing_and_partitions_families) ... ok
+test_constant_and_missing (test_week15_statistics.Week15StatisticsTests.test_constant_and_missing) ... ok
+test_only_opposite_direct_sister_tips (test_week15_statistics.Week15StatisticsTests.test_only_opposite_direct_sister_tips) ... ok
+test_welch_and_orientation (test_week15_statistics.Week15StatisticsTests.test_welch_and_orientation) ... ok
+
+----------------------------------------------------------------------
+Ran 55 tests in 3.593s
+
+OK
+Analyzed 30 species. Wrote 5 CSV files and 5 PNG figures.

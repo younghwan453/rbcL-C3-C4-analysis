@@ -68,3 +68,7 @@ python scripts/verify_week15.py
 ~~~
 
 고정된 14주차 Git 입력의 깨끗한 사본에 15주차 코드와 테스트를 복사해 실행했다. 통계 CSV 6개와 300 dpi PNG 1개가 바이트 단위로 일치했고 테스트 37건이 통과했다. 이 검증은 저장된 12·14주차 입력에서 15주차 산출물을 다시 생성하는 범위다. [실행 기록과 SHA-256](results/reproducibility.json) · [테스트 결과](test_results.md)
+
+## 2026-12-02 · Osborne 확장 통계 분석
+
+14주차 확장 표본 1,363종으로 통계 비교를 다시 실행했다. [후속 연구 보고서](continuation_2026-12-02.md) · [확장 결과](results/expanded_osborne/)

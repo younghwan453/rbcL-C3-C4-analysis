@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "species": 1363,
+  "species_evidence": 30,
+  "nuclear_tree_species": 454,
+  "nuclear_sister_pairs": 3,
+  "mixed_genera": 2,
+  "csv_rows": {
+    "welch_tests": 447,
+    "site_fisher_tests": 6,
+    "within_genus_differences": 6,
+    "nuclear_sister_differences": 9,
+    "paired_sign_tests": 6,
+    "sensitivity_descriptives": 40
+  },
+  "figure_dpi": [
+    299.9994,
+    299.9994
+  ],
+  "tests": {
+    "PASS": 55,
+    "FAIL": 0,
+    "NOT RUN": 0,
+    "scope": "unittest discover -s tests -v"
+  },
+  "input_sha256": {
+    "species_metrics.csv": "9f7323d96b4b8a721e77c3899ff0c2d88fd6bb09699c1c69d400c59a02533312",
+    "amino_acid_composition.csv": "c5ae646c20424e477cbe60938e3f127a64e11693263e835300cfd35b44d60dfc",
+    "codon_composition.csv": "17e830aa0942bcffad37f5043b14bb4933f9ca2d5ac3243b6e2715bc0417f6ac",
+    "reference_position_map.csv": "e952d1dc0b9d8f0d16a8ae7b48d7d974f0f37a36aeae69d3f757bd71fdd0b7b1",
+    "aligned_protein.fasta": "f1991a8ff3830f39dc3c031a084da48aa7d76337b86db386c0c5b2a4596c9643",
+    "nuclear_sister_pairs.csv": "0b2a4562cd1f83d3e79e615b4ba4979ff37820cf38705c82ff6ec71d18cc9b60",
+    "nuclear_tree_coverage.csv": "16e7ba267ecf158a8e662504ee3c73908a04358341022c14d4a069ad459854ba",
+    "dataset_c_species_evidence.csv": "802007c3d571e3d20fa6651b9f82a0da1539c630dc922e07a24114914e0e6ed4"
+  },
+  "output_sha256": {
+    "welch_tests.csv": "8b2f303dbe58b48505bd9875cd92af8b8ee7864441fcbba7d766e43714655ff0",
+    "site_fisher_tests.csv": "f190a1b03658acbf47bcc41164b66815793fe202c631d91b072698fca73e38ea",
+    "within_genus_differences.csv": "39b1eaa0496166c09a7f894195e15741e1650b80140bf2ae5227154d6606cfe0",
+    "nuclear_sister_differences.csv": "f9d14fc1cddc6c0e0820ae91334f4da3e9ccbc6857826c7dbdae5320230c2472",
+    "paired_sign_tests.csv": "08292137af335c2cfdcfd590b8e061c86089f654f3dc2a7ca7e8be293efde792",
+    "sensitivity_descriptives.csv": "93feb763b7671270a4f06a75430d9b4058bb85339f4aa2295166f961c0b206e4",
+    "expanded_gc_and_residues.png": "3622c6cb4028c167e90f4d13dea701d575731d44e1147064ae02f58434f7b58e",
+    "test_results.log": "606c3859af1d711527bfe9b07880ef2233eeddeabbdcf21fae42dd435e242c24"
+  }
+}

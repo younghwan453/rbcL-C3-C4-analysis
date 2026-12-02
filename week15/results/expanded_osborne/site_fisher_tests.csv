@@ -1,0 +1,7 @@
+scope,family,metric,n_c3,n_c4,hits_c3,hits_c4,proportion_c3,proportion_c4,odds_ratio_c4_vs_c3,p_value,status,p_bh
+Poaceae,reference_sites,149A,793,570,0,0,0,0,,,no_testable_variation,
+Poaceae,reference_sites,309I,793,570,1,259,0.00126103404792,0.454385964912,659.575562701,1.19638653853e-115,tested,3.58915961559e-115
+PACMAD,reference_sites,149A,73,570,0,0,0,0,,,no_testable_variation,
+PACMAD,reference_sites,309I,73,570,1,259,0.013698630137,0.454385964912,59.961414791,1.16730358755e-16,tested,1.75095538132e-16
+Panicoideae,reference_sites,149A,35,394,0,0,0,0,,,no_testable_variation,
+Panicoideae,reference_sites,309I,35,394,0,216,0,0.548223350254,inf,4.91927978015e-12,tested,4.91927978015e-12
