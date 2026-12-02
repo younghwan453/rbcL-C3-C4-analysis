@@ -21,3 +21,13 @@ Thumbs.db
 
 # Week 14 source downloads and resumable Entrez batches
 /week14/cache/
+
+# 사용자 제공 논문 보충자료와 보충자료 전체를 포함하는 지역 산출물
+/nph12942-sup-*
+/week14/results/expanded_osborne/osborne_table_s*.csv
+/week14/results/expanded_osborne/osborne_evidence_references.csv
+/week14/results/expanded_osborne/supplemental_historical_name_review.csv
+
+# 재현 가능한 전체 레코드 중간표와 원본 검색어 목록
+/week14/results/expanded_osborne/*cache_records.csv
+/week14/results/expanded_osborne/targeted_species_search.csv

@@ -1,0 +1,74 @@
+muscle 5.3.win64 [d9725ac]
+Built Nov 10 2024 22:59:05
+
+
+C:\rbcL_project\.tools\muscle.exe -super5 week14\cache\expanded_alignment\unique_proteins.fasta -output week14\cache\expanded_alignment\unique_aligned.fasta -threads 4
+
+muscle 5.3.win64 [d9725ac]  68.5Gb RAM, 32 cores
+Built Nov 10 2024 22:59:05
+(C) Copyright 2004-2021 Robert C. Edgar.
+https://drive5.com
+
+[super5 week14\cache\expanded_alignment\unique_proteins.fasta]
+Input: 508 seqs, avg length 478, max 493, min 475
+
+00:00 1.6Mb     0.2% Derep 1 uniques, 0 dupes
+00:00 1.6Mb   100.0% Derep 508 uniques, 0 dupes
+
+00:00 1.8Mb     0.2% UCLUST 508 seqs EE<0.01, 0 centroids, 0 members
+00:00 1.8Mb  CPU has 32 cores, running 4 threads                    
+00:01 1.8Mb     3.3% UCLUST 508 seqs EE<0.01, 4 centroids, 12 members
+00:02 1.8Mb    14.4% UCLUST 508 seqs EE<0.01, 5 centroids, 67 members
+00:03 1.9Mb    25.6% UCLUST 508 seqs EE<0.01, 6 centroids, 123 members
+00:04 1.9Mb    38.4% UCLUST 508 seqs EE<0.01, 6 centroids, 188 members
+00:05 2.0Mb    47.6% UCLUST 508 seqs EE<0.01, 6 centroids, 235 members
+00:06 2.0Mb    56.9% UCLUST 508 seqs EE<0.01, 6 centroids, 282 members
+00:07 2.0Mb    66.5% UCLUST 508 seqs EE<0.01, 6 centroids, 331 members
+00:08 2.1Mb    76.0% UCLUST 508 seqs EE<0.01, 6 centroids, 379 members
+00:09 2.1Mb    85.4% UCLUST 508 seqs EE<0.01, 6 centroids, 427 members
+00:10 2.1Mb    95.1% UCLUST 508 seqs EE<0.01, 6 centroids, 476 members
+00:10 2.1Mb   100.0% UCLUST 508 seqs EE<0.01, 6 centroids, 501 members
+
+00:10 4.0Mb    16.7% UCLUST 6 seqs EE<0.30, 0 centroids, 0 members    
+00:10 2.8Mb   100.0% UCLUST 6 seqs EE<0.30, 1 centroids, 4 members
+
+00:10 2.8Mb   100.0% Make cluster MFAs                            
+
+1 clusters pass 1                     
+1 clusters pass 2
+00:10 3.2Mb  
+00:10 3.2Mb  Align cluster 1 / 1 (6 seqs)
+00:10 3.2Mb  
+00:10 3.2Mb    16.7% Derep 1 uniques, 0 dupes
+00:10 3.2Mb   100.0% Derep 6 uniques, 0 dupes
+
+00:10 3.2Mb     6.7% Calc posteriors         
+00:10 80Mb    100.0% Calc posteriors
+
+00:10 5.1Mb    20.0% UPGMA5         
+00:10 5.1Mb   100.0% UPGMA5
+
+00:10 5.1Mb     6.7% Consistency (1/2)
+00:10 4.1Mb   100.0% Consistency (1/2)
+
+00:10 4.2Mb     6.7% Consistency (2/2)
+00:10 6.1Mb   100.0% Consistency (2/2)
+
+00:10 5.2Mb     1.0% Refining         
+00:10 5.2Mb   100.0% Refining
+
+00:10 6.2Mb   100.0% Consensus sequences
+
+
+--- Expanded Osborne run summary ---
+Local inputs: 6 unchanged user-supplied supplements, Taxonome JSONLines, WCVP v16, existing baseline and GPWG III inputs.
+Runtime: Python 3.13.18; Biopython 1.88; pandas 3.1.1; Matplotlib 3.11.2; xlrd 2.0.2; olefile 0.47.
+Original GenBank cache: 393 validated gzip batches; 19,610 unique accession.versions; 759,155,698 compressed bytes.
+Additional Entrez collection: 287 broad and 974 targeted downloads; targeted queries 309 groups for 8,914 WCVP species; 4 ESummary nuclear record exclusions; download failures 0.
+Final GenBank audit: 20,871 accessions; 6,632 fully validated CDS; 14,239 excluded records.
+Large source review: 476 records audited; 471 with plastid source eligible in the complete CDS tier.
+Final Dataset B: 1,363 species; C3 793; C4 570; original complete CDS validation kept.
+Full species FASTA, translation, GC, projection and 300 dpi figures: PASS.
+python -m unittest discover -s tests -v
+PASS 55 | FAIL 0 | NOT RUN 0
+See the 2026-12-02 continuation report for all stage commands.

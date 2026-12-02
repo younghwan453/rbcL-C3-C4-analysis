@@ -1,0 +1,477 @@
+nucleotide_accession,title,organelle,topology,length,previous_source_quality,new_source_quality,reason
+PZ129852.1,Dendrocalamus sp. T77836-1 isolate GV2025-003 chloroplast sequence,plastid:chloroplast,circular,139448,4,3,plastid source and complete verified CDS
+PZ129851.1,Dendrocalamus sp. T77836-1 isolate GV2025-002 chloroplast sequence,plastid:chloroplast,circular,139448,4,3,plastid source and complete verified CDS
+PZ129850.1,Dendrocalamus sp. T77836-1 isolate GV2025-001 chloroplast sequence,plastid:chloroplast,circular,139448,4,3,plastid source and complete verified CDS
+PX390199.1,"Hordeum murinum isolate AMWA-1 chloroplast, partial genome",plastid:chloroplast,linear,101438,4,3,plastid source and complete verified CDS
+OZ252696.1,"Tatianyx sp. GPWGIII genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,140273,4,3,plastid source and complete verified CDS
+OZ252695.1,"Cenchrus sp. GPWGIII genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,137359,4,3,plastid source and complete verified CDS
+OZ252693.1,"Setariopsis sp. GPWGIII genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,87503,4,3,plastid source and complete verified CDS
+PV231451.1,"Pleuropogon oregonus isolate Jeps_019_ex1 chloroplast, partial genome",plastid:chloroplast,linear,111983,4,3,plastid source and complete verified CDS
+OZ205829.1,"Pappophorum bicolor genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134980,4,3,plastid source and complete verified CDS
+OZ205828.1,"Cenchrus flaccidus genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,138222,4,3,plastid source and complete verified CDS
+OZ205827.1,"Sporobolus coromandelianus genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134585,4,3,plastid source and complete verified CDS
+OZ205826.1,"Yvesia madagascariensis genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,137558,4,3,plastid source and complete verified CDS
+OZ205825.1,"Suddia sagittifolia genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134621,4,3,plastid source and complete verified CDS
+OZ205824.1,"Viguierella madagascariensis genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,133611,4,3,plastid source and complete verified CDS
+OZ205823.1,"Sporobolus halophilus genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135029,4,3,plastid source and complete verified CDS
+OZ205822.1,"Tragus berteronianus genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134868,4,3,plastid source and complete verified CDS
+OZ205821.1,"Sporobolus schoenoides genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134881,4,3,plastid source and complete verified CDS
+OZ205820.1,"Perotis hildebrandtii genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,133675,4,3,plastid source and complete verified CDS
+OZ205819.1,"Sporobolus subtilis genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134195,4,3,plastid source and complete verified CDS
+OZ205818.1,"Sporobolus indicus var. pyramidalis genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135321,4,3,plastid source and complete verified CDS
+OZ205817.1,"Sporobolus consimilis genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,136125,4,3,plastid source and complete verified CDS
+OZ205816.1,"Tripogon major genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135071,4,3,plastid source and complete verified CDS
+OZ205815.1,"Eragrostis lilliputiana genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134507,4,3,plastid source and complete verified CDS
+OZ205814.1,"Leersia virginica genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,136270,4,3,plastid source and complete verified CDS
+OZ205813.1,"Panicum phragmitoides genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,139709,4,3,plastid source and complete verified CDS
+OZ205812.1,"Leersia hexandra genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135165,4,3,plastid source and complete verified CDS
+OZ205811.1,"Kaokochloa nigrirostris genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,133553,4,3,plastid source and complete verified CDS
+OZ205810.1,"Microchloa caffra genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134413,4,3,plastid source and complete verified CDS
+OZ205809.1,"Garnotia emodi genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,139912,4,3,plastid source and complete verified CDS
+OZ205808.1,"Panicum humbertii genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,139356,4,3,plastid source and complete verified CDS
+OZ205807.1,"Garnotia scoparia genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,140084,4,3,plastid source and complete verified CDS
+OZ205806.1,"Hubbardia diandra genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135487,4,3,plastid source and complete verified CDS
+OZ205805.1,"Miscanthus oligostachyus genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,141445,4,3,plastid source and complete verified CDS
+OZ205804.1,"Melinis repens genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,139776,4,3,plastid source and complete verified CDS
+OZ205803.1,"Gouinia virgata genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135211,4,3,plastid source and complete verified CDS
+OZ205802.1,"Garnotia linearis genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,139894,4,3,plastid source and complete verified CDS
+OZ205801.1,"Eragrostis spectabilis genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134306,4,3,plastid source and complete verified CDS
+OZ205800.1,"Urochloa glomerata genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,139849,4,3,plastid source and complete verified CDS
+OZ205799.1,"Cottea pappophoroides genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134119,4,3,plastid source and complete verified CDS
+OZ205798.1,"Cyrtococcum patens genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,140049,4,3,plastid source and complete verified CDS
+OZ205797.1,"Cenchrus brownii genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,137132,4,3,plastid source and complete verified CDS
+OZ205796.1,"Chloris gayana genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135039,4,3,plastid source and complete verified CDS
+OZ205795.1,"Echinochloa leandriana genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,139520,4,3,plastid source and complete verified CDS
+OZ205794.1,"Eragrostis bemarivensis genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135000,4,3,plastid source and complete verified CDS
+OZ205793.1,"Ellisochloa rangei genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,195395,4,3,plastid source and complete verified CDS
+OZ205792.1,"Sporobolus rigidus var. rigidus genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135987,4,3,plastid source and complete verified CDS
+OZ205791.1,"Festuca camusiana genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134160,4,3,plastid source and complete verified CDS
+OZ205790.1,"Garnotia gracilis genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,139708,4,3,plastid source and complete verified CDS
+OZ205789.1,"Decaryella madagascariensis genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135316,4,3,plastid source and complete verified CDS
+OZ205788.1,"Baptorhachis foliacea genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,138863,4,3,plastid source and complete verified CDS
+OZ205787.1,"Bouteloua dactyloides genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,134234,4,3,plastid source and complete verified CDS
+OZ205786.1,"Acrachne racemosa genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,135699,4,3,plastid source and complete verified CDS
+OZ205785.1,"Acroceras calcicola genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,circular,139701,4,3,plastid source and complete verified CDS
+PQ576941.1,"Nassella tenuissima mitochondrion, complete genome",mitochondrion,circular,424371,4,4,no approved plastid source for large record
+PP534167.1,"Hygroryza aristata mitochondrion, complete genome",mitochondrion,circular,587847,4,4,no approved plastid source for large record
+OQ518236.1,"Hyparrhenia welwitschii chloroplast, partial genome",plastid:chloroplast,circular,139405,4,3,plastid source and complete verified CDS
+OQ518231.1,"Hyparrhenia subplumosa chloroplast, partial genome",plastid:chloroplast,circular,139423,4,3,plastid source and complete verified CDS
+OQ518213.1,"Hyparrhenia glabriuscula chloroplast, partial genome",plastid:chloroplast,circular,138535,4,3,plastid source and complete verified CDS
+OQ518188.1,"Andropogon mannii chloroplast, partial genome",plastid:chloroplast,circular,139852,4,3,plastid source and complete verified CDS
+OQ518168.1,"Schizachyrium schweinfurthii chloroplast, partial genome",plastid:chloroplast,circular,139586,4,3,plastid source and complete verified CDS
+OQ518155.1,"Schizachyrium jeffreysii chloroplast, partial genome",plastid:chloroplast,circular,138916,4,3,plastid source and complete verified CDS
+OQ440001.1,"Anatherum longiberbe isolate TK728 chloroplast, partial genome",plastid:chloroplast,linear,140775,4,3,plastid source and complete verified CDS
+OQ439992.1,"Andropogon durifolius isolate TK401 chloroplast, partial genome",plastid:chloroplast,linear,140516,4,3,plastid source and complete verified CDS
+LS975137.1,"Miscanthus transmorrisonensis genome assembly, organelle: plastid",plastid,circular,141263,4,3,plastid source and complete verified CDS
+LS975132.1,"Saccharum hybrid cultivar genome assembly, organelle: plastid",plastid,circular,141181,4,3,plastid source and complete verified CDS
+OP580977.1,"Indocalamus longiauritus chloroplast, partial genome",plastid:chloroplast,circular,139697,4,3,plastid source and complete verified CDS
+NC_056367.1,"Chrysopogon zizanioides mitochondrion, complete genome",mitochondrion,circular,551622,4,4,no approved plastid source for large record
+NC_036837.1,"Brachypodium stacei chloroplast genome, ecotype ABR114",plastid:chloroplast,circular,136330,4,2,plastid source and complete verified CDS
+NC_035753.1,Miscanthus x giganteus complete chloroplast genome,plastid:chloroplast,circular,141345,4,2,plastid source and complete verified CDS
+NC_035751.1,Miscanthus junceus complete chloroplast genome,plastid:chloroplast,circular,141149,4,2,plastid source and complete verified CDS
+NC_035750.1,"Miscanthus floridulus complete chloroplast genome, cultivar PI295762",plastid:chloroplast,circular,141356,4,2,plastid source and complete verified CDS
+MZ161092.1,"Stipa capillata clone contig 4 mitochondrion, partial sequence",mitochondrion,linear,66852,4,4,no approved plastid source for large record
+MT942632.1,"Schizachyrium sanguineum chloroplast, partial genome",plastid:chloroplast,circular,139319,4,3,plastid source and complete verified CDS
+MT942631.1,"Andropogon hallii chloroplast, partial genome",plastid:chloroplast,circular,134274,4,3,plastid source and complete verified CDS
+MT942630.1,"Sarga versicolor chloroplast, partial genome",plastid:chloroplast,circular,140930,4,3,plastid source and complete verified CDS
+MT942629.1,"Steinchisma decipiens chloroplast, partial genome",plastid:chloroplast,circular,140021,4,3,plastid source and complete verified CDS
+MT942628.1,"Coix aquatica chloroplast, partial genome",plastid:chloroplast,circular,140995,4,3,plastid source and complete verified CDS
+MT942627.1,"Dichanthium sericeum chloroplast, partial genome",plastid:chloroplast,circular,137987,4,3,plastid source and complete verified CDS
+MT610100.1,"Loxodera bovonei isolate TK536 chloroplast, partial genome",plastid:chloroplast,circular,140480,4,3,plastid source and complete verified CDS
+MT610099.1,"Vossia cuspidata isolate TK180 chloroplast, partial genome",plastid:chloroplast,circular,137972,4,3,plastid source and complete verified CDS
+MT610098.1,"Thyrsia huillensis isolate TK024 chloroplast, partial genome",plastid:chloroplast,circular,140453,4,3,plastid source and complete verified CDS
+MT610097.1,"Hyparrhenia rufa isolate TK108 chloroplast, partial genome",plastid:chloroplast,circular,138643,4,3,plastid source and complete verified CDS
+MT610096.1,"Tripsacum australe isolate TK174 chloroplast, partial genome",plastid:chloroplast,circular,140788,4,3,plastid source and complete verified CDS
+MT610095.1,"Anatherum eucomum isolate TK001 chloroplast, partial genome",plastid:chloroplast,circular,140492,4,3,plastid source and complete verified CDS
+MT610094.1,"Loxodera caespitosa isolate TK304 chloroplast, partial genome",plastid:chloroplast,circular,139539,4,3,plastid source and complete verified CDS
+MT610093.1,"Hackelochloa granularis isolate TK205 chloroplast, partial genome",plastid:chloroplast,circular,140515,4,3,plastid source and complete verified CDS
+MT610092.1,"Loxodera bovonei isolate TK520 chloroplast, partial genome",plastid:chloroplast,circular,140551,4,3,plastid source and complete verified CDS
+MT610091.1,"Zea diploperennis isolate TK043 chloroplast, partial genome",plastid:chloroplast,circular,140783,4,3,plastid source and complete verified CDS
+MT610090.1,"Rhytachne rottboellioides isolate TK027 chloroplast, partial genome",plastid:chloroplast,circular,137047,4,3,plastid source and complete verified CDS
+MT610089.1,"Thelepogon elegans isolate TK257 chloroplast, partial genome",plastid:chloroplast,circular,140154,4,3,plastid source and complete verified CDS
+MT610088.1,"Sorghastrum nutans isolate TK035 chloroplast, partial genome",plastid:chloroplast,circular,140906,4,3,plastid source and complete verified CDS
+MT610087.1,"Chionachne koenigii isolate TK057 chloroplast, partial genome",plastid:chloroplast,circular,140306,4,3,plastid source and complete verified CDS
+MT610086.1,"Apogonia lepidura isolate TK059 chloroplast, partial genome",plastid:chloroplast,circular,140720,4,3,plastid source and complete verified CDS
+MT610085.1,"Anadelphia scyphofera isolate Pasquet 1237 chloroplast, partial genome",plastid:chloroplast,circular,138534,4,3,plastid source and complete verified CDS
+MT610084.1,"Tripsacum dactyloides var. floridanum isolate TK109 chloroplast, partial genome",plastid:chloroplast,circular,140959,4,3,plastid source and complete verified CDS
+MT610083.1,"Capillipedium spicigerum isolate TK090 chloroplast, partial genome",plastid:chloroplast,circular,138282,4,3,plastid source and complete verified CDS
+MT610082.1,"Sorghum sorghoides isolate TK293 chloroplast, partial genome",plastid:chloroplast,circular,140847,4,3,plastid source and complete verified CDS
+MT610081.1,"Vossia cuspidata isolate TK282 chloroplast, partial genome",plastid:chloroplast,circular,137999,4,3,plastid source and complete verified CDS
+MT610080.1,"Sorghastrum elliottii isolate TK187 chloroplast, partial genome",plastid:chloroplast,circular,141129,4,3,plastid source and complete verified CDS
+MT610079.1,"Homozeugos eylesii isolate TK258 chloroplast, partial genome",plastid:chloroplast,circular,140561,4,3,plastid source and complete verified CDS
+MT610078.1,"Diectomis fastigiata isolate TK239 chloroplast, partial genome",plastid:chloroplast,circular,138598,4,3,plastid source and complete verified CDS
+MT610077.1,"Elionurus muticus isolate TK015 chloroplast, partial genome",plastid:chloroplast,circular,140368,4,3,plastid source and complete verified CDS
+MT610076.1,"Sehima nervosa isolate TK034 chloroplast, partial genome",plastid:chloroplast,circular,140451,4,3,plastid source and complete verified CDS
+MT610075.1,"Paspalum malacophyllum isolate TK058 chloroplast, partial genome",plastid:chloroplast,circular,143428,4,3,plastid source and complete verified CDS
+MT610074.1,"Monocymbium ceresiiforme isolate TK203 chloroplast, partial genome",plastid:chloroplast,circular,138471,4,3,plastid source and complete verified CDS
+MT610073.1,"Mnesithea formosa isolate TK212 chloroplast, partial genome",plastid:chloroplast,circular,137525,4,3,plastid source and complete verified CDS
+MT610072.1,"Andropterum stolzii isolate TK050 chloroplast, partial genome",plastid:chloroplast,circular,140468,4,3,plastid source and complete verified CDS
+MT610071.1,"Tripsacum andersonii isolate TK118 chloroplast, partial genome",plastid:chloroplast,circular,141021,4,3,plastid source and complete verified CDS
+MT610070.1,"Hyperthelia dissoluta isolate TK204 chloroplast, partial genome",plastid:chloroplast,circular,139162,4,3,plastid source and complete verified CDS
+MT610069.1,"Urelytrum digitatum isolate TK042 chloroplast, partial genome",plastid:chloroplast,circular,140488,4,3,plastid source and complete verified CDS
+MT610068.1,"Tripsacum cundinamarcae isolate TK175 chloroplast, partial genome",plastid:chloroplast,circular,141000,4,3,plastid source and complete verified CDS
+MT610067.1,"Dichanthium annulatum isolate TK013 chloroplast, partial genome",plastid:chloroplast,circular,138116,4,3,plastid source and complete verified CDS
+MT610066.1,"Miscanthus ecklonii isolate TK089 chloroplast, partial genome",plastid:chloroplast,circular,141132,4,3,plastid source and complete verified CDS
+MT610065.1,"Trachypogon chevalieri isolate TK281 chloroplast, partial genome",plastid:chloroplast,circular,140727,4,3,plastid source and complete verified CDS
+MT610064.1,"Tripsacum pilosum isolate TK173 chloroplast, partial genome",plastid:chloroplast,circular,140923,4,3,plastid source and complete verified CDS
+MT610063.1,"Hemarthria uncinata isolate TK071 chloroplast, partial genome",plastid:chloroplast,circular,140448,4,3,plastid source and complete verified CDS
+MT610062.1,"Ischaemum rugosum isolate TK186 chloroplast, partial genome",plastid:chloroplast,circular,140014,4,3,plastid source and complete verified CDS
+MT610061.1,"Polytrias indica isolate TK073 chloroplast, partial genome",plastid:chloroplast,circular,140102,4,3,plastid source and complete verified CDS
+MT610060.1,"Tripsacum peruvianum isolate TK117 chloroplast, partial genome",plastid:chloroplast,circular,141045,4,3,plastid source and complete verified CDS
+MT610059.1,"Jardinea congoensis isolate TK298 chloroplast, partial genome",plastid:chloroplast,circular,140427,4,3,plastid source and complete verified CDS
+MT610058.1,"Apluda mutica isolate TK100 chloroplast, partial genome",plastid:chloroplast,circular,140556,4,3,plastid source and complete verified CDS
+MT610057.1,"Oxyrhachis gracillima isolate TK303 chloroplast, partial genome",plastid:chloroplast,circular,140497,4,3,plastid source and complete verified CDS
+MT610056.1,"Diheteropogon hagerupii isolate TK183 chloroplast, partial genome",plastid:chloroplast,circular,139112,4,3,plastid source and complete verified CDS
+MT610055.1,"Hemarthria compressa isolate TK111 chloroplast, partial genome",plastid:chloroplast,circular,140418,4,3,plastid source and complete verified CDS
+MT610054.1,"Hemarthria altissima isolate TK036 chloroplast, partial genome",plastid:chloroplast,circular,140437,4,3,plastid source and complete verified CDS
+MT610053.1,"Elionurus tripsacoides isolate TK198 chloroplast, partial genome",plastid:chloroplast,circular,140250,4,3,plastid source and complete verified CDS
+MT610052.1,"Apogonia selloana isolate TK074 chloroplast, partial genome",plastid:chloroplast,circular,140210,4,3,plastid source and complete verified CDS
+MT610051.1,"Cymbopogon martini isolate TK048 chloroplast, partial genome",plastid:chloroplast,circular,139839,4,3,plastid source and complete verified CDS
+MT610050.1,"Urelytrum agropyroides isolate TK221 chloroplast, partial genome",plastid:chloroplast,circular,140259,4,3,plastid source and complete verified CDS
+MT610049.1,"Bothriochloa bladhii isolate TK087 chloroplast, partial genome",plastid:chloroplast,circular,138206,4,3,plastid source and complete verified CDS
+MT610048.1,"Dimeria lawsonii isolate TK508 chloroplast, partial genome",plastid:chloroplast,circular,140764,4,3,plastid source and complete verified CDS
+MT610047.1,"Arundinella nepalensis isolate TK115 chloroplast, partial genome",plastid:chloroplast,circular,140399,4,3,plastid source and complete verified CDS
+MT610046.1,"Rottboellia cochinchinensis isolate TK193 chloroplast, partial genome",plastid:chloroplast,circular,140336,4,3,plastid source and complete verified CDS
+MT610045.1,"Microstegium vimineum isolate TK124 chloroplast, partial genome",plastid:chloroplast,circular,140726,4,3,plastid source and complete verified CDS
+MT610044.1,"Elymandra grallata isolate TK254 chloroplast, partial genome",plastid:chloroplast,circular,139871,4,3,plastid source and complete verified CDS
+MT610043.1,"Euclasta condylotricha isolate TK232 chloroplast, partial genome",plastid:chloroplast,circular,138352,4,3,plastid source and complete verified CDS
+MT610042.1,"Hyparrhenia hirta isolate TK095 chloroplast, partial genome",plastid:chloroplast,circular,139396,4,3,plastid source and complete verified CDS
+MT119357.1,"Parapholis strigosa plastid, partial genome",plastid,circular,136895,4,3,plastid source and complete verified CDS
+MT089570.1,"Thinopyrum pycnanthum plastid, partial genome",plastid,circular,134902,4,3,plastid source and complete verified CDS
+MT089566.1,"Dasypyrum villosum plastid, partial genome",plastid,circular,134995,4,3,plastid source and complete verified CDS
+LT996916.1,"Andropogon virginicus genome assembly, organelle: plastid",plastid,circular,140665,4,3,plastid source and complete verified CDS
+LS975135.1,"Miscanthus floridulus genome assembly, organelle: plastid",plastid,circular,141264,4,3,plastid source and complete verified CDS
+LS975134.1,"Miscanthus sacchariflorus genome assembly, organelle: plastid",plastid,circular,141425,4,3,plastid source and complete verified CDS
+LS398102.1,"Miscanthus oligostachyus genome assembly, organelle: plastid",plastid,circular,141387,4,3,plastid source and complete verified CDS
+LS398101.1,"Miscanthus sinensis genome assembly, organelle: plastid",plastid,circular,141294,4,3,plastid source and complete verified CDS
+MN635785.1,"Chrysopogon zizanioides mitochondrion, complete genome",mitochondrion,circular,551622,4,4,no approved plastid source for large record
+LR537510.1,"Brachypodium hybridum genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,136328,4,3,plastid source and complete verified CDS
+LR537509.1,"Brachypodium hybridum genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,136328,4,3,plastid source and complete verified CDS
+LR537508.1,"Brachypodium hybridum genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,136328,4,3,plastid source and complete verified CDS
+LR537507.1,"Brachypodium hybridum genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,136327,4,3,plastid source and complete verified CDS
+LR537506.1,"Brachypodium hybridum genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135145,4,3,plastid source and complete verified CDS
+LR537505.1,"Brachypodium hybridum genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,136329,4,3,plastid source and complete verified CDS
+LR537504.1,"Brachypodium hybridum genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135423,4,3,plastid source and complete verified CDS
+LR537503.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135146,4,3,plastid source and complete verified CDS
+LR537502.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135162,4,3,plastid source and complete verified CDS
+LR537501.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135147,4,3,plastid source and complete verified CDS
+LR537500.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135159,4,3,plastid source and complete verified CDS
+LR537499.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135150,4,3,plastid source and complete verified CDS
+LR537498.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135140,4,3,plastid source and complete verified CDS
+LR537497.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135196,4,3,plastid source and complete verified CDS
+LR537496.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135133,4,3,plastid source and complete verified CDS
+LR537495.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135145,4,3,plastid source and complete verified CDS
+LR537494.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135150,4,3,plastid source and complete verified CDS
+LR537493.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135059,4,3,plastid source and complete verified CDS
+LR537492.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135137,4,3,plastid source and complete verified CDS
+LR537491.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135155,4,3,plastid source and complete verified CDS
+LR537490.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135155,4,3,plastid source and complete verified CDS
+LR537489.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135158,4,3,plastid source and complete verified CDS
+LR537488.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135185,4,3,plastid source and complete verified CDS
+LR537487.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135186,4,3,plastid source and complete verified CDS
+LR537485.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135043,4,3,plastid source and complete verified CDS
+LR537484.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135147,4,3,plastid source and complete verified CDS
+LR537483.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135157,4,3,plastid source and complete verified CDS
+LR537482.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135158,4,3,plastid source and complete verified CDS
+LR537481.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135186,4,3,plastid source and complete verified CDS
+LR537480.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135124,4,3,plastid source and complete verified CDS
+LR537479.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135186,4,3,plastid source and complete verified CDS
+LR537478.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135187,4,3,plastid source and complete verified CDS
+LR537477.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135167,4,3,plastid source and complete verified CDS
+LR537476.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135194,4,3,plastid source and complete verified CDS
+LR537475.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135186,4,3,plastid source and complete verified CDS
+LR537474.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135159,4,3,plastid source and complete verified CDS
+LR537473.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135186,4,3,plastid source and complete verified CDS
+LR537472.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135159,4,3,plastid source and complete verified CDS
+LR537471.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135194,4,3,plastid source and complete verified CDS
+LR537470.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135031,4,3,plastid source and complete verified CDS
+LR537469.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135132,4,3,plastid source and complete verified CDS
+LR537468.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135159,4,3,plastid source and complete verified CDS
+LR537467.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135215,4,3,plastid source and complete verified CDS
+LR537466.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135145,4,3,plastid source and complete verified CDS
+LR537465.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135132,4,3,plastid source and complete verified CDS
+LR537464.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135150,4,3,plastid source and complete verified CDS
+LR537463.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135042,4,3,plastid source and complete verified CDS
+LR537462.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135152,4,3,plastid source and complete verified CDS
+LR537461.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135042,4,3,plastid source and complete verified CDS
+LR537460.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135042,4,3,plastid source and complete verified CDS
+LR537459.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135180,4,3,plastid source and complete verified CDS
+LR537458.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135186,4,3,plastid source and complete verified CDS
+LR537457.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135143,4,3,plastid source and complete verified CDS
+LR537456.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135186,4,3,plastid source and complete verified CDS
+LR537455.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135142,4,3,plastid source and complete verified CDS
+LR537454.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135188,4,3,plastid source and complete verified CDS
+LR537453.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135160,4,3,plastid source and complete verified CDS
+LR537452.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135194,4,3,plastid source and complete verified CDS
+LR537451.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135180,4,3,plastid source and complete verified CDS
+LR537450.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135171,4,3,plastid source and complete verified CDS
+LR537449.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135165,4,3,plastid source and complete verified CDS
+LR537448.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135186,4,3,plastid source and complete verified CDS
+LR537447.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135160,4,3,plastid source and complete verified CDS
+LR537446.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135160,4,3,plastid source and complete verified CDS
+LR537486.1,"Brachypodium distachyon genome assembly, organelle: plastid:chloroplast",plastid:chloroplast,linear,135170,4,3,plastid source and complete verified CDS
+MN420499.1,UNVERIFIED: Campeiostachys dahurica var. tangutorum chloroplast sequence,plastid:chloroplast,linear,134949,4,3,plastid source and complete verified CDS
+MN204508.1,UNVERIFIED: Saccharum spontaneum chloroplast sequence,plastid:chloroplast,circular,141181,4,3,plastid source and complete verified CDS
+MN204507.1,UNVERIFIED: Saccharum officinarum chloroplast sequence,plastid:chloroplast,circular,141187,4,3,plastid source and complete verified CDS
+MN608168.1,UNVERIFIED: Poa orinosa chloroplast sequence,plastid:chloroplast,circular,135659,4,3,plastid source and complete verified CDS
+MN608167.1,UNVERIFIED: Poa elanata chloroplast sequence,plastid:chloroplast,circular,135676,4,3,plastid source and complete verified CDS
+MN608166.1,UNVERIFIED: Poa malaca chloroplast sequence,plastid:chloroplast,circular,135667,4,3,plastid source and complete verified CDS
+MN608165.1,UNVERIFIED: Poa crymophila chloroplast sequence,plastid:chloroplast,circular,135658,4,3,plastid source and complete verified CDS
+MN608164.1,UNVERIFIED: Poa paucifolia chloroplast sequence,plastid:chloroplast,circular,135632,4,3,plastid source and complete verified CDS
+MN608163.1,UNVERIFIED: Poa megalothyrsa chloroplast sequence,plastid:chloroplast,circular,135662,4,3,plastid source and complete verified CDS
+MN608162.1,UNVERIFIED: Poa sp. LW-2019a chloroplast sequence,plastid:chloroplast,circular,135656,4,3,plastid source and complete verified CDS
+MN608161.1,UNVERIFIED: Poa sinoglauca chloroplast sequence,plastid:chloroplast,circular,135663,4,3,plastid source and complete verified CDS
+MN608160.1,UNVERIFIED: Poa sphondylodes chloroplast sequence,plastid:chloroplast,circular,135668,4,3,plastid source and complete verified CDS
+MN608159.1,UNVERIFIED: Poa pratensis chloroplast sequence,plastid:chloroplast,circular,135611,4,3,plastid source and complete verified CDS
+MN608157.1,UNVERIFIED: Poa pagophila chloroplast sequence,plastid:chloroplast,circular,135669,4,3,plastid source and complete verified CDS
+MH820375.1,UNVERIFIED: Miscanthus lutarioriparius chloroplast sequence,plastid:chloroplast,circular,141350,4,3,plastid source and complete verified CDS
+MH036257.1,"Eriachne nodosa chloroplast, partial genome",plastid:chloroplast,circular,134676,4,3,plastid source and complete verified CDS
+LS398104.1,"Sorghum versicolor genome assembly, organelle: plastid",plastid,circular,140951,4,3,plastid source and complete verified CDS
+LT996893.1,"Tripsacum dactyloides genome assembly, organelle: plastid",plastid,circular,141030,4,3,plastid source and complete verified CDS
+LT996892.1,"Tripsacum dactyloides var. meridionale genome assembly, organelle: plastid",plastid,circular,141012,4,3,plastid source and complete verified CDS
+LS975138.1,"Saccharum spontaneum genome assembly, organelle: plastid",plastid,circular,141233,4,3,plastid source and complete verified CDS
+LS975136.1,"Saccharum spontaneum genome assembly, organelle: plastid",plastid,circular,141153,4,3,plastid source and complete verified CDS
+LS975133.1,"Saccharum arundinaceum genome assembly, organelle: plastid",plastid,circular,141163,4,3,plastid source and complete verified CDS
+LS975131.1,"Saccharum spontaneum genome assembly, organelle: plastid",plastid,circular,141348,4,3,plastid source and complete verified CDS
+LS975130.1,"Saccharum spontaneum genome assembly, organelle: plastid",plastid,circular,141371,4,3,plastid source and complete verified CDS
+LS975129.1,"Saccharum hybrid cultivar genome assembly, organelle: plastid",plastid,circular,141095,4,3,plastid source and complete verified CDS
+LS975128.1,"Saccharum spontaneum genome assembly, organelle: plastid",plastid,circular,141280,4,3,plastid source and complete verified CDS
+LS975126.1,"Saccharum spontaneum genome assembly, organelle: plastid",plastid,circular,141206,4,3,plastid source and complete verified CDS
+LS975125.1,"Polytrias indica genome assembly, organelle: plastid",plastid,circular,140082,4,3,plastid source and complete verified CDS
+LS975122.1,"Saccharum spontaneum genome assembly, organelle: plastid",plastid,circular,141319,4,3,plastid source and complete verified CDS
+LS974682.1,"Miscanthus capensis genome assembly, organelle: plastid",plastid,circular,140484,4,3,plastid source and complete verified CDS
+LS974681.1,"Saccharum spontaneum genome assembly, organelle: plastid",plastid,circular,141407,4,3,plastid source and complete verified CDS
+LS974680.1,"Miscanthus capensis genome assembly, organelle: plastid",plastid,circular,141213,4,3,plastid source and complete verified CDS
+LS974679.1,"Saccharum rufipilum genome assembly, organelle: plastid",plastid,circular,141105,4,3,plastid source and complete verified CDS
+LS974678.1,"Tripidium ravennae genome assembly, organelle: plastid",plastid,circular,141242,4,3,plastid source and complete verified CDS
+LS974677.1,"Saccharum procerum genome assembly, organelle: plastid",plastid,circular,141167,4,3,plastid source and complete verified CDS
+LS974676.1,"Saccharum arundinaceum genome assembly, organelle: plastid",plastid,circular,141150,4,3,plastid source and complete verified CDS
+LS974675.1,"Saccharum arundinaceum genome assembly, organelle: plastid",plastid,circular,141154,4,3,plastid source and complete verified CDS
+LS974674.1,"Saccharum kanashiroi genome assembly, organelle: plastid",plastid,circular,141186,4,3,plastid source and complete verified CDS
+LS423604.1,"Sorghum propinquum genome assembly, organelle: plastid",plastid,circular,140753,4,3,plastid source and complete verified CDS
+LS398107.1,"Sorghum timorense genome assembly, organelle: plastid",plastid,circular,140682,4,3,plastid source and complete verified CDS
+LS398106.1,"Sorghum x drummondii genome assembly, organelle: plastid",plastid,circular,140754,4,3,plastid source and complete verified CDS
+LS398105.1,"Sorghum halepense genome assembly, organelle: plastid",plastid,circular,140810,4,3,plastid source and complete verified CDS
+LS398103.1,"Sorghum arundinaceum genome assembly, organelle: plastid",plastid,circular,140821,4,3,plastid source and complete verified CDS
+PQIB02001306.1,"Panicum miliaceum PmC chloroplast, whole genome sequence",plastid:chloroplast,circular,140048,4,3,plastid source and complete verified CDS
+MH394381.1,"Indosasa sinica chloroplast, partial genome",plastid:chloroplast,circular,139948,4,3,plastid source and complete verified CDS
+MG251722.1,UNVERIFIED: Oryza sp. WR-242 chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+MG251721.1,UNVERIFIED: Oryza sp. WR-260 chloroplast sequence,plastid:chloroplast,linear,134578,4,3,plastid source and complete verified CDS
+MG251720.1,UNVERIFIED: Oryza sp. WR-162 chloroplast sequence,plastid:chloroplast,linear,134538,4,3,plastid source and complete verified CDS
+MG251719.1,UNVERIFIED: Oryza sp. WR-31 chloroplast sequence,plastid:chloroplast,linear,134550,4,3,plastid source and complete verified CDS
+MG251718.1,UNVERIFIED: Oryza sp. WR-83 chloroplast sequence,plastid:chloroplast,linear,134553,4,3,plastid source and complete verified CDS
+MG251717.1,UNVERIFIED: Oryza sp. WR-52 chloroplast sequence,plastid:chloroplast,linear,134543,4,3,plastid source and complete verified CDS
+MG251716.1,UNVERIFIED: Oryza sp. WR-44 chloroplast sequence,plastid:chloroplast,linear,134544,4,3,plastid source and complete verified CDS
+MG251715.1,UNVERIFIED: Oryza sp. WR-285 chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+MG251714.1,UNVERIFIED: Oryza sp. WR-141B chloroplast sequence,plastid:chloroplast,linear,134449,4,3,plastid source and complete verified CDS
+MG251713.1,UNVERIFIED: Oryza sp. WR-111 chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+MG251712.1,UNVERIFIED: Oryza sp. WR-153 chloroplast sequence,plastid:chloroplast,linear,134542,4,3,plastid source and complete verified CDS
+MG251711.1,UNVERIFIED: Oryza sp. WR-213 chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+MG251710.1,UNVERIFIED: Oryza sp. WR-261 chloroplast sequence,plastid:chloroplast,linear,134553,4,3,plastid source and complete verified CDS
+MG251709.1,UNVERIFIED: Oryza sp. WR-172 chloroplast sequence,plastid:chloroplast,linear,134550,4,3,plastid source and complete verified CDS
+MG251708.1,UNVERIFIED: Oryza sp. WR-8 chloroplast sequence,plastid:chloroplast,linear,134559,4,3,plastid source and complete verified CDS
+MG251707.1,UNVERIFIED: Oryza sp. WR-91 chloroplast sequence,plastid:chloroplast,linear,134547,4,3,plastid source and complete verified CDS
+MG251706.1,UNVERIFIED: Oryza sp. WR-121 chloroplast sequence,plastid:chloroplast,linear,134578,4,3,plastid source and complete verified CDS
+MG251705.1,UNVERIFIED: Oryza sp. WR-271 chloroplast sequence,plastid:chloroplast,linear,134553,4,3,plastid source and complete verified CDS
+MG251704.1,UNVERIFIED: Oryza sp. WR-207 chloroplast sequence,plastid:chloroplast,linear,134556,4,3,plastid source and complete verified CDS
+MG251703.1,UNVERIFIED: Oryza sp. WR-193 chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+MG251702.1,UNVERIFIED: Oryza sp. WR-74 chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+MG251701.1,UNVERIFIED: Oryza sp. WR-103 chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+MG251700.1,UNVERIFIED: Oryza sp. WR-20B chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+MG251699.1,UNVERIFIED: Oryza sp. WR-133 chloroplast sequence,plastid:chloroplast,linear,134549,4,3,plastid source and complete verified CDS
+MG251698.1,UNVERIFIED: Oryza sp. WR-231 chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+MG251697.1,UNVERIFIED: Oryza sp. WR-221 chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+MG251696.1,UNVERIFIED: Oryza sp. WR-65 chloroplast sequence,plastid:chloroplast,linear,134547,4,3,plastid source and complete verified CDS
+MG251695.1,UNVERIFIED: Oryza sp. WR-24B chloroplast sequence,plastid:chloroplast,linear,134542,4,3,plastid source and complete verified CDS
+MG251694.1,UNVERIFIED: Oryza sp. WR-182 chloroplast sequence,plastid:chloroplast,linear,134548,4,3,plastid source and complete verified CDS
+LT558636.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR9K",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558635.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR5I",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558634.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR3C",plastid:chloroplast,circular,134991,4,3,plastid source and complete verified CDS
+LT558633.1,"Brachypodium distachyon chloroplast genome, ecotype Adi10",plastid:chloroplast,circular,135155,4,3,plastid source and complete verified CDS
+LT558632.1,"Brachypodium distachyon chloroplast genome, ecotype Adi12",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558631.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR13C",plastid:chloroplast,circular,135048,4,3,plastid source and complete verified CDS
+LT558630.1,"Brachypodium distachyon chloroplast genome, ecotype Uni2",plastid:chloroplast,circular,135106,4,3,plastid source and complete verified CDS
+LT558629.1,"Brachypodium distachyon chloroplast genome, ecotype Tek2",plastid:chloroplast,circular,135159,4,3,plastid source and complete verified CDS
+LT558628.1,"Brachypodium distachyon chloroplast genome, ecotype Tek4",plastid:chloroplast,circular,135159,4,3,plastid source and complete verified CDS
+LT558627.1,"Brachypodium distachyon chloroplast genome, ecotype Sig2",plastid:chloroplast,circular,135149,4,3,plastid source and complete verified CDS
+LT558626.1,"Brachypodium distachyon chloroplast genome, ecotype S8iiC",plastid:chloroplast,circular,135145,4,3,plastid source and complete verified CDS
+LT558625.1,"Brachypodium distachyon chloroplast genome, ecotype RON4",plastid:chloroplast,circular,135144,4,3,plastid source and complete verified CDS
+LT558624.1,"Brachypodium hybridum chloroplast genome, ecotype Pob1",plastid:chloroplast,circular,136327,4,3,plastid source and complete verified CDS
+LT558623.1,"Brachypodium distachyon chloroplast genome, ecotype Per1",plastid:chloroplast,circular,134999,4,3,plastid source and complete verified CDS
+LT558622.1,"Brachypodium distachyon chloroplast genome, ecotype Mur1",plastid:chloroplast,circular,135174,4,3,plastid source and complete verified CDS
+LT558621.1,"Brachypodium distachyon chloroplast genome, ecotype Mon3",plastid:chloroplast,circular,135140,4,3,plastid source and complete verified CDS
+LT558620.1,"Brachypodium distachyon chloroplast genome, ecotype Mig3",plastid:chloroplast,circular,135116,4,3,plastid source and complete verified CDS
+LT558619.1,"Brachypodium distachyon chloroplast genome, ecotype Luc1",plastid:chloroplast,circular,135123,4,3,plastid source and complete verified CDS
+LT558618.1,"Brachypodium distachyon chloroplast genome, ecotype Koz3",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558617.1,"Brachypodium distachyon chloroplast genome, ecotype Koz1",plastid:chloroplast,circular,135137,4,3,plastid source and complete verified CDS
+LT558616.1,"Brachypodium distachyon chloroplast genome, ecotype Kah5",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558615.1,"Brachypodium distachyon chloroplast genome, ecotype Kah1",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558614.1,"Brachypodium distachyon chloroplast genome, ecotype Jer-1",plastid:chloroplast,circular,135161,4,3,plastid source and complete verified CDS
+LT558613.1,"Brachypodium distachyon chloroplast genome, ecotype Foz1",plastid:chloroplast,circular,135149,4,3,plastid source and complete verified CDS
+LT558612.1,"Brachypodium distachyon chloroplast genome, ecotype Bis1",plastid:chloroplast,circular,135044,4,3,plastid source and complete verified CDS
+LT558611.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR13A",plastid:chloroplast,circular,135044,4,3,plastid source and complete verified CDS
+LT558610.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR12C",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558609.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR11I",plastid:chloroplast,circular,135157,4,3,plastid source and complete verified CDS
+LT558608.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR11G",plastid:chloroplast,circular,135157,4,3,plastid source and complete verified CDS
+LT558607.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR11A",plastid:chloroplast,circular,135156,4,3,plastid source and complete verified CDS
+LT558606.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR10C",plastid:chloroplast,circular,135078,4,3,plastid source and complete verified CDS
+LT558605.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR8I",plastid:chloroplast,circular,135159,4,3,plastid source and complete verified CDS
+LT558604.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR7A",plastid:chloroplast,circular,135141,4,3,plastid source and complete verified CDS
+LT558603.1,"Brachypodium hybridum chloroplast genome, ecotype BdTR6G",plastid:chloroplast,circular,136326,4,3,plastid source and complete verified CDS
+LT558602.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR2G",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558601.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR2B",plastid:chloroplast,circular,135185,4,3,plastid source and complete verified CDS
+LT558600.1,"Brachypodium distachyon chloroplast genome, ecotype BdTR1I",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558599.1,"Brachypodium distachyon chloroplast genome, ecotype Bd30-1",plastid:chloroplast,circular,135133,4,3,plastid source and complete verified CDS
+LT558598.1,"Brachypodium distachyon chloroplast genome, ecotype Bd29-1",plastid:chloroplast,circular,135049,4,3,plastid source and complete verified CDS
+LT558597.1,"Brachypodium distachyon chloroplast genome, ecotype Bd21-Control",plastid:chloroplast,circular,135202,4,3,plastid source and complete verified CDS
+LT558596.1,"Brachypodium distachyon chloroplast genome, ecotype Bd21-3",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558595.1,"Brachypodium distachyon chloroplast genome, ecotype Bd18-1",plastid:chloroplast,circular,135191,4,3,plastid source and complete verified CDS
+LT558594.1,"Brachypodium distachyon chloroplast genome, ecotype Bd3-1",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558593.1,"Brachypodium distachyon chloroplast genome, ecotype Bd2-3",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558592.1,"Brachypodium distachyon chloroplast genome, ecotype Bd1-1",plastid:chloroplast,circular,135039,4,3,plastid source and complete verified CDS
+LT558591.1,"Brachypodium distachyon chloroplast genome, ecotype Arn1",plastid:chloroplast,circular,135116,4,3,plastid source and complete verified CDS
+LT558590.1,"Brachypodium distachyon chloroplast genome, ecotype Adi2",plastid:chloroplast,circular,135186,4,3,plastid source and complete verified CDS
+LT558589.1,"Brachypodium stacei chloroplast genome, ecotype ABR114",plastid:chloroplast,circular,136330,4,3,plastid source and complete verified CDS
+LT558588.1,"Brachypodium distachyon chloroplast genome, ecotype ABR8",plastid:chloroplast,circular,135214,4,3,plastid source and complete verified CDS
+LT558587.1,"Brachypodium distachyon chloroplast genome, ecotype ABR7",plastid:chloroplast,circular,135125,4,3,plastid source and complete verified CDS
+LT558586.1,"Brachypodium distachyon chloroplast genome, ecotype ABR5",plastid:chloroplast,circular,135187,4,3,plastid source and complete verified CDS
+LT558585.1,"Brachypodium distachyon chloroplast genome, ecotype ABR4",plastid:chloroplast,circular,135091,4,3,plastid source and complete verified CDS
+LT558584.1,"Brachypodium distachyon chloroplast genome, ecotype ABR3",plastid:chloroplast,circular,135147,4,3,plastid source and complete verified CDS
+LT558583.1,"Brachypodium distachyon chloroplast genome, ecotype ABR2",plastid:chloroplast,circular,135170,4,3,plastid source and complete verified CDS
+KY126307.1,Agropyron cristatum PI598628 complete plastid genome,plastid:chloroplast,circular,135554,4,3,plastid source and complete verified CDS
+MF140336.1,UNVERIFIED: Saccharum officinarum clone 82-72 chloroplast sequence,plastid:chloroplast,linear,142234,4,3,plastid source and complete verified CDS
+LN869230.1,Miscanthus x giganteus complete chloroplast genome,plastid:chloroplast,circular,141345,4,3,plastid source and complete verified CDS
+LN869229.1,Miscanthus transmorrisonensis complete chloroplast genome,plastid:chloroplast,circular,141266,4,3,plastid source and complete verified CDS
+LN869228.1,"Miscanthus sinensis subsp. sinensis complete chloroplast genome, cultivar Zebrinus",plastid:chloroplast,circular,141318,4,3,plastid source and complete verified CDS
+LN869227.1,"Miscanthus sinensis subsp. sinensis complete chloroplast genome, cultivar Strictus",plastid:chloroplast,circular,141409,4,3,plastid source and complete verified CDS
+LN869226.1,"Miscanthus sinensis subsp. sinensis complete chloroplast genome, cultivar Roland",plastid:chloroplast,circular,141318,4,3,plastid source and complete verified CDS
+LN869225.1,"Miscanthus sinensis subsp. sinensis complete chloroplast genome, cultivar Rigoletto",plastid:chloroplast,circular,141296,4,3,plastid source and complete verified CDS
+LN869224.1,"Miscanthus sinensis var. purpurascens complete chloroplast genome, cultivar EF456",plastid:chloroplast,circular,141371,4,3,plastid source and complete verified CDS
+LN869223.1,"Miscanthus sinensis subsp. sinensis complete chloroplast genome, cultivar Nippon",plastid:chloroplast,circular,141296,4,3,plastid source and complete verified CDS
+LN869222.1,"Miscanthus sinensis subsp. sinensis complete chloroplast genome, cultivar Malepartus",plastid:chloroplast,circular,141296,4,3,plastid source and complete verified CDS
+LN869221.1,"Miscanthus sinensis subsp. sinensis complete chloroplast genome, cultivar Dixieland",plastid:chloroplast,circular,141296,4,3,plastid source and complete verified CDS
+LN869220.1,"Miscanthus sinensis subsp. condensatus complete chloroplast genome, cultivar Cabaret",plastid:chloroplast,circular,141295,4,3,plastid source and complete verified CDS
+LN869219.1,"Miscanthus sacchariflorus complete chloroplast genome, cultivar Silver Banner Grass",plastid:chloroplast,circular,141361,4,3,plastid source and complete verified CDS
+LN869218.1,"Miscanthus sacchariflorus complete chloroplast genome, cultivar Hercules",plastid:chloroplast,circular,141361,4,3,plastid source and complete verified CDS
+LN869217.1,"Miscanthus sacchariflorus complete chloroplast genome, cultivar Golf Course",plastid:chloroplast,circular,141361,4,3,plastid source and complete verified CDS
+LN869216.1,Miscanthus junceus complete chloroplast genome,plastid:chloroplast,circular,141149,4,3,plastid source and complete verified CDS
+LN869215.1,"Miscanthus floridulus complete chloroplast genome, cultivar PI295762",plastid:chloroplast,circular,141356,4,3,plastid source and complete verified CDS
+KY636099.1,"Henrardia persica voucher RF 2012 1 chloroplast, partial genome",plastid:chloroplast,linear,113345,4,3,plastid source and complete verified CDS
+KY636081.1,"Brachypodium pinnatum voucher AH 2011 chloroplast, partial genome",plastid:chloroplast,linear,114787,4,3,plastid source and complete verified CDS
+KY636058.1,"Aegilops umbellulata voucher AE 740 chloroplast, partial genome",plastid:chloroplast,linear,114851,4,3,plastid source and complete verified CDS
+KY636042.1,"Aegilops searsii voucher PI 599142 chloroplast, partial genome",plastid:chloroplast,linear,114820,4,3,plastid source and complete verified CDS
+KY636039.1,"Aegilops searsii voucher AE 1075 chloroplast, partial genome",plastid:chloroplast,linear,114884,4,3,plastid source and complete verified CDS
+KY636179.1,"Triticum urartu voucher PI 428320 chloroplast, partial genome",plastid:chloroplast,linear,114885,4,3,plastid source and complete verified CDS
+KY636178.1,"Triticum urartu voucher PI 428184 chloroplast, partial genome",plastid:chloroplast,linear,114884,4,3,plastid source and complete verified CDS
+KY636177.1,"Triticum urartu voucher TRI 17824 chloroplast, partial genome",plastid:chloroplast,linear,114861,4,3,plastid source and complete verified CDS
+KY636176.1,"Triticum urartu voucher TRI 18407 chloroplast, partial genome",plastid:chloroplast,linear,114889,4,3,plastid source and complete verified CDS
+KY636171.1,"Triticum turgidum voucher PI 428093 chloroplast, partial genome",plastid:chloroplast,linear,113880,4,3,plastid source and complete verified CDS
+KY636169.1,"Triticum turgidum voucher PI 352322 chloroplast, partial genome",plastid:chloroplast,linear,113891,4,3,plastid source and complete verified CDS
+KY636167.1,"Triticum timopheevii voucher 01C0202037 chloroplast, partial genome",plastid:chloroplast,linear,114136,4,3,plastid source and complete verified CDS
+KY636166.1,"Triticum timopheevii voucher KU 1820 chloroplast, partial genome",plastid:chloroplast,linear,114100,4,3,plastid source and complete verified CDS
+KY636164.1,"Triticum timopheevii voucher PI 352264 chloroplast, partial genome",plastid:chloroplast,linear,114108,4,3,plastid source and complete verified CDS
+KY636163.1,"Triticum timopheevii voucher KU 1966 chloroplast, partial genome",plastid:chloroplast,linear,114076,4,3,plastid source and complete verified CDS
+KY636162.1,"Triticum monococcum voucher BGRC 20518 chloroplast, partial genome",plastid:chloroplast,linear,114881,4,3,plastid source and complete verified CDS
+KY636161.1,"Triticum monococcum voucher TRI 13612 chloroplast, partial genome",plastid:chloroplast,linear,114869,4,3,plastid source and complete verified CDS
+KY636155.1,"Triticum monococcum voucher ID 379 chloroplast, partial genome",plastid:chloroplast,linear,114876,4,3,plastid source and complete verified CDS
+KY636145.1,"Thinopyrum bessarabicum voucher W6 21890 chloroplast, partial genome",plastid:chloroplast,linear,113480,4,3,plastid source and complete verified CDS
+KY636144.1,"Taeniatherum caput-medusae voucher GRA 1126 chloroplast, partial genome",plastid:chloroplast,linear,114561,4,3,plastid source and complete verified CDS
+KY636142.1,"Taeniatherum caput-medusae voucher PI 561095 chloroplast, partial genome",plastid:chloroplast,linear,114562,4,3,plastid source and complete verified CDS
+KY636141.1,"Taeniatherum caput-medusae voucher PI 251387 chloroplast, partial genome",plastid:chloroplast,linear,114557,4,3,plastid source and complete verified CDS
+KY636139.1,"Taeniatherum caput-medusae voucher GRA 2570 chloroplast, partial genome",plastid:chloroplast,linear,114559,4,3,plastid source and complete verified CDS
+KY636138.1,"Secale strictum voucher R 853 chloroplast, partial genome",plastid:chloroplast,linear,114974,4,3,plastid source and complete verified CDS
+KY636137.1,"Secale strictum voucher R 1108 chloroplast, partial genome",plastid:chloroplast,linear,115069,4,3,plastid source and complete verified CDS
+KY636136.1,"Secale cereale voucher PI 618669 chloroplast, partial genome",plastid:chloroplast,linear,115013,4,3,plastid source and complete verified CDS
+KY636134.1,"Secale cereale voucher R 1027 chloroplast, partial genome",plastid:chloroplast,linear,115007,4,3,plastid source and complete verified CDS
+KY636133.1,"Secale cereale voucher PI 618665 chloroplast, partial genome",plastid:chloroplast,linear,114995,4,3,plastid source and complete verified CDS
+KY636131.1,"Pseudoroegneria tauri voucher PI 401333 chloroplast, partial genome",plastid:chloroplast,linear,113496,4,3,plastid source and complete verified CDS
+KY636129.1,"Pseudoroegneria tauri voucher PI 401322 chloroplast, partial genome",plastid:chloroplast,linear,113396,4,3,plastid source and complete verified CDS
+KY636127.1,"Pseudoroegneria strigosa voucher PI 595172 chloroplast, partial genome",plastid:chloroplast,linear,113477,4,3,plastid source and complete verified CDS
+KY636121.1,"Pseudoroegneria stipifolia voucher PI 325181 chloroplast, partial genome",plastid:chloroplast,linear,113450,4,3,plastid source and complete verified CDS
+KY636118.1,"Pseudoroegneria spicata voucher PI 632532 chloroplast, partial genome",plastid:chloroplast,linear,114165,4,3,plastid source and complete verified CDS
+KY636117.1,"Pseudoroegneria cognata voucher GRA 1308 chloroplast, partial genome",plastid:chloroplast,linear,113480,4,3,plastid source and complete verified CDS
+KY636113.1,"Psathyrostachys juncea voucher PI 565080 chloroplast, partial genome",plastid:chloroplast,linear,114737,4,3,plastid source and complete verified CDS
+KY636110.1,"Hordeum vulgare voucher Morex chloroplast, partial genome",plastid:chloroplast,linear,114158,4,3,plastid source and complete verified CDS
+KY636109.1,"Hordeum vulgare voucher FT11 chloroplast, partial genome",plastid:chloroplast,linear,113929,4,3,plastid source and complete verified CDS
+KY636108.1,"Hordeum pubiflorum voucher BCC 2028 chloroplast, partial genome",plastid:chloroplast,linear,114602,4,3,plastid source and complete verified CDS
+KY636107.1,"Hordeum murinum voucher BCC 2002 chloroplast, partial genome",plastid:chloroplast,linear,114049,4,3,plastid source and complete verified CDS
+KY636106.1,"Hordeum marinum voucher BCC 2006 chloroplast, partial genome",plastid:chloroplast,linear,114270,4,3,plastid source and complete verified CDS
+KY636105.1,"Hordeum bulbosum voucher KP 2012 108 chloroplast, partial genome",plastid:chloroplast,linear,114336,4,3,plastid source and complete verified CDS
+KY636104.1,"Heteranthelium piliferum voucher PI 401353 chloroplast, partial genome",plastid:chloroplast,linear,114410,4,3,plastid source and complete verified CDS
+KY636101.1,"Heteranthelium piliferum voucher PI 401351 chloroplast, partial genome",plastid:chloroplast,linear,114443,4,3,plastid source and complete verified CDS
+KY636100.1,"Henrardia persica voucher PI 401347 chloroplast, partial genome",plastid:chloroplast,linear,113317,4,3,plastid source and complete verified CDS
+KY636098.1,"Henrardia persica voucher PI 577113 chloroplast, partial genome",plastid:chloroplast,linear,113364,4,3,plastid source and complete verified CDS
+KY636097.1,"Henrardia persica voucher PI 577112 chloroplast, partial genome",plastid:chloroplast,linear,113353,4,3,plastid source and complete verified CDS
+KY636095.1,"Eremopyrum triticeum voucher GRA 2250 chloroplast, partial genome",plastid:chloroplast,linear,112539,4,3,plastid source and complete verified CDS
+KY636094.1,"Eremopyrum triticeum voucher W6 26631 chloroplast, partial genome",plastid:chloroplast,linear,112538,4,3,plastid source and complete verified CDS
+KY636093.1,"Eremopyrum bonaepartis voucher PI 219962 chloroplast, partial genome",plastid:chloroplast,linear,112525,4,3,plastid source and complete verified CDS
+KY636092.1,"Eremopyrum bonaepartis voucher GRA 789 chloroplast, partial genome",plastid:chloroplast,linear,112810,4,3,plastid source and complete verified CDS
+KY636091.1,"Eremopyrum bonaepartis voucher PI 222956 chloroplast, partial genome",plastid:chloroplast,linear,112750,4,3,plastid source and complete verified CDS
+KY636090.1,"Eremopyrum bonaepartis voucher PI 203442 chloroplast, partial genome",plastid:chloroplast,linear,112720,4,3,plastid source and complete verified CDS
+KY636089.1,"Eremopyrum bonaepartis voucher GRA 1120 chloroplast, partial genome",plastid:chloroplast,linear,112531,4,3,plastid source and complete verified CDS
+KY636086.1,"Dasypyrum villosum voucher GRA 1020 chloroplast, partial genome",plastid:chloroplast,linear,113575,4,3,plastid source and complete verified CDS
+KY636085.1,"Dasypyrum villosum voucher W6 19414 chloroplast, partial genome",plastid:chloroplast,linear,113592,4,3,plastid source and complete verified CDS
+KY636084.1,"Dasypyrum villosum voucher GRA 1027 chloroplast, partial genome",plastid:chloroplast,linear,113587,4,3,plastid source and complete verified CDS
+KY636075.1,"Amblyopyrum muticum voucher PI 560125 chloroplast, partial genome",plastid:chloroplast,linear,114608,4,3,plastid source and complete verified CDS
+KY636074.1,"Amblyopyrum muticum voucher PI 560126 chloroplast, partial genome",plastid:chloroplast,linear,114609,4,3,plastid source and complete verified CDS
+KY636072.1,"Amblyopyrum muticum voucher PI 560124 chloroplast, partial genome",plastid:chloroplast,linear,114617,4,3,plastid source and complete verified CDS
+KY636071.1,"Amblyopyrum muticum voucher PI 636562 chloroplast, partial genome",plastid:chloroplast,linear,114605,4,3,plastid source and complete verified CDS
+KY636069.1,"Agropyron cristatum voucher W6 25117 chloroplast, partial genome",plastid:chloroplast,linear,114890,4,3,plastid source and complete verified CDS
+KY636065.1,"Agropyron cristatum voucher PI 406438 chloroplast, partial genome",plastid:chloroplast,linear,114596,4,3,plastid source and complete verified CDS
+KY636064.1,"Aegilops ventricosa voucher AE 785 chloroplast, partial genome",plastid:chloroplast,linear,113851,4,3,plastid source and complete verified CDS
+KY636063.1,"Aegilops ventricosa voucher AE 760 chloroplast, partial genome",plastid:chloroplast,linear,113859,4,3,plastid source and complete verified CDS
+KY636061.1,"Aegilops uniaristata voucher AE 157 chloroplast, partial genome",plastid:chloroplast,linear,113833,4,3,plastid source and complete verified CDS
+KY636059.1,"Aegilops umbellulata voucher AE 153 chloroplast, partial genome",plastid:chloroplast,linear,114849,4,3,plastid source and complete verified CDS
+KY636057.1,"Aegilops umbellulata voucher AE 811 chloroplast, partial genome",plastid:chloroplast,linear,114807,4,3,plastid source and complete verified CDS
+KY636056.1,"Aegilops umbellulata voucher AE 1070 chloroplast, partial genome",plastid:chloroplast,linear,114852,4,3,plastid source and complete verified CDS
+KY636055.1,"Aegilops triuncialis voucher AE 922 chloroplast, partial genome",plastid:chloroplast,linear,114594,4,3,plastid source and complete verified CDS
+KY636054.1,"Aegilops triuncialis voucher AE 516 chloroplast, partial genome",plastid:chloroplast,linear,114845,4,3,plastid source and complete verified CDS
+KY636052.1,"Aegilops tauschii voucher AE 1069 chloroplast, partial genome",plastid:chloroplast,linear,113595,4,3,plastid source and complete verified CDS
+KY636051.1,"Aegilops tauschii voucher AE 956 chloroplast, partial genome",plastid:chloroplast,linear,113543,4,3,plastid source and complete verified CDS
+KY636050.1,"Aegilops tauschii voucher 46800 chloroplast, partial genome",plastid:chloroplast,linear,113597,4,3,plastid source and complete verified CDS
+KY636049.1,"Aegilops speltoides voucher PI 542245 chloroplast, partial genome",plastid:chloroplast,linear,114328,4,3,plastid source and complete verified CDS
+KY636048.1,"Aegilops speltoides voucher PI 486240 chloroplast, partial genome",plastid:chloroplast,linear,114336,4,3,plastid source and complete verified CDS
+KY636043.1,"Aegilops sharonensis voucher AE 906 chloroplast, partial genome",plastid:chloroplast,linear,114871,4,3,plastid source and complete verified CDS
+KY636041.1,"Aegilops searsii voucher AE 1083 chloroplast, partial genome",plastid:chloroplast,linear,114890,4,3,plastid source and complete verified CDS
+KY636036.1,"Aegilops neglecta voucher KP 2012049 chloroplast, partial genome",plastid:chloroplast,linear,114853,4,3,plastid source and complete verified CDS
+KY636034.1,"Aegilops neglecta voucher AE 586 chloroplast, partial genome",plastid:chloroplast,linear,114572,4,3,plastid source and complete verified CDS
+KY636031.1,"Aegilops markgrafii voucher KP 2012106 chloroplast, partial genome",plastid:chloroplast,linear,114577,4,3,plastid source and complete verified CDS
+KY636028.1,"Aegilops longissima voucher PI 604141 chloroplast, partial genome",plastid:chloroplast,linear,114875,4,3,plastid source and complete verified CDS
+KY636026.1,"Aegilops longissima voucher AE 417 chloroplast, partial genome",plastid:chloroplast,linear,114879,4,3,plastid source and complete verified CDS
+KY636025.1,"Aegilops longissima voucher AE 133 chloroplast, partial genome",plastid:chloroplast,linear,114870,4,3,plastid source and complete verified CDS
+KY636023.1,"Aegilops kotschyi voucher AE 84 chloroplast, partial genome",plastid:chloroplast,linear,114907,4,3,plastid source and complete verified CDS
+KY636018.1,"Aegilops geniculata voucher FB2012007B chloroplast, partial genome",plastid:chloroplast,linear,114080,4,3,plastid source and complete verified CDS
+KY636015.1,"Aegilops crassa voucher AE 742 chloroplast, partial genome",plastid:chloroplast,linear,113778,4,3,plastid source and complete verified CDS
+KY636013.1,"Aegilops crassa voucher AE 161 chloroplast, partial genome",plastid:chloroplast,linear,114828,4,3,plastid source and complete verified CDS
+KY636010.1,"Aegilops comosa voucher AE 783 chloroplast, partial genome",plastid:chloroplast,linear,114379,4,3,plastid source and complete verified CDS
+KY636005.1,"Aegilops biuncialis voucher KP 2012119 chloroplast, partial genome",plastid:chloroplast,linear,114916,4,3,plastid source and complete verified CDS
+KY636004.1,"Aegilops biuncialis voucher KP 2012105 a chloroplast, partial genome",plastid:chloroplast,linear,114845,4,3,plastid source and complete verified CDS
+KY636003.1,"Aegilops biuncialis voucher PI 614609 chloroplast, partial genome",plastid:chloroplast,linear,114851,4,3,plastid source and complete verified CDS
+KY636000.1,"Aegilops bicornis voucher AE 1079 chloroplast, partial genome",plastid:chloroplast,linear,114834,4,3,plastid source and complete verified CDS
+KY636151.1,"Triticum aestivum voucher BK 2011 chloroplast, partial genome",plastid:chloroplast,linear,113879,4,3,plastid source and complete verified CDS
+KY636146.1,"Thinopyrum distichum voucher FB2014 011 chloroplast, partial genome",plastid:chloroplast,linear,114324,4,3,plastid source and complete verified CDS
+KY636135.1,"Secale cereale voucher PI 253957 chloroplast, partial genome",plastid:chloroplast,linear,115040,4,3,plastid source and complete verified CDS
+KY636033.1,"Aegilops markgrafii voucher AE 1381 chloroplast, partial genome",plastid:chloroplast,linear,114884,4,3,plastid source and complete verified CDS
+KJ522748.1,"Bergbambos tessellata plastid, partial genome",plastid,linear,107455,4,3,plastid source and complete verified CDS
+GU592210.1,"Potamophila parviflora chloroplast, partial genome",plastid:chloroplast,linear,134551,4,3,plastid source and complete verified CDS
+GU592208.1,"Oryza meridionalis isolate 300118 chloroplast, partial genome",plastid:chloroplast,linear,134551,4,3,plastid source and complete verified CDS
+KU569971.1,"Melocanna baccifera voucher ISC<USA-IA>:Londono & Clark 930 plastid, partial genome",plastid,linear,139231,4,3,plastid source and complete verified CDS
+KU961861.1,"Eriochrysis cayennensis chloroplast, partial genome",plastid:chloroplast,linear,140380,4,3,plastid source and complete verified CDS
+KU961860.1,"Eriochrysis villosa chloroplast, partial genome",plastid:chloroplast,linear,140404,4,3,plastid source and complete verified CDS
+KU207226.1,UNVERIFIED: Aegilops cylindrica isolate Gc_31 chloroplast sequence,plastid:chloroplast,linear,135622,4,3,plastid source and complete verified CDS
+KU207225.1,UNVERIFIED: Aegilops tauschii isolate Gt_30 chloroplast sequence,plastid:chloroplast,linear,135654,4,3,plastid source and complete verified CDS
+KU207224.1,UNVERIFIED: Aegilops cylindrica isolate Gc_27 chloroplast sequence,plastid:chloroplast,linear,135625,4,3,plastid source and complete verified CDS
+KU207223.1,UNVERIFIED: Aegilops tauschii isolate Gt_19 chloroplast sequence,plastid:chloroplast,linear,135673,4,3,plastid source and complete verified CDS
+KU207222.1,UNVERIFIED: Aegilops tauschii isolate Gt_34 chloroplast sequence,plastid:chloroplast,linear,135655,4,3,plastid source and complete verified CDS
+KU198486.1,UNVERIFIED: Aegilops tauschii isolate Gt_40 chloroplast sequence,plastid:chloroplast,linear,135548,4,3,plastid source and complete verified CDS
+KU198485.1,UNVERIFIED: Aegilops tauschii isolate Gt_32 chloroplast sequence,plastid:chloroplast,linear,135650,4,3,plastid source and complete verified CDS
+KU198484.1,UNVERIFIED: Aegilops tauschii isolate Gt_24 chloroplast sequence,plastid:chloroplast,linear,135620,4,3,plastid source and complete verified CDS
+KU198483.1,UNVERIFIED: Aegilops tauschii isolate Gt_17 chloroplast sequence,plastid:chloroplast,linear,135610,4,3,plastid source and complete verified CDS
+KU198482.1,UNVERIFIED: Aegilops tauschii isolate Gt_15 chloroplast sequence,plastid:chloroplast,linear,135554,4,3,plastid source and complete verified CDS
+KU198481.1,UNVERIFIED: Aegilops tauschii isolate Gt_14 chloroplast sequence,plastid:chloroplast,linear,135610,4,3,plastid source and complete verified CDS
+JX235348.1,"Cryptochloa strictiflora chloroplast, partial genome",plastid:chloroplast,circular,135033,4,3,plastid source and complete verified CDS
+AM777385.2,Lolium perenne complete chloroplast genome,plastid:chloroplast,circular,135282,4,3,plastid source and complete verified CDS
+X86563.2,Zea mays complete chloroplast genome,plastid:chloroplast,circular,140384,4,3,plastid source and complete verified CDS
+LC621349.1,"Triticum aestivum var. vavilovii Vav1 chloroplast DNA, complete genome",plastid:chromoplast,circular,135898,4,3,plastid source and complete verified CDS
+LC377169.1,"Triticum aestivum var. ferrugineum A_1 chloroplast DNA, complete genome",plastid:chromoplast,circular,135900,4,3,plastid source and complete verified CDS
+LC375773.1,"Triticum macha var. palaeoimereticum M_5 chloroplast DNA, complete genome",plastid:chromoplast,circular,135899,4,3,plastid source and complete verified CDS

@@ -1,0 +1,636 @@
+historical_name,authority,trait,level,source,wcvp_id,mapping,candidate_wcvp_ids
+Panicum aciculare,Desv.,C3,species_literature,S4:Table S2:5,408414,synonym_exact_authority,408414
+Panicum acicularifolium,S.A. Renvoize & F. Zuloaga,C3,species_literature,S4:Table S2:6,451725,synonym_exact_authority_variant,451725
+Panicum acrotrichum,Hook. f.,C3,species_direct_measurement,S4:Table S2:7,3319915,synonym_exact_authority,3319915
+Panicum acuminatum,Sw.,C3,species_literature,S4:Table S2:8,408419,synonym_exact_authority,408419
+Panicum adenophorum,K. Schum.,C3,species_literature,S4:Table S2:9,496141,synonym_exact_authority,496141
+Panicum adenorhachis,F. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:10,408440,synonym_exact_authority_variant,408440
+Panicum aequinerve,Nees,C3,species_literature,S4:Table S2:11,3319912,synonym_exact_authority,3319912
+Panicum aequivaginatum,Swallen,C3,species_literature,S4:Table S2:12,408441,synonym_exact_authority,408441
+Panicum afzelii,Sw.,C4,species_literature,S4:Table S2:13,427145,accepted_exact_authority,427145
+Panicum alatum,F.O. Zuloaga & O. Morrone,C4,species_literature,S4:Table S2:14,427162,accepted_exact_authority_variant,427162
+Panicum aldabrense,Renvoize,C4,species_literature,S4:Table S2:15,427177,accepted_exact_authority,427177
+Panicum altum,Hitchcock & Chase,C4,species_literature,S4:Table S2:16,427193,accepted_exact_authority,427193
+Panicum amarum,Ell.,C4,species_literature,S4:Table S2:17,427198,accepted_exact_authority_variant,427198
+Panicum ambongense,A. Camus,unknown,unresolved,S4:Table S2:18,428145,synonym_exact_authority,428145
+Panicum ambositrense,A.Camus,C3,species_direct_measurement,S4:Table S2:19,427208,accepted_exact_authority,427208
+Panicum amoenum,Balansa,unknown,unresolved,S4:Table S2:20,427215,accepted_exact_authority,427215
+Panicum anabaptistum,Steud.,C4,species_direct_measurement,S4:Table S2:21,427228,accepted_exact_authority,427228
+Panicum anceps,Michx.,C4,species_literature,S4:Table S2:22,468581,synonym_exact_authority,468581
+Panicum andreanum,Mez,C3,species_literature,S4:Table S2:23,463741,synonym_exact_authority,463741
+Panicum andringitrense,A.Camus,C3,species_literature,S4:Table S2:24,427242,accepted_exact_authority,427242
+Panicum animarum,S.A. Renvoize,C3,species_literature,S4:Table S2:25,451648,synonym_exact_authority_variant,451648
+Panicum ankarense,A. Camus,unknown,unresolved,S4:Table S2:26,427253,accepted_exact_authority,427253
+Panicum antidotale,Retz.,C4,species_literature,S4:Table S2:27,3305670,synonym_exact_authority,3305670
+Panicum aquarum,F.O. Zuloaga & O. Morrone,C4,species_literature,S4:Table S2:28,427277,accepted_exact_authority_variant,427277
+Panicum aquaticum,Poir.,C4,species_literature,S4:Table S2:29,427278,accepted_exact_authority,427278
+Panicum arbusculum,Mez,C4,species_literature,S4:Table S2:30,427286,accepted_exact_authority,427286
+Panicum arctum,Swallen,C3,species_literature,S4:Table S2:31,474621,synonym_exact_authority,474621
+Panicum arcurameum,Stapf,C4,species_literature,S4:Table S2:32,427291,accepted_exact_authority,427291
+Panicum aristellum,Doell,C3,species_literature,S4:Table S2:33,476469,synonym_exact_authority_variant,476469
+Panicum arundinariae,Fourn.,C3,species_literature,S4:Table S2:34,488731,synonym_exact_authority_variant,488731
+Panicum assumptionis,Stapf,unknown,unresolved,S4:Table S2:35,427333,accepted_exact_authority,427333
+Panicum assurgens,S.A. Renvoize,C3,species_literature,S4:Table S2:36,408445,synonym_exact_authority_variant,408445
+Panicum atrosanguineum,Hochst. ex A.Rich.,C4,species_literature,S4:Table S2:37,427341,accepted_exact_authority,427341
+Panicum auricomum,Nees ex Trin.,C3,species_literature,S4:Table S2:38,474628,synonym_exact_authority,474628
+Panicum auritum,Presl ex Nees,C3,species_literature,S4:Table S2:39,419663,synonym_exact_authority_variant,419663
+Panicum aztecanum,F.O. Zuloaga & O. Morrone,C4,species_literature,S4:Table S2:40,427373,accepted_exact_authority_variant,427373
+Panicum bahiense,S.A. Renvoize,C3,species_literature,S4:Table S2:41,451645,synonym_exact_authority_variant,451645
+Panicum bambusiculme,Friis & Vollesen,unknown,unresolved,S4:Table S2:42,427507,synonym_exact_authority,427507
+Panicum bambusiusculum,Stapf,unknown,unresolved,S4:Table S2:43,427387,accepted_exact_authority,427387
+Panicum barbadense,"(Salariato, Morrone & Zuloaga)",C3,species_literature,S4:Table S2:44,,no_match,
+Panicum bartlettii,Swallen,C3,species_literature,S4:Table S2:45,427403,accepted_exact_authority,427403
+Panicum bathiei,A.Camus,unknown,unresolved,S4:Table S2:46,438293,synonym_exact_authority,438293
+Panicum bechuanense,Bremek. & Oberm.,C4,species_direct_measurement,S4:Table S2:47,427410,accepted_exact_authority,427410
+Panicum beecheyi,Hook. & Arn.,C4,species_literature,S4:Table S2:48,427412,accepted_exact_authority,427412
+Panicum bergii,Arechav.,C4,species_literature,S4:Table S2:49,427422,accepted_exact_authority,427422
+Panicum beyeri,Hitchcock & Ekman,C4,species_literature,S4:Table S2:50,489920,synonym_exact_authority,489920
+Panicum bicuspidatum,A. Camus,unknown,unresolved,S4:Table S2:51,430508,synonym_exact_authority,430508
+Panicum biglandulare,Scribn. & J. G. Sm.,C3,species_literature,S4:Table S2:52,463748,synonym_exact_authority,463748
+Panicum bisulcatum,Thunb.,C3,species_literature,S4:Table S2:53,427460,accepted_exact_authority,427460
+Panicum bombycinum,B.K.Simon,C4,species_direct_measurement,S4:Table S2:54,427473,accepted_exact_authority,427473
+Panicum boreale,Nash,C3,species_literature,S4:Table S2:55,408447,synonym_exact_authority,408447
+Panicum boscii,Poir.,C3,species_literature,S4:Table S2:56,408448,synonym_exact_authority,408448
+Panicum brachyanthum,Steud.,C3,species_literature,S4:Table S2:57,521233,synonym_exact_authority,521233
+Panicum brachystachyum,Trin.,C3,species_literature,S4:Table S2:58,463754,synonym_exact_authority,463754
+Panicum brazzavillense,Franch.,C3,species_literature,S4:Table S2:59,474637,synonym_exact_authority,474637
+Panicum bresolinii,L.B. Smith & D.C. Wasshausen,C3,species_literature,S4:Table S2:60,534486,synonym_exact_authority_variant,534486
+Panicum brevifolium,L.,C3,species_literature,S4:Table S2:61,427507,accepted_exact_authority,427507
+Panicum bulbosum,H. B. & K.,C4,species_literature,S4:Table S2:62,451002,synonym_exact_authority_variant,451002
+Panicum bullockii,S.A. Renvoize,C3,species_direct_measurement,S4:Table S2:63,496138,synonym_exact_authority_variant,496138
+Panicum buncei,F. Muell. ex Benth.,C4,species_literature,S4:Table S2:64,427544,accepted_exact_authority,427544
+Panicum caaguazuense,Henrard,C3,species_literature,S4:Table S2:65,474627,synonym_exact_authority,474627
+Panicum cabrerae,F. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:66,408450,synonym_exact_authority_variant,408450
+Panicum calcicola,A. Camus,unknown,unresolved,S4:Table S2:67,486530,synonym_exact_authority,486530
+Panicum callosum,Hochst. ex A. Rich,C4,species_direct_measurement,S4:Table S2:68,427571,accepted_exact_authority,427571
+Panicum calocarpum,Berhaut,unknown,unresolved,S4:Table S2:69,427572,accepted_exact_authority,427572
+Panicum calvum,Stapf,C3,species_literature,S4:Table S2:70,3319910,synonym_exact_authority,3319910
+Panicum campestre,Nees ex Trin.,C4,species_literature,S4:Table S2:71,427577,accepted_exact_authority,427577
+Panicum caparaoense,F.O. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:72,408452,synonym_exact_authority_variant,408452
+Panicum capillare,L.,C4,species_literature,S4:Table S2:73,427592,accepted_exact_authority,427592
+Panicum capillarioides,Vasey,C4,species_literature,S4:Table S2:74,427612,accepted_exact_authority,427612
+Panicum capuronii,A. Camus,unknown,unresolved,S4:Table S2:75,427614,accepted_exact_authority,427614
+Panicum caricoides,Nees ex Trin.,C4,species_literature,S4:Table S2:76,468937,synonym_exact_authority,468937
+Panicum carneovaginatum,S.A. Renvoize,C4,species_direct_measurement,S4:Table S2:77,427626,accepted_exact_authority_variant,427626
+Panicum caudiglume,Hack.,C3,species_literature,S4:Table S2:78,427644,accepted_exact_authority,427644
+Panicum cayennense,Lam.,C4,species_literature,S4:Table S2:79,427646,accepted_exact_authority,427646
+Panicum cayoense,Swallen,C3,species_literature,S4:Table S2:80,488732,synonym_exact_authority,488732
+Panicum cervicatum,Chase,C4,species_literature,S4:Table S2:81,427659,accepted_exact_authority,427659
+Panicum chambeshii,S.A. Renvoize,C3,species_direct_measurement,S4:Table S2:82,427669,accepted_exact_authority_variant,427669
+Panicum chapadense,Swallen,C3,species_literature,S4:Table S2:83,463746,synonym_exact_authority,463746
+Panicum chaseae,"Roseng., Arrill. de Maffei & Izag. deArtucio",C4,species_literature,S4:Table S2:84,427673,accepted_exact_authority_variant,427673
+Panicum chillagoanum,B.K.Simon,C4,species_direct_measurement,S4:Table S2:85,427677,accepted_exact_authority,427677
+Panicum chionachne,Mez,C3,species_literature,S4:Table S2:86,3319928,synonym_exact_authority,3319928
+Panicum chloroleucum,Griseb.,C4,species_literature,S4:Table S2:87,427683,accepted_exact_authority,427683
+Panicum chnoodes,Trin.,C3,species_literature,S4:Table S2:88,451643,synonym_exact_authority,451643
+Panicum cinctum,Hack.,C4,species_direct_measurement,S4:Table S2:89,427719,accepted_exact_authority,427719
+Panicum cipoense,S.A. Renvoize & T. Sendulsky,C3,species_literature,S4:Table S2:90,451642,synonym_exact_authority_variant,451642
+Panicum clandestinum,L.,C3,species_literature,S4:Table S2:91,408456,synonym_exact_authority,408456
+Panicum claytonii,Renvoize,C3,species_direct_measurement,S4:Table S2:92,496137,synonym_exact_authority,496137
+Panicum coloratum,L.,C4,species_literature,S4:Table S2:93,427755,accepted_exact_authority,427755
+Panicum comorense,Mez,C3,species_literature,S4:Table S2:94,3309237,synonym_exact_authority,3309237
+Panicum complanatum,"Guglieri, Longhi-Wagner & Zuloaga",C3,species_direct_measurement,S4:Table S2:95,476153,accepted_exact_authority,476153
+Panicum condensatum,Bertol.,C3,species_literature,S4:Table S2:96,419666,synonym_exact_authority,419666
+Panicum congestum,S.A. Renvoize,C3,species_literature,S4:Table S2:97,408465,synonym_exact_authority_variant,408465
+Panicum congoense,Franch.,C4,species_direct_measurement,S4:Table S2:98,427817,accepted_exact_authority,427817
+Panicum cordovense,Fourn,C3,species_literature,S4:Table S2:99,451816,synonym_exact_authority_variant,451816
+Panicum crateriferum,Sohns,C3,species_literature,S4:Table S2:100,463745,synonym_exact_authority,463745
+Panicum cucaense,F. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:101,408469,synonym_exact_authority_variant,408469
+Panicum cumbucanum,S.A. Renvoize,C3,species_literature,S4:Table S2:102,408471,synonym_exact_authority_variant,408471
+Panicum cupressifolium,A.Camus,C3,species_literature,S4:Table S2:103,427928,accepted_exact_authority,427928
+Panicum curviflorum,Hornem.,C4,species_direct_measurement,S4:Table S2:104,427937,accepted_exact_authority,427937
+Panicum cyanescens,Nees ex Trin.,C3,species_literature,S4:Table S2:105,474626,synonym_exact_authority,474626
+Panicum cynodon,Reichardt,C3,species_literature,S4:Table S2:106,408472,synonym_exact_authority,408472
+Panicum danguyi,A. Camus,unknown,unresolved,S4:Table S2:107,427965,accepted_exact_authority,427965
+Panicum davidsei,F. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:108,408473,synonym_exact_authority_variant,408473
+Panicum decaryanum,A.Camus,C3,species_direct_measurement,S4:Table S2:109,474637,synonym_exact_authority,474637
+Panicum deciduum,Swallen,C4,species_literature,S4:Table S2:110,427981,accepted_exact_authority,427981
+Panicum decolorans,H. B. & K.,C4,species_literature,S4:Table S2:111,427986,accepted_exact_authority_variant,427986
+Panicum decompositum,R. Br.,C4,species_literature,S4:Table S2:112,427989,accepted_exact_authority,427989
+Panicum delicatulum,Fig. & De Not.,C3,species_direct_measurement,S4:Table S2:113,3319931,synonym_exact_authority,3319931
+Panicum depauperatum,Muhl.,C3,species_literature,S4:Table S2:114,408474,synonym_exact_authority,408474
+Panicum deustum,Thunb.,C4,species_literature,S4:Table S2:115,3302136,synonym_exact_authority,3302136
+Panicum dewinteri,J. G. Anders.,C3,species_direct_measurement,S4:Table S2:116,428031,accepted_exact_authority_variant,428031
+Panicum dichotomiflorum,Michx.,C4,species_literature,S4:Table S2:117,428040,accepted_exact_authority,428040
+Panicum dichotomum,L.,C3,species_literature,S4:Table S2:118,408475,synonym_exact_authority,408475
+Panicum diffusum,Sw.,C4,species_literature,S4:Table S2:119,428079,accepted_exact_authority,428079
+Panicum dinklagei,Mez,C3,species_direct_measurement,S4:Table S2:120,474625,synonym_exact_authority,474625
+Panicum discrepans,Doell,C4,species_literature,S4:Table S2:121,450769,synonym_exact_authority_variant,450769
+Panicum divergens,H. B. & K.,C3,species_literature,S4:Table S2:122,408460,synonym_exact_authority_variant,408460
+Panicum dolichoadenotrichum,A. Camus,unknown,unresolved,S4:Table S2:123,428139,accepted_exact_authority,428139
+Panicum dorsense,S.M. Phillips,unknown,unresolved,S4:Table S2:124,428143,accepted_exact_authority,428143
+Panicum dregeanum,Nees,C4,species_literature,S4:Table S2:125,428145,accepted_exact_authority,428145
+Panicum durifolium,S.A. Renvoize & F. Zuloaga,C3,species_literature,S4:Table S2:126,451752,synonym_exact_authority_variant,451752
+Panicum ecklonii,Nees,C3,species_literature,S4:Table S2:127,496139,synonym_exact_authority,496139
+Panicum effusum,R. Br.,C4,species_literature,S4:Table S2:128,428175,accepted_exact_authority,428175
+Panicum eickii,Mez,C3,species_direct_measurement,S4:Table S2:129,3319935,synonym_exact_authority,3319935
+Panicum elephantipes,Nees ex Trin.,C4,species_literature,S4:Table S2:130,495895,synonym_exact_authority,495895
+Panicum eligulatum,N. E. Br.,C3,species_literature,S4:Table S2:131,451632,synonym_exact_authority,451632
+Panicum ensifolium,Ell.,C3,species_literature,S4:Table S2:132,408491,synonym_exact_authority_variant,408491
+Panicum ephemeroides,F.O. Zuloaga & O. Morrone,C4,species_literature,S4:Table S2:133,428218,accepted_exact_authority_variant,428218
+Panicum ephemerum,S.A. Renvoize,unknown,unresolved,S4:Table S2:134,428219,accepted_exact_authority_variant,428219
+Panicum euprepes,S.A. Renvoize,C3,species_literature,S4:Table S2:135,451640,synonym_exact_authority_variant,451640
+Panicum exiguum,Mez,C4,species_literature,S4:Table S2:136,428253,accepted_exact_authority,428253
+Panicum fauriei,Hitchcock,C4,species_literature,S4:Table S2:137,428283,accepted_exact_authority,428283
+Panicum filifolium,Clayton,C3,species_direct_measurement,S4:Table S2:138,474623,synonym_exact_authority,474623
+Panicum fischeri,Bor,C4,species_direct_measurement,S4:Table S2:139,428318,accepted_exact_authority,428318
+Panicum flacciflorum,Stapf,C3,species_direct_measurement,S4:Table S2:140,496136,synonym_exact_authority,496136
+Panicum flacourtii,A. Camus,unknown,unresolved,S4:Table S2:141,428325,accepted_exact_authority,428325
+Panicum flexile,(Gatt.) Scribn.,C4,species_literature,S4:Table S2:142,428336,accepted_exact_authority,428336
+Panicum fluviicola,Steud.,C4,species_literature,S4:Table S2:143,428350,accepted_exact_authority,428350
+Panicum fontanale,Swallen,C3,species_literature,S4:Table S2:144,428354,accepted_exact_authority,428354
+Panicum fonticola,Swallen,C3,species_literature,S4:Table S2:145,474622,synonym_exact_authority,474622
+Panicum furvum,Swallen,C4,species_literature,S4:Table S2:146,428387,accepted_exact_authority,428387
+Panicum gardneri,Thw.,C3,species_literature,S4:Table S2:147,428404,accepted_exact_authority_variant,428404
+Panicum genuflexum,Stapf,C4,species_literature,S4:Table S2:148,428416,accepted_exact_authority,428416
+Panicum ghiesbreghtii,Fourn.,C4,species_literature,S4:Table S2:149,428424,accepted_exact_authority_variant,428424
+Panicum gilvum,Launert,C4,species_literature,S4:Table S2:150,428434,accepted_exact_authority,428434
+Panicum glabripes,Doell,C4,species_literature,S4:Table S2:151,428441,accepted_exact_authority_variant,428441
+Panicum glanduliferum,K. Schum.,C3,species_direct_measurement,S4:Table S2:152,496134,synonym_exact_authority,496134
+Panicum glandulopaniculatum,S.A. Renvoize,C3,species_direct_measurement,S4:Table S2:153,428449,accepted_exact_authority_variant,428449
+Panicum glaucocladum,C.E.Hubb.,C3,species_direct_measurement,S4:Table S2:154,474693,synonym_exact_authority,474693
+Panicum glaziovii,Hack.,C3,species_literature,S4:Table S2:155,451755,synonym_exact_authority,451755
+Panicum gouinii,Fourn.,C4,species_literature,S4:Table S2:156,428495,accepted_exact_authority_variant,428495
+Panicum gracilicaule,Rendle,C3,species_literature,S4:Table S2:157,474692,synonym_exact_authority,474692
+Panicum graciliflorum,Rendle,C4,species_direct_measurement,S4:Table S2:158,428507,accepted_exact_authority,428507
+Panicum grande,Hitchcock & Chase,C3,species_literature,S4:Table S2:159,534487,synonym_exact_authority,534487
+Panicum graniflorum,Stapf,C4,species_direct_measurement,S4:Table S2:160,428519,accepted_exact_authority,428519
+Panicum granuliferum,H. B. & K.,C3,species_literature,S4:Table S2:161,474691,synonym_exact_authority_variant,474691
+Panicum griffonii,Franch.,C4,species_literature,S4:Table S2:162,428526,accepted_exact_authority,428526
+Panicum guatemalense,Swallen,C3,species_literature,S4:Table S2:163,491432,synonym_exact_authority,491432
+Panicum gymnocarpum,Ell.,C3,species_literature,S4:Table S2:164,,no_match,
+Panicum habrothrix,Renvoize,C3,species_direct_measurement,S4:Table S2:165,496121,synonym_exact_authority,496121
+Panicum haenkeanum,J. & C. Presl,C3,species_literature,S4:Table S2:166,428550,accepted_exact_authority_variant,428550
+Panicum hallii,Vasey,C4,species_literature,S4:Table S2:167,428552,accepted_exact_authority,428552
+Panicum hanningtonii,Stapf,C4,species_direct_measurement,S4:Table S2:168,428559,accepted_exact_authority,428559
+Panicum haplocaulos,Pilger,C4,species_direct_measurement,S4:Table S2:169,428560,accepted_exact_authority_variant,428560
+Panicum harleyi,"Salariato, Morrone & Zuloaga",C3,species_literature,S4:Table S2:170,534488,synonym_exact_authority,534488
+Panicum havardii,Vasey,C4,species_literature,S4:Table S2:171,428565,accepted_exact_authority,428565
+Panicum hayatae,A.Camus,C3,species_direct_measurement,S4:Table S2:172,428566,accepted_exact_authority,428566
+Panicum hebotes,Trin.,C3,species_literature,S4:Table S2:173,408498,synonym_exact_authority,408498
+Panicum heliophilum,Chase ex F.Zuloaga & O.Morrone,C3,species_literature,S4:Table S2:174,408499,synonym_exact_authority_variant,408499
+Panicum hemitomum,Schult.,C3,species_direct_measurement,S4:Table S2:175,,no_match,
+Panicum hillebrandianum,Hitchcock,C3,species_literature,S4:Table S2:176,408500,synonym_exact_authority,408500
+Panicum hippothrix,K. Schum. ex Engl.,C4,species_literature,S4:Table S2:177,428609,accepted_exact_authority,428609
+Panicum hirstii,Swallen,C3,species_taxonomic_inference,S4:Table S2:178,408501,synonym_exact_authority,408501
+Panicum hirsutum,Sw.,C4,species_literature,S4:Table S2:179,428613,accepted_exact_authority,428613
+Panicum hirticaule,J. & C. Presl.,C4,species_literature,S4:Table S2:180,428622,accepted_exact_authority_variant,428622
+Panicum hirtum,Lam.,C3,species_literature,S4:Table S2:181,428635,accepted_exact_authority,428635
+Panicum hispidifolium,Swallen,C4,species_literature,S4:Table S2:182,428638,accepted_exact_authority,428638
+Panicum hochstetteri,Steud.,C3,species_literature,S4:Table S2:183,3319936,synonym_exact_authority,3319936
+Panicum homblei,Robyns,C3,species_direct_measurement,S4:Table S2:184,428662,accepted_exact_authority,428662
+Panicum hubbardii,(A. Camus),C4,species_direct_measurement,S4:Table S2:185,3304294,synonym_exact_authority_variant,3304294
+Panicum humidorum,Buch.-Ham. ex Hook.f.,C3,species_direct_measurement,S4:Table S2:186,428684,accepted_exact_authority,428684
+Panicum humile,Steud.,C4,species_literature,S4:Table S2:187,428687,accepted_exact_authority,428687
+Panicum hygrocharis,Steud.,C4,species_literature,S4:Table S2:188,428696,accepted_exact_authority,428696
+Panicum hylaeicum,Mez,C3,species_literature,S4:Table S2:189,492766,synonym_exact_authority,492766
+Panicum hymeniochilum,Nees,C3,species_literature,S4:Table S2:190,496134,synonym_exact_authority,496134
+Panicum ibitense,A.Camus,C3,species_direct_measurement,S4:Table S2:191,428704,accepted_exact_authority,428704
+Panicum ichunense,Swallen,C3,species_literature,S4:Table S2:192,474685,synonym_exact_authority,474685
+Panicum ikopense,A. Camus,unknown,unresolved,S4:Table S2:193,427719,synonym_exact_authority,427719
+Panicum impeditum,Launert,C4,species_literature,S4:Table S2:194,428727,accepted_exact_authority,428727
+Panicum inaequilatum,Stapf & C.E.Hubb.,C3,species_direct_measurement,S4:Table S2:195,3319884,synonym_exact_authority,3319884
+Panicum incisum,Munro ex C. B. Clarke,C3,species_direct_measurement,S4:Table S2:196,428738,accepted_exact_authority,428738
+Panicum incomtum,Trin.,C3,species_direct_measurement,S4:Table S2:197,428740,accepted_exact_authority,428740
+Panicum incumbens,Swallen,C3,species_literature,S4:Table S2:198,488735,synonym_exact_authority,488735
+Panicum infestum,Anderss ex Peters,C4,species_literature,S4:Table S2:199,423372,synonym_exact_authority_variant,423372
+Panicum irregulare,Swallen,C3,species_literature,S4:Table S2:200,463724,synonym_exact_authority,463724
+Panicum isachnoides,Hillebr.,C3,species_literature,S4:Table S2:201,408503,synonym_exact_authority,408503
+Panicum issongense,Pilger,C3,species_direct_measurement,S4:Table S2:202,428801,accepted_exact_authority_variant,428801
+Panicum itatiaiae,Swallen,C3,species_literature,S4:Table S2:203,408504,synonym_exact_authority,408504
+Panicum jacobsianum,(R.D.B.Whalley & J.J.Bruhl),C3,species_literature,S4:Table S2:204,,no_match,
+Panicum jauanum,G. Davidse in J.A. Steyermark & C.Brewer-Carias,C3,species_literature,S4:Table S2:205,451655,synonym_exact_authority_variant,451655
+Panicum juniperinum,Nees.,unknown,unresolved,S4:Table S2:206,429115,synonym_exact_authority,429115
+Panicum kalaharense,Mez,C4,species_literature,S4:Table S2:207,428851,accepted_exact_authority,428851
+Panicum kasumense,S.A. Renvoize,unknown,unresolved,S4:Table S2:208,428857,accepted_exact_authority_variant,428857
+Panicum khasianum,Munro ex Hook. f.,C3,species_direct_measurement,S4:Table S2:209,428866,accepted_exact_authority,428866
+Panicum konaense,Whitney & Hosaka,C4,species_direct_measurement,S4:Table S2:210,428883,accepted_exact_authority,428883
+Panicum koolauense,St. John & Hosaka,C3,species_literature,S4:Table S2:211,408506,synonym_exact_authority_variant,408506
+Panicum lachnophyllum,Benth.,C3,species_literature,S4:Table S2:212,3295778,synonym_exact_authority,3295778
+Panicum lacustre,Hitchcock & Ekman,C4,species_literature,S4:Table S2:213,428901,accepted_exact_authority,428901
+Panicum laetum,Kunth,C4,species_literature,S4:Table S2:214,428902,accepted_exact_authority,428902
+Panicum laevinode,Lindl.,C4,species_literature,S4:Table S2:215,428910,accepted_exact_authority,428910
+Panicum lagostachyum,S.A. Renvoize & F. Zuloaga,C3,species_literature,S4:Table S2:216,451750,synonym_exact_authority_variant,451750
+Panicum lanipes,Mez,C4,species_literature,S4:Table S2:217,428932,accepted_exact_authority,428932
+Panicum larcomianum,D.K.Hughes,C4,species_literature,S4:Table S2:218,428948,accepted_exact_authority_variant,428948
+Panicum laticomum,Nees,C3,species_literature,S4:Table S2:219,428956,accepted_exact_authority,428956
+Panicum latifolium,L.,C3,species_literature,S4:Table S2:220,408513,synonym_exact_authority,408513
+Panicum latissimum,Spreng.,C3,species_literature,S4:Table S2:221,463753,synonym_exact_authority_variant,463753
+Panicum latzii,R.D. Webster,C4,species_direct_measurement,S4:Table S2:222,428970,accepted_exact_authority,428970
+Panicum laxiflorum,Lam.,C3,species_literature,S4:Table S2:223,408514,synonym_exact_authority,408514
+Panicum leibergii,(Vasey) Scribn.,C3,species_literature,S4:Table S2:224,408515,synonym_exact_authority,408515
+Panicum lepidulum,Hitchcock & Chase,C4,species_literature,S4:Table S2:225,428996,accepted_exact_authority,428996
+Panicum leptachne,Doell,C3,species_literature,S4:Table S2:226,534489,synonym_exact_authority_variant,534489
+Panicum leptolomoides,A.Camus,C3,species_direct_measurement,S4:Table S2:227,438295,synonym_exact_authority,438295
+Panicum ligulare,Nees ex Trin.,C4,species_literature,S4:Table S2:228,429025,accepted_exact_authority,429025
+Panicum lineale,H. St. John,C4,species_direct_measurement,S4:Table S2:229,429044,accepted_exact_authority,429044
+Panicum linearifolium,Scribn.,C3,species_literature,S4:Table S2:230,408521,synonym_exact_authority,408521
+Panicum longifolium,Torr.,C4,species_literature,S4:Table S2:231,466040,synonym_exact_authority,466040
+Panicum longiloreum,M.M. Rahman,unknown,unresolved,S4:Table S2:232,429085,accepted_exact_authority,429085
+Panicum longipedicellatum,Swallen,C3,species_literature,S4:Table S2:233,539650,synonym_exact_authority,539650
+Panicum longissimum,(Mez) Henrard,C4,species_literature,S4:Table S2:234,429093,accepted_exact_authority,429093
+Panicum longivaginatum,H. St. John,unknown,unresolved,S4:Table S2:235,429094,accepted_exact_authority,429094
+Panicum longum,Hitchcock & Chase,C3,species_literature,S4:Table S2:236,534490,synonym_exact_authority,534490
+Panicum loreum,Trin.,C3,species_literature,S4:Table S2:237,451673,synonym_exact_authority,451673
+Panicum lukwangulense,Pilger,C3,species_literature,S4:Table S2:238,496103,synonym_exact_authority_variant,496103
+Panicum luridum,Hack ex S. Eliiot,C4,species_direct_measurement,S4:Table S2:239,429105,accepted_exact_authority_variant,429105
+Panicum lutzii,Swallen,C3,species_literature,S4:Table S2:240,451636,synonym_exact_authority,451636
+Panicum luzonense,J. & C. Presl,C4,species_literature,S4:Table S2:241,429114,accepted_exact_authority_variant,429114
+Panicum machrisianum,Swallen,C3,species_literature,S4:Table S2:242,474689,synonym_exact_authority,474689
+Panicum macrospermum,(S.Gould) Espejo  &  LÃ³pez-Ferr.,C3,species_literature,S4:Table S2:243,525344,synonym_exact_authority_variant,525344
+Panicum madipirense,Mez,C4,species_direct_measurement,S4:Table S2:244,429143,accepted_exact_authority,429143
+Panicum magnispicula,"F.O. Zuloaga, O. Morrone & J.F.M. Valls",C4,species_literature,S4:Table S2:245,429145,accepted_exact_authority_variant,429145
+Panicum mahafalense,A.Camus,C4,species_direct_measurement,S4:Table S2:246,423373,synonym_exact_authority,423373
+Panicum malacophyllum,Nash,C3,species_literature,S4:Table S2:247,408526,synonym_exact_authority,408526
+Panicum malacotrichum,Steud.,C3,species_direct_measurement,S4:Table S2:248,429159,accepted_exact_authority,429159
+Panicum mananarense,A. Camus,unknown,unresolved,S4:Table S2:249,423373,synonym_exact_authority,423373
+Panicum mandrarense,A. Camus,unknown,unresolved,S4:Table S2:250,430866,synonym_exact_authority,430866
+Panicum manongarivense,A.Camus,unknown,unresolved,S4:Table S2:251,429170,accepted_exact_authority,429170
+Panicum mapalense,Pilger,C3,species_direct_measurement,S4:Table S2:252,429171,accepted_exact_authority_variant,429171
+Panicum marauense,S.A. Renvoize & F. Zuloaga,C3,species_literature,S4:Table S2:253,451749,synonym_exact_authority_variant,451749
+Panicum margaritiferum,(Chiov.) Robyns,C3,species_direct_measurement,S4:Table S2:254,474687,synonym_exact_authority,474687
+Panicum massaiense,Stapf,C4,species_direct_measurement,S4:Table S2:255,429187,accepted_exact_authority,429187
+Panicum maximum,Jacq.,C4,species_literature,S4:Table S2:256,423373,synonym_exact_authority,423373
+Panicum merkeri,Mez,C4,species_direct_measurement,S4:Table S2:257,429241,accepted_exact_authority,429241
+Panicum mertensii,Roth ex Roem. & Schult.,C3,species_literature,S4:Table S2:258,461834,synonym_exact_authority_variant,461834
+Panicum micranthum,Kunth,C3,species_literature,S4:Table S2:259,474688,synonym_exact_authority,474688
+Panicum miliaceum,L.,C4,species_literature,S4:Table S2:260,429269,accepted_exact_authority,429269
+Panicum millegrana,Poir.,C3,species_literature,S4:Table S2:261,429296,accepted_exact_authority,429296
+Panicum mindanaense,Merrill,C4,species_literature,S4:Table S2:262,429298,accepted_exact_authority_variant,429298
+Panicum missionum,Ekman,C3,species_literature,S4:Table S2:263,451783,synonym_exact_authority,451783
+Panicum mitchellii,Benth.,C4,species_literature,S4:Table S2:264,429321,accepted_exact_authority,429321
+Panicum mitopus,K. Schum.,C3,species_literature,S4:Table S2:265,429324,accepted_exact_authority,429324
+Panicum mlahiense,S.A. Renvoize,C4,species_direct_measurement,S4:Table S2:266,429326,accepted_exact_authority_variant,429326
+Panicum mohavense,J.R. Reeder,C4,species_literature,S4:Table S2:267,429328,accepted_exact_authority_variant,429328
+Panicum molinioides,Trin.,C3,species_literature,S4:Table S2:268,451638,synonym_exact_authority,451638
+Panicum monticola,Hook. f.,C3,species_literature,S4:Table S2:269,429354,accepted_exact_authority,429354
+Panicum morombense,A. Camus,unknown,unresolved,S4:Table S2:270,430866,synonym_exact_authority,430866
+Panicum mucronulatum,Mez,C4,species_literature,S4:Table S2:271,429362,accepted_exact_authority,429362
+Panicum mueense,Vanderyst,C3,species_literature,S4:Table S2:272,474690,synonym_exact_authority,474690
+Panicum muscicola,A. Camus,unknown,unresolved,S4:Table S2:273,486530,synonym_exact_authority,486530
+Panicum mystasipum,F.O. Zuloaga & O. Morrone,C4,species_literature,S4:Table S2:274,429401,accepted_exact_authority_variant,429401
+Panicum natalense,Hochst.,C3,species_literature,S4:Table S2:275,474696,synonym_exact_authority,474696
+Panicum neobathiei,A. Camus,unknown,unresolved,S4:Table S2:276,429426,accepted_exact_authority,429426
+Panicum neohumbertii,A. Camus,unknown,unresolved,S4:Table S2:277,429324,synonym_exact_authority,429324
+Panicum neoperrieri,A.Camus,unknown,unresolved,S4:Table S2:278,438297,synonym_exact_authority,438297
+Panicum nephelophilum,Gaudich.,C4,species_literature,S4:Table S2:279,429430,accepted_exact_authority,429430
+Panicum nervatum,(Franch.) Stapf,C3,species_literature,S4:Table S2:280,474697,synonym_exact_authority,474697
+Panicum nervosum,Lam.,C3,species_literature,S4:Table S2:281,474699,synonym_exact_authority,474699
+Panicum nigerense,Hitchcock,C4,species_direct_measurement,S4:Table S2:282,429446,accepted_exact_authority,429446
+Panicum nigromarginatum,Robyns,unknown,unresolved,S4:Table S2:283,496122,synonym_exact_authority,496122
+Panicum niihauense,St. John,C4,species_direct_measurement,S4:Table S2:284,429453,accepted_exact_authority_variant,429453
+Panicum nodatum,Hitchcock & Chase,C3,species_literature,S4:Table S2:285,408532,synonym_exact_authority,408532
+Panicum nomnov1,(Wills & Bruhl),C3,species_direct_measurement,S4:Table S2:286,,no_match,
+Panicum notatum,Retz.,C3,species_direct_measurement,S4:Table S2:287,429489,accepted_exact_authority,429489
+Panicum noterophilum,S.A. Renvoize,C3,species_literature,S4:Table S2:288,474700,synonym_exact_authority_variant,474700
+Panicum novemnerve,Stapf,C4,species_literature,S4:Table S2:289,429493,accepted_exact_authority,429493
+Panicum nudicaule,Vasey,C3,species_literature,S4:Table S2:290,408533,synonym_exact_authority,408533
+Panicum nudiflorum,S.A. Renvoize,C3,species_direct_measurement,S4:Table S2:291,429499,accepted_exact_authority_variant,429499
+Panicum nutabundum,F.O. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:292,474686,synonym_exact_authority_variant,474686
+Panicum nymphoides,S.A. Renvoize,C3,species_direct_measurement,S4:Table S2:293,429513,accepted_exact_authority_variant,429513
+Panicum obseptum,Trin.,C4,species_literature,S4:Table S2:294,429526,accepted_exact_authority,429526
+Panicum obtusum,H. B. & K.,C4,species_literature,S4:Table S2:295,450837,synonym_exact_authority_variant,450837
+Panicum oligoadenotrichum,A. Camus,unknown,unresolved,S4:Table S2:296,429542,accepted_exact_authority,429542
+Panicum oligosanthes,Schult.,C3,species_literature,S4:Table S2:297,408534,synonym_exact_authority,408534
+Panicum olyroides,H. B. & K.,C4,species_literature,S4:Table S2:298,429554,accepted_exact_authority_variant,429554
+Panicum omega,S.A. Renvoize,unknown,unresolved,S4:Table S2:299,496102,synonym_exact_authority_variant,496102
+Panicum orinocanum,Luces,C3,species_literature,S4:Table S2:300,474608,synonym_exact_authority,474608
+Panicum ovale,Ell.,C3,species_literature,S4:Table S2:301,408539,synonym_exact_authority_variant,408539
+Panicum ovuliferum,Trin.,C3,species_literature,S4:Table S2:302,451784,synonym_exact_authority,451784
+Panicum paianum,V.N. Naik & B.W. Patunkar,C4,species_direct_measurement,S4:Table S2:303,429611,accepted_exact_authority_variant,429611
+Panicum palackyanum,A. Camus,unknown,unresolved,S4:Table S2:304,429613,accepted_exact_authority,429613
+Panicum palauense,Ohwi,unknown,unresolved,S4:Table S2:305,429614,accepted_exact_authority,429614
+Panicum paludosum,Roxb.,C4,species_literature,S4:Table S2:306,548427,synonym_exact_authority,548427
+Panicum pampinosum,Hitchcock & Chase,C4,species_literature,S4:Table S2:307,429636,accepted_exact_authority,429636
+Panicum pandum,Swallen,C3,species_literature,S4:Table S2:308,474609,synonym_exact_authority,474609
+Panicum pansum,Rendle,C4,species_literature,S4:Table S2:309,429644,accepted_exact_authority,429644
+Panicum pantrichum,Hack.,C3,species_literature,S4:Table S2:310,451854,synonym_exact_authority,451854
+Panicum parapaurochaetium,A. Camus,unknown,unresolved,S4:Table S2:311,429658,accepted_exact_authority,429658
+Panicum parcum,Hitchcock & Chase,C4,species_literature,S4:Table S2:312,429660,accepted_exact_authority,429660
+Panicum parvifolium,Lam.,C3,species_literature,S4:Table S2:313,474610,synonym_exact_authority,474610
+Panicum parviglume,Hack.,C3,species_literature,S4:Table S2:314,488734,synonym_exact_authority,488734
+Panicum paucinode,Stapf,C4,species_direct_measurement,S4:Table S2:315,429698,accepted_exact_authority,429698
+Panicum pearsonii,F.Bolus,unknown,unresolved,S4:Table S2:316,429705,accepted_exact_authority,429705
+Panicum pectinellum,Stapf,C3,species_literature,S4:Table S2:317,496102,synonym_exact_authority,496102
+Panicum pedersenii,F.O. Zuloaga,C4,species_literature,S4:Table S2:318,429708,accepted_exact_authority_variant,429708
+Panicum pedicellatum,Vasey,C3,species_literature,S4:Table S2:319,,no_match,
+Panicum peladoense,Henrard,C4,species_literature,S4:Table S2:320,429713,accepted_exact_authority,429713
+Panicum pellitum,Trin.,C4,species_literature,S4:Table S2:321,429715,accepted_exact_authority,429715
+Panicum penicillatum,Nees ex Trin.,C3,species_literature,S4:Table S2:322,451792,synonym_exact_authority,451792
+Panicum perangustatum,S.A. Renvoize,C4,species_direct_measurement,S4:Table S2:323,429727,accepted_exact_authority_variant,429727
+Panicum peristypum,F.O. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:324,408546,synonym_exact_authority_variant,408546
+Panicum perlongum,Nash,C3,species_literature,S4:Table S2:325,408547,synonym_exact_authority,408547
+Panicum perrieri,A.Camus,C3,species_direct_measurement,S4:Table S2:326,3319882,synonym_exact_authority,3319882
+Panicum peteri,Pilger,C3,species_direct_measurement,S4:Table S2:327,496106,synonym_exact_authority_variant,496106
+Panicum petersonii,Hitchcock & Ekman,C4,species_literature,S4:Table S2:328,466853,synonym_exact_authority,466853
+Panicum petilum,Swallen,C3,species_literature,S4:Table S2:329,474611,synonym_exact_authority,474611
+Panicum petrense,Swallen,C3,species_literature,S4:Table S2:330,474612,synonym_exact_authority,474612
+Panicum petropolitanum,F. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:331,408548,synonym_exact_authority_variant,408548
+Panicum philadelphicum,Bernh. ex Trin.,C4,species_literature,S4:Table S2:332,429766,accepted_exact_authority_variant,429766
+Panicum phippsii,S.A. Renvoize,C3,species_direct_measurement,S4:Table S2:333,429771,accepted_exact_authority_variant,429771
+Panicum phoiniclados,V.N. Naik & B.W. Patunkar,C4,species_direct_measurement,S4:Table S2:334,429774,accepted_exact_authority_variant,429774
+Panicum phragmitoides,Stapf,C4,species_direct_measurement,S4:Table S2:335,429776,accepted_exact_authority,429776
+Panicum piauiense,Swallen,C3,species_literature,S4:Table S2:336,474185,synonym_exact_authority,474185
+Panicum pilgeri,Mez,C4,species_direct_measurement,S4:Table S2:337,429787,accepted_exact_authority,429787
+Panicum pilgerianum,(Schweick.) Clayton,C4,species_literature,S4:Table S2:338,429789,accepted_exact_authority,429789
+Panicum pilosum,Sw.,C3,species_literature,S4:Table S2:339,492769,synonym_exact_authority,492769
+Panicum pinifolium,Chiov.,C4,species_literature,S4:Table S2:340,429808,accepted_exact_authority,429808
+Panicum pleianthum,Peter,C3,species_direct_measurement,S4:Table S2:341,429826,accepted_exact_authority,429826
+Panicum plenum,Hitchcock & Chase,C4,species_literature,S4:Table S2:342,3320212,synonym_exact_authority,3320212
+Panicum poioides,Stapf,C4,species_direct_measurement,S4:Table S2:343,,no_match,
+Panicum pole-evansii,C.E.Hubb.,C3,species_direct_measurement,S4:Table S2:344,496104,synonym_exact_authority,496104
+Panicum poliophyllum,S.A. Renvoize & F. Zuloaga,C3,species_literature,S4:Table S2:345,451806,synonym_exact_authority_variant,451806
+Panicum polyanthes,Schult.,C3,species_literature,S4:Table S2:346,408549,synonym_exact_authority,408549
+Panicum polycomum,Trin.,C3,species_literature,S4:Table S2:347,472371,synonym_exact_authority,472371
+Panicum polygonatum,Schrad.,C3,species_literature,S4:Table S2:348,492775,synonym_exact_authority,492775
+Panicum porphyrrhizos,Steud.,C4,species_literature,S4:Table S2:349,429875,accepted_exact_authority,429875
+Panicum portoricense,Desv.,C3,species_literature,S4:Table S2:350,408550,synonym_exact_authority,408550
+Panicum praealtum,Afzel. ex Sw.,C3,species_direct_measurement,S4:Table S2:351,474605,synonym_exact_authority,474605
+Panicum prionitis,Nees,C4,species_literature,S4:Table S2:352,466856,synonym_exact_authority,466856
+Panicum prolutum,F. Muell.,C3,species_literature,S4:Table S2:353,450991,synonym_exact_authority,450991
+Panicum pseudisachne,Mez,C3,species_literature,S4:Table S2:354,474614,synonym_exact_authority,474614
+Panicum pseudoracemosum,S.A. Renvoize,C3,species_direct_measurement,S4:Table S2:355,429954,accepted_exact_authority_variant,429954
+Panicum pseudowoeltzkowii,A.Camus,C4,species_direct_measurement,S4:Table S2:356,430866,synonym_exact_authority,430866
+Panicum pulchellum,Raddi,C3,species_literature,S4:Table S2:357,463715,synonym_exact_authority,463715
+Panicum pusillum,Hook. f.,C3,species_literature,S4:Table S2:358,3319881,synonym_exact_authority,3319881
+Panicum pycnoclados,Tutin,C3,species_literature,S4:Table S2:359,408553,synonym_exact_authority,408553
+Panicum pygmaeum,R. Br.,C3,species_literature,S4:Table S2:360,3295788,synonym_exact_authority,3295788
+Panicum pyrularium,Hitchcock & Chase,C3,species_literature,S4:Table S2:361,474615,synonym_exact_authority,474615
+Panicum quadriglume,(Doell) Hitchcock,C4,species_literature,S4:Table S2:362,430014,accepted_exact_authority_variant,430014
+Panicum queenslandicum,Domin,C4,species_literature,S4:Table S2:363,430016,accepted_exact_authority,430016
+Panicum racemosum,(Beauv.) Spreng.,C4,species_literature,S4:Table S2:364,430021,accepted_exact_authority_variant,430021
+Panicum ramosius,Hitchcock,C4,species_direct_measurement,S4:Table S2:365,430035,accepted_exact_authority,430035
+Panicum ravenelii,Scribn. & Merrill,C3,species_literature,S4:Table S2:366,408554,synonym_exact_authority_variant,408554
+Panicum repens,L.,C4,species_literature,S4:Table S2:367,430067,accepted_exact_authority,430067
+Panicum restingae,S.A. Renvoize & F. Zuloaga,C3,species_literature,S4:Table S2:368,451733,synonym_exact_authority_variant,451733
+Panicum rhizogonum,Hack.,C3,species_literature,S4:Table S2:369,451793,synonym_exact_authority,451793
+Panicum rigidum,Balf.,C4,species_direct_measurement,S4:Table S2:370,430115,accepted_exact_authority_variant,430115
+Panicum rivale,Swallen,C3,species_literature,S4:Table S2:371,472370,synonym_exact_authority,472370
+Panicum robustum,B.K.Simon,C4,species_direct_measurement,S4:Table S2:372,430634,synonym_exact_authority,430634
+Panicum robynsii,A.Camus,C3,species_literature,S4:Table S2:373,430125,accepted_exact_authority,430125
+Panicum rude,Nees,C3,species_literature,S4:Table S2:374,463718,synonym_exact_authority,463718
+Panicum rudgei,Roem. & Schult.,C4,species_literature,S4:Table S2:375,430151,accepted_exact_authority,430151
+Panicum rupestre,Trin.,C3,species_literature,S4:Table S2:376,430166,accepted_exact_authority,430166
+Panicum ruspolii,Chiov.,unknown,unresolved,S4:Table S2:377,430173,accepted_exact_authority,430173
+Panicum sabiense,S.A. Renvoize,C4,species_direct_measurement,S4:Table S2:378,430654,synonym_exact_authority_variant,430654
+Panicum sabulorum,Lam.,C3,species_literature,S4:Table S2:379,408555,synonym_exact_authority,408555
+Panicum sacciolepoides,S.A. Renvoize & F. Zuloaga,C3,species_literature,S4:Table S2:380,451742,synonym_exact_authority_variant,451742
+Panicum sadinii,(Vanderyst) Renvoize,C3,species_direct_measurement,S4:Table S2:381,496105,synonym_exact_authority,496105
+Panicum santa-luciense,Fish,C3,species_direct_measurement,S4:Table S2:382,,no_match,
+Panicum sarmentosum,Roxb.,C3,species_direct_measurement,S4:Table S2:383,430236,accepted_exact_authority,430236
+Panicum scabridum,Doell,C3,species_literature,S4:Table S2:384,489563,synonym_exact_authority_variant,489563
+Panicum scabriusculum,Ell.,C3,species_literature,S4:Table S2:385,408560,synonym_exact_authority_variant,408560
+Panicum schinzii,Hack. ex Schinz,C4,species_literature,S4:Table S2:386,430277,accepted_exact_authority_variant,430277
+Panicum schwackeanum,Mez,C3,species_literature,S4:Table S2:387,474613,synonym_exact_authority,474613
+Panicum sciurotis,Trin.,C3,species_literature,S4:Table S2:388,408561,synonym_exact_authority,408561
+Panicum sciurotoides,F.O. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:389,408562,synonym_exact_authority_variant,408562
+Panicum scoparium,Lam.,C3,species_literature,S4:Table S2:390,408564,synonym_exact_authority,408564
+Panicum sellowii,Nees,C3,species_literature,S4:Table S2:391,430321,accepted_exact_authority,430321
+Panicum seminudum,Domin,C4,species_literature,S4:Table S2:392,430326,accepted_exact_authority,430326
+Panicum sendulskyi,F.O. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:393,,no_match,
+Panicum shinyangense,S.A. Renvoize,unknown,unresolved,S4:Table S2:394,430374,accepted_exact_authority_variant,430374
+Panicum silvestre,Fish,C3,species_direct_measurement,S4:Table S2:395,464104,accepted_exact_authority,464104
+Panicum simulans,L. Smook,C4,species_literature,S4:Table S2:396,430388,accepted_exact_authority_variant,430388
+Panicum sipapoense,Swallen,C3,species_literature,S4:Table S2:397,451641,synonym_exact_authority,451641
+Panicum smithii,M.M. Rahman,unknown,unresolved,S4:Table S2:398,430393,accepted_exact_authority,430393
+Panicum socotranum,T.A. Cope,unknown,unresolved,S4:Table S2:399,430397,accepted_exact_authority_variant,430397
+Panicum soderstromii,F.O. Zuloaga & T. Sendulsky,C3,species_literature,S4:Table S2:400,474184,synonym_exact_authority_variant,474184
+Panicum sparsicomum,Nees ex Steud.,C3,species_direct_measurement,S4:Table S2:401,430408,accepted_exact_authority,430408
+Panicum spergulifolium,A.Camus,C3,species_literature,S4:Table S2:402,430424,accepted_exact_authority,430424
+Panicum sphaerocarpon,Ell.,C3,species_literature,S4:Table S2:403,408567,synonym_exact_authority_variant,408567
+Panicum spongiosum,Stapf,C3,species_direct_measurement,S4:Table S2:404,430443,accepted_exact_authority,430443
+Panicum stagnatile,Hitchcock & Chase,C3,species_literature,S4:Table S2:405,534491,synonym_exact_authority,534491
+Panicum stapfianum,Fourc.,C4,species_literature,S4:Table S2:406,430455,accepted_exact_authority,430455
+Panicum stenodes,Griseb.,C4,species_literature,S4:Table S2:407,466854,synonym_exact_authority,466854
+Panicum stevensianum,Hitchcock & Chase,C3,species_literature,S4:Table S2:408,430469,accepted_exact_authority,430469
+Panicum steyermarkii,Swallen,C3,species_literature,S4:Table S2:409,451683,synonym_exact_authority,451683
+Panicum stigmosum,Trin.,C3,species_literature,S4:Table S2:410,408573,synonym_exact_authority,408573
+Panicum stipiflorum,S.A. Renvoize,C3,species_literature,S4:Table S2:411,408574,synonym_exact_authority_variant,408574
+Panicum stoloniferum,Poir.,C3,species_literature,S4:Table S2:412,463720,synonym_exact_authority,463720
+Panicum stramineum,Hitchcock & Chase,C4,species_literature,S4:Table S2:413,430482,accepted_exact_authority,430482
+Panicum strictissimum,Afzel. ex Sw.,C3,species_direct_measurement,S4:Table S2:414,472372,synonym_exact_authority,472372
+Panicum strigosum,Muhl. ex Ell.,C3,species_literature,S4:Table S2:415,408575,synonym_exact_authority_variant,408575
+Panicum subalbidum,Kunth,C4,species_literature,S4:Table S2:416,430508,accepted_exact_authority,430508
+Panicum subflabellatum,Stapf,C4,species_literature,S4:Table S2:417,430518,accepted_exact_authority,430518
+Panicum subhystrix,A.Camus,C3,species_direct_measurement,S4:Table S2:418,430521,accepted_exact_authority,430521
+Panicum sublaeve,Swallen,C4,species_literature,S4:Table S2:419,430526,accepted_exact_authority,430526
+Panicum subtilissimum,S.A. Renvoize,C3,species_direct_measurement,S4:Table S2:420,430541,accepted_exact_authority_variant,430541
+Panicum subtiramulosum,S.A. Renvoize & F. Zuloaga,C3,species_literature,S4:Table S2:421,451653,synonym_exact_authority_variant,451653
+Panicum subulatum,Spreng.,C3,species_literature,S4:Table S2:422,474624,synonym_exact_authority,474624
+Panicum subxerophilum,Domin,C3,species_literature,S4:Table S2:423,450992,synonym_exact_authority,450992
+Panicum sumatrense,Roth ex Roem. & Schult.,C4,species_direct_measurement,S4:Table S2:424,430558,accepted_exact_authority_variant,430558
+Panicum superatum,Hack.,C3,species_literature,S4:Table S2:425,408581,synonym_exact_authority,408581
+Panicum surrectum,F.O. Zuloaga & O. Morrone,C3,species_literature,S4:Table S2:426,408582,synonym_exact_authority_variant,408582
+Panicum tamaulipense,F.R. Waller & C.W. Morden,C4,species_literature,S4:Table S2:427,430572,accepted_exact_authority_variant,430572
+Panicum telmatum,Swallen,C3,species_literature,S4:Table S2:428,408583,synonym_exact_authority,408583
+Panicum tenellum,Lam.,C3,species_literature,S4:Table S2:429,472373,synonym_exact_authority,472373
+Panicum tenerum,"Beyreich, ex Trin.",C4,species_literature,S4:Table S2:430,468579,synonym_exact_authority_variant,468579
+Panicum tenuifolium,Hook. & Arn.,C4,species_literature,S4:Table S2:431,430598,accepted_exact_authority,430598
+Panicum tepuianum,G. Davidse & F. Zuloaga,C3,species_literature,S4:Table S2:432,472374,synonym_exact_authority_variant,472374
+Panicum teretifolium,Hack.,C3,species_literature,S4:Table S2:433,451741,synonym_exact_authority,451741
+Panicum tijucae,S.A. Renvoize,C3,species_literature,S4:Table S2:434,451633,synonym_exact_authority_variant,451633
+Panicum torridum,Gaudich.,C4,species_literature,S4:Table S2:435,430631,accepted_exact_authority,430631
+Panicum trachyrhachis,Benth.,C4,species_literature,S4:Table S2:436,430634,accepted_exact_authority,430634
+Panicum trichanthum,Nees,C3,species_literature,S4:Table S2:437,430644,accepted_exact_authority,430644
+Panicum trichidiachne,Doell,C3,species_literature,S4:Table S2:438,488733,synonym_exact_authority_variant,488733
+Panicum trichocladum,K. Schum.,C4,species_literature,S4:Table S2:439,3306368,synonym_exact_authority_variant,3306368
+Panicum trichoides,Sw.,C3,species_literature,S4:Table S2:440,430654,accepted_exact_authority,430654
+Panicum tricholaenoides,Steud.,C4,species_literature,S4:Table S2:441,430655,accepted_exact_authority,430655
+Panicum trichonode,Launert & Renvoize,C4,species_literature,S4:Table S2:442,430657,accepted_exact_authority,430657
+Panicum trinii,Kunth,C3,species_literature,S4:Table S2:443,451740,synonym_exact_authority,451740
+Panicum tsaratananense,A. Camus,unknown,unresolved,S4:Table S2:444,427965,synonym_exact_authority,427965
+Panicum tuerckheimii,Hack.,C4,species_literature,S4:Table S2:445,487871,synonym_exact_authority,487871
+Panicum turgidum,Forsk.,C4,species_literature,S4:Table S2:446,430705,accepted_exact_authority_variant,430705
+Panicum umbonulatum,Swallen,C3,species_literature,S4:Table S2:447,408585,synonym_exact_authority,408585
+Panicum urvilleanum,Kunth,C4,species_literature,S4:Table S2:448,430743,accepted_exact_authority,430743
+Panicum vaginiviscosum,S.A. Renvoize & F. Zuloaga,C3,species_literature,S4:Table S2:449,451739,synonym_exact_authority_variant,451739
+Panicum validum,Mez,C4,species_literature,S4:Table S2:450,491768,synonym_exact_authority,491768
+Panicum vaseyanum,Scribn. ex Beal,C4,species_literature,S4:Table S2:451,430762,accepted_exact_authority,430762
+Panicum vatovae,Chiov.apud Chiarugi,C3,species_direct_measurement,S4:Table S2:452,430763,accepted_exact_authority_variant,430763
+Panicum venezuelae,Hack.,C3,species_literature,S4:Table S2:453,3313825,synonym_exact_authority,3313825
+Panicum verrucosum,Muhl.,C3,species_literature,S4:Table S2:454,521232,synonym_exact_authority,521232
+Panicum virgatum,L.,C4,species_literature,S4:Table S2:455,430831,accepted_exact_authority,430831
+Panicum viscidellum,Scribn.,C3,species_literature,S4:Table S2:456,408589,synonym_exact_authority,408589
+Panicum voeltzkowii,Mez,C4,species_literature,S4:Table S2:457,430866,accepted_exact_authority,430866
+Panicum vohitrense,A. Camus,unknown,unresolved,S4:Table S2:458,430867,accepted_exact_authority,430867
+Panicum vollesenii,S.A. Renvoize,C4,species_direct_measurement,S4:Table S2:459,3306361,synonym_exact_authority_variant,3306361
+Panicum volutans,J. G. Anders.,C4,species_literature,S4:Table S2:460,430869,accepted_exact_authority_variant,430869
+Panicum wettsteinii,Hack.,C3,species_literature,S4:Table S2:461,472375,synonym_exact_authority,472375
+Panicum wiehei,S.A. Renvoize,C3,species_direct_measurement,S4:Table S2:462,3319872,synonym_exact_authority_variant,3319872
+Panicum wilcoxianum,Vasey,C3,species_literature,S4:Table S2:463,408590,synonym_exact_authority,408590
+Panicum xanthophysum,A.Gray,C3,species_literature,S4:Table S2:464,408592,synonym_exact_authority,408592
+Panicum xerophilum,(Hillebr.) Hitchcock,C4,species_literature,S4:Table S2:465,430909,accepted_exact_authority,430909
+Panicum yavitaense,Swallen,C3,species_literature,S4:Table S2:466,474603,synonym_exact_authority,474603
+Panicum zambesiense,S.A. Renvoize,C4,species_direct_measurement,S4:Table S2:467,430913,accepted_exact_authority_variant,430913
+Panicum ambongense,A. Camus,unknown,unresolved,S2:Sheet1:6,428145,synonym_exact_authority,428145
+Panicum amoenum,Balansa,unknown,unresolved,S2:Sheet1:7,427215,accepted_exact_authority,427215
+Panicum ankarense,A. Camus,unknown,unresolved,S2:Sheet1:8,427253,accepted_exact_authority,427253
+Panicum assumptionis,Stapf,unknown,unresolved,S2:Sheet1:9,427333,accepted_exact_authority,427333
+Panicum bambusiculme,Friis & Volle,unknown,unresolved,S2:Sheet1:10,427507,synonym_exact_authority_variant,427507
+Panicum bambusiusculum,Stapf,unknown,unresolved,S2:Sheet1:11,427387,accepted_exact_authority,427387
+Panicum bathiei,A. Camus,unknown,unresolved,S2:Sheet1:12,438293,synonym_exact_authority,438293
+Pseudolasiacis bathiei,(A. Camus) A.Camus (1945),unknown,unresolved,S2 synonym:Sheet1:12,438293,accepted_exact_authority_variant,438293
+Panicum bicuspidatum,A. Camus,unknown,unresolved,S2:Sheet1:13,430508,synonym_exact_authority,430508
+Panicum calcicola,A. Camus,unknown,unresolved,S2:Sheet1:14,486530,synonym_exact_authority,486530
+Panicum calocarpum,Berhaut,unknown,unresolved,S2:Sheet1:15,427572,accepted_exact_authority,427572
+Panicum capuronii,A. Camus,unknown,unresolved,S2:Sheet1:16,427614,accepted_exact_authority,427614
+Panicum danguyi,A. Camus,unknown,unresolved,S2:Sheet1:17,427965,accepted_exact_authority,427965
+Panicum dolichoadenotrichum,A. Camus,unknown,unresolved,S2:Sheet1:18,428139,accepted_exact_authority,428139
+Panicum dorsense,S.M. Phillips,unknown,unresolved,S2:Sheet1:19,428143,accepted_exact_authority,428143
+Panicum ephemerum,Renvoize,unknown,unresolved,S2:Sheet1:20,428219,accepted_exact_authority,428219
+Panicum flacourtii,A. Camus,unknown,unresolved,S2:Sheet1:21,428325,accepted_exact_authority,428325
+Panicum ikopense,A. Camus,unknown,unresolved,S2:Sheet1:22,427719,synonym_exact_authority,427719
+Panicum juniperinum,Nees.,unknown,unresolved,S2:Sheet1:23,429115,synonym_exact_authority,429115
+Panicum kasumense,Renvoize,unknown,unresolved,S2:Sheet1:24,428857,accepted_exact_authority,428857
+Panicum longiloreum,M.M. Rahman,unknown,unresolved,S2:Sheet1:25,429085,accepted_exact_authority,429085
+Panicum longivaginatum,H. St. John,unknown,unresolved,S2:Sheet1:26,429094,accepted_exact_authority,429094
+Panicum mananarense,A. Camus,unknown,unresolved,S2:Sheet1:27,423373,synonym_exact_authority,423373
+Panicum mandrarense,A. Camus,unknown,unresolved,S2:Sheet1:28,430866,synonym_exact_authority,430866
+Panicum manongarivense,A. Camus,unknown,unresolved,S2:Sheet1:29,429170,accepted_exact_authority,429170
+Panicum morombense,A. Camus,unknown,unresolved,S2:Sheet1:30,430866,synonym_exact_authority,430866
+Panicum muscicola,A. Camus,unknown,unresolved,S2:Sheet1:31,486530,synonym_exact_authority,486530
+Panicum neobathiei,A. Camus,unknown,unresolved,S2:Sheet1:32,429426,accepted_exact_authority,429426
+Panicum neohumbertii,A. Camus,unknown,unresolved,S2:Sheet1:33,429324,synonym_exact_authority,429324
+Panicum neoperrieri,A. Camus,unknown,unresolved,S2:Sheet1:34,438297,synonym_exact_authority,438297
+Panicum ihosyense,A.Camus (1934),unknown,unresolved,S2 synonym:Sheet1:34,438297,synonym_exact_authority_variant,438297
+Panicum neoperrieri,,unknown,unresolved,S2:Sheet1:35,438297,synonym_exact,438297
+Pseudolasiacis neoperrieri,(A. Camus) A.Camus (1945),unknown,unresolved,S2 synonym:Sheet1:35,438297,accepted_exact_authority_variant,438297
+Panicum neoperrieri,,unknown,unresolved,S2:Sheet1:36,438297,synonym_exact,438297
+Panicum nigromarginatum,Robyns,unknown,unresolved,S2:Sheet1:37,496122,synonym_exact_authority,496122
+Panicum oligoadenotrichum,A. Camus,unknown,unresolved,S2:Sheet1:38,429542,accepted_exact_authority,429542
+Panicum omega,Renvoize,unknown,unresolved,S2:Sheet1:39,496102,synonym_exact_authority,496102
+Panicum palackyanum,A. Camus,unknown,unresolved,S2:Sheet1:40,429613,accepted_exact_authority,429613
+Panicum palauense,Ohwi,unknown,unresolved,S2:Sheet1:41,429614,accepted_exact_authority,429614
+Panicum parapaurochaetium,A. Camus,unknown,unresolved,S2:Sheet1:42,429658,accepted_exact_authority,429658
+Panicum pearsonii,F. Bolus,unknown,unresolved,S2:Sheet1:43,429705,accepted_exact_authority,429705
+Panicum shinyangense,Renvoize,unknown,unresolved,S2:Sheet1:44,430374,accepted_exact_authority,430374
+Panicum smithii,M.M. Rahman,unknown,unresolved,S2:Sheet1:45,430393,accepted_exact_authority,430393
+Panicum socotranum,T.A. Cope,unknown,unresolved,S2:Sheet1:46,430397,accepted_exact_authority_variant,430397
+Panicum tsaratananense,A. Camus,unknown,unresolved,S2:Sheet1:47,427965,synonym_exact_authority,427965
+Panicum vohitrense,A. Camus,unknown,unresolved,S2:Sheet1:48,430867,accepted_exact_authority,430867
+Taeniorhachis repens,T.A. Cope,unknown,unresolved,S2:Sheet1:49,446243,accepted_exact_authority_variant,446243
+Veldkampia sagaingensis,Ibaragi & Kobay,unknown,unresolved,S2:Sheet1:50,475361,accepted_exact_authority_variant,475361
+Aristida longifolia,,C3,species_literature,Osborne et al. 2014 Table 1,394832,accepted_exact,394832
+Dregeochloa pumila,,C3,species_literature,Osborne et al. 2014 Table 1,410041,accepted_exact,410041
+Eragrostis walteri,,C3,species_literature,Osborne et al. 2014 Table 1,532405,synonym_exact,532405
+Neurachne alopecuroidea,,C3,species_literature,Osborne et al. 2014 Table 1 (printed as Neurachne alopecuroides); Christin et al. 2012 doi:10.1093/jxb/ers282,425807,accepted_exact,425807
+Neurachne annularis,,C3,species_literature,Osborne et al. 2014 Table 1,451627,accepted_exact,451627
+Neurachne lanigera,,C3,species_literature,Osborne et al. 2014 Table 1,425809,accepted_exact,425809
+Neurachne queenslandica,,C3,species_literature,Osborne et al. 2014 Table 1,425820,accepted_exact,425820
+Neurachne tenuifolia,,C3,species_literature,Osborne et al. 2014 Table 1,425821,accepted_exact,425821
+Steinchisma laxum,,C3,species_literature,Osborne et al. 2014 Table 1,444586,accepted_exact,444586
+Streptostachys lanciflora,,C3,species_literature,Osborne et al. 2014 Table 1,450972,accepted_exact,450972
+Streptostachys robusta,,C3,species_literature,Osborne et al. 2014 Table 1,530073,synonym_exact,530073
+Alloteropsis angusta,,C4,species_literature,Osborne et al. 2014 Table 1,391227,accepted_exact,391227
+Alloteropsis cimicina,,C4,species_literature,Osborne et al. 2014 Table 1,391228,accepted_exact,391228
+Alloteropsis paniculata,,C4,species_literature,Osborne et al. 2014 Table 1,391235,accepted_exact,391235
+Alloteropsis papillosa,,C4,species_literature,Osborne et al. 2014 Table 1,391236,accepted_exact,391236
+Neurachne munroi,,C4,species_literature,Osborne et al. 2014 Table 1,425816,accepted_exact,425816
+Paraneurachne muelleri,,C4,species_literature,Osborne et al. 2014 Table 1,425814,synonym_exact,425814
+Stipagrostis paradisea,,C4,species_literature,Osborne et al. 2014 Table 1,445982,accepted_exact,445982
+Streptostachys acuminata,,C4,species_literature,Osborne et al. 2014 Table 1,459376,synonym_exact,459376
+Streptostachys macrantha,,C4,species_literature,Osborne et al. 2014 Table 1,458725,synonym_exact,458725
+Streptostachys ramosa,,C4,species_literature,Osborne et al. 2014 Table 1,458726,synonym_exact,458726
+Streptostachys rigidifolia,,C4,species_literature,Osborne et al. 2014 Table 1,463118,synonym_exact,463118
+Neurachne minor,,intermediate,species_literature,Osborne et al. 2014 Table 1,425811,accepted_exact,425811
+Steinchisma cupreum,,intermediate,species_literature,Osborne et al. 2014 Table 1,444580,accepted_exact,444580
+Steinchisma decipiens,,intermediate,species_literature,Osborne et al. 2014 Table 1,444581,accepted_exact,444581
+Steinchisma exiguiflorum,,intermediate,species_literature,Osborne et al. 2014 Table 1,444583,accepted_exact,444583
+Steinchisma hians,,intermediate,species_literature,Osborne et al. 2014 Table 1,444584,accepted_exact,444584
+Steinchisma spathellosum,,intermediate,species_literature,Osborne et al. 2014 Table 1,444587,accepted_exact,444587
+Steinchisma stenophyllum,,intermediate,species_literature,Osborne et al. 2014 Table 1,444588,accepted_exact,444588
+Dregeochloa calviniensis,,unknown,unresolved,Osborne et al. 2014 Table 1,410040,accepted_exact,410040
+Homolepis aturensis,,unknown,unresolved,Osborne et al. 2014 Table 1,419153,accepted_exact,419153
+Panicum ruspolii,,unknown,unresolved,Osborne et al. 2014 Table 1,430173,accepted_exact,430173
+Streptostachys asperifolia,,unknown,unresolved,Osborne et al. 2014 Table 1,446088,accepted_exact,446088
+Alloteropsis semialata,,variable,species_literature,Osborne et al. 2014 Table 1,391238,accepted_exact,391238
+Neurachne annularis,,intermediate,species_literature,Plant Physiology doi:10.1093/plphys/kiae424 Figure 1 (proto-Kranz),451627,accepted_exact,451627
+Neurachne lanigera,,intermediate,species_literature,Plant Physiology doi:10.1093/plphys/kiae424 Figure 1 (C2-like),425809,accepted_exact,425809
+Acostia gracilis,,C4,species_direct_measurement,S1:2,387362,accepted_exact,387362
+Chaetobromus involucratus,,C3,species_direct_measurement,S1:4|5|6,404201,accepted_exact,404201
+Lophopogon tridentatus,,C4,species_direct_measurement,S1:8|9|10,423001,accepted_exact,423001
+Panicum acrotrichum,,C3,species_direct_measurement,S1:12,3319915,synonym_exact,3319915
+Panicum ambositrense,,C3,species_direct_measurement,S1:13,427208,accepted_exact,427208
+Panicum anabaptistum,,C4,species_direct_measurement,S1:14,427228,accepted_exact,427228
+Panicum bechuanense,,C4,species_direct_measurement,S1:15,427410,accepted_exact,427410
+Panicum bombycinum,,C4,species_direct_measurement,S1:16,427473,accepted_exact,427473
+Panicum bullockii,,C3,species_direct_measurement,S1:17,496138,synonym_exact,496138
+Panicum callosum,,C4,species_direct_measurement,S1:18,427571,accepted_exact,427571
+Panicum carneovaginatum,,C4,species_direct_measurement,S1:19,427626,accepted_exact,427626
+Panicum chambeshii,,C3,species_direct_measurement,S1:20,427669,accepted_exact,427669
+Panicum chillagoanum,,C4,species_direct_measurement,S1:21,427677,accepted_exact,427677
+Panicum cinctum,,C4,species_direct_measurement,S1:22,427719,accepted_exact,427719
+Panicum claytonii,,C3,species_direct_measurement,S1:23,496137,synonym_exact,496137
+Panicum congoense,,C4,species_direct_measurement,S1:25,427817,accepted_exact,427817
+Panicum dewinteri,,C3,species_direct_measurement,S1:28,428031,accepted_exact,428031
+Panicum dinklagei,,C3,species_direct_measurement,S1:29,474625,synonym_exact,474625
+Panicum eikii,,C3,species_direct_measurement,S1:30,,no_match,
+Panicum elegantissimum,,C4,species_direct_measurement,S1:31,428190,accepted_exact,428190
+Panicum filifolium,,C3,species_direct_measurement,S1:32,474623,synonym_exact,474623
+Panicum flacciflorum,,C3,species_direct_measurement,S1:34,496136,synonym_exact,496136
+Panicum glanduliferum,,C3,species_direct_measurement,S1:35,496134,synonym_exact,496134
+Panicum glandulopaniculatum,,C3,species_direct_measurement,S1:36,428449,accepted_exact,428449
+Panicum glaucocladum,,C3,species_direct_measurement,S1:37,474693,synonym_exact,474693
+Panicum graciliflorum,,C4,species_direct_measurement,S1:38,428507,accepted_exact,428507
+Panicum graniflorum,,C4,species_direct_measurement,S1:39,428519,accepted_exact,428519
+Panicum habrothrix,,C3,species_direct_measurement,S1:40,496121,synonym_exact,496121
+Panicum hanningtonii,,C4,species_direct_measurement,S1:41,428559,accepted_exact,428559
+Panicum hapocaulos,,C4,species_direct_measurement,S1:42,,no_match,
+Panicum hayatae,,C3,species_direct_measurement,S1:43,428566,accepted_exact,428566
+Panicum hemitomum,,C3,species_direct_measurement,S1:44,,no_match,
+Panicum homblei,,C3,species_direct_measurement,S1:45,428662,accepted_exact,428662
+Panicum hubbardii,,C4,species_direct_measurement,S1:46,3304294,synonym_exact,3304294
+Panicum humidorum,,C3,species_direct_measurement,S1:47,428684,accepted_exact,428684
+Panicum inaequilatum,,C3,species_direct_measurement,S1:48,3319884,synonym_exact,3319884
+Panicum incisum,,C3,species_direct_measurement,S1:49,428738,accepted_exact,428738
+Panicum incomtum,,C3,species_direct_measurement,S1:50,428740,accepted_exact,428740
+Panicum khasianum,,C3,species_direct_measurement,S1:52,428866,accepted_exact,428866
+Panicum konaense,,C4,species_direct_measurement,S1:53,428883,accepted_exact,428883
+Panicum latzii,,C4,species_direct_measurement,S1:54,428970,accepted_exact,428970
+Panicum leptolomoides,,C3,species_direct_measurement,S1:55,438295,synonym_exact,438295
+Panicum lineale,,C4,species_direct_measurement,S1:56,429044,accepted_exact,429044
+Panicum luridum,,C4,species_direct_measurement,S1:57,429105,accepted_exact,429105
+Panicum madipirense,,C4,species_direct_measurement,S1:58,429143,accepted_exact,429143
+Panicum mapalense,,C3,species_direct_measurement,S1:60,429171,accepted_exact,429171
+Panicum margaritiferum,,C3,species_direct_measurement,S1:61,474687,synonym_exact,474687
+Panicum massaiense,,C4,species_direct_measurement,S1:62,429187,accepted_exact,429187
+Panicum merkeri,,C4,species_direct_measurement,S1:63,429241,accepted_exact,429241
+Panicum mlahiense,,C4,species_direct_measurement,S1:64,429326,accepted_exact,429326
+Panicum nigerense,,C4,species_direct_measurement,S1:65,429446,accepted_exact,429446
+Panicum niihauense,,C4,species_direct_measurement,S1:66,429453,accepted_exact,429453
+Walwhalleya pungens,,C3,species_direct_measurement,S1:67,450990,accepted_exact,450990
+Panicum notatum,,C3,species_direct_measurement,S1:68,429489,accepted_exact,429489
+Panicum nudiflorum,,C3,species_direct_measurement,S1:69,429499,accepted_exact,429499
+Panicum nymphoides,,C3,species_direct_measurement,S1:70,429513,accepted_exact,429513
+Panicum paianum,,C4,species_direct_measurement,S1:71,429611,accepted_exact,429611
+Panicum paucinode,,C4,species_direct_measurement,S1:72,429698,accepted_exact,429698
+Panicum peteri,,C3,species_direct_measurement,S1:74,496106,synonym_exact,496106
+Panicum phioniclados,,C4,species_direct_measurement,S1:76,,no_match,
+Panicum phragmitidoides,,C4,species_direct_measurement,S1:77,,no_match,
+Panicum pilgeri,,C4,species_direct_measurement,S1:78,429787,accepted_exact,429787
+Panicum pleianthum,,C3,species_direct_measurement,S1:79,429826,accepted_exact,429826
+Panicum poaeoides,,C4,species_direct_measurement,S1:80,,no_match,
+Panicum pole-evansii,,C3,species_direct_measurement,S1:81,496104,synonym_exact,496104
+Panicum praealtum,,C3,species_direct_measurement,S1:82,474605,synonym_exact,474605
+Panicum pseudoracemosum,,C3,species_direct_measurement,S1:83,429954,accepted_exact,429954
+Panicum pseudowoeltzkowii,,C4,species_direct_measurement,S1:84,430866,synonym_exact,430866
+Panicum ramosius,,C4,species_direct_measurement,S1:85,430035,accepted_exact,430035
+Panicum rigidum,,C4,species_direct_measurement,S1:86,430115,accepted_exact,430115
+Panicum robustum,,C4,species_direct_measurement,S1:87,430634,synonym_exact,430634
+Panicum sabiense,,C4,species_direct_measurement,S1:89,430654,synonym_exact,430654
+Panicum sadinii,,C3,species_direct_measurement,S1:90,496105,synonym_exact,496105
+Panicum santa-luciense,,C3,species_direct_measurement,S1:91,,no_match,
+Panicum sarmentosum,,C3,species_direct_measurement,S1:92,430236,accepted_exact,430236
+Panicum silvestre,,C3,species_direct_measurement,S1:93,464104,accepted_exact,464104
+Panicum sparsicomum,,C3,species_direct_measurement,S1:94,430408,accepted_exact,430408
+Panicum spongiosum,,C3,species_direct_measurement,S1:95,430443,accepted_exact,430443
+Panicum strictissimum,,C3,species_direct_measurement,S1:96,472372,synonym_exact,472372
+Panicum subtilissimum,,C3,species_direct_measurement,S1:97,430541,accepted_exact,430541
+Panicum sumatrense,,C4,species_direct_measurement,S1:98,430558,accepted_exact,430558
+Panicum vatovae,,C3,species_direct_measurement,S1:99,430763,accepted_exact,430763
+Panicum wiehei,,C3,species_direct_measurement,S1:101,3319872,synonym_exact,3319872
+Panicum zambesiense,,C4,species_direct_measurement,S1:102,430913,accepted_exact,430913
+Stipagrostis paradisea,,C4,species_direct_measurement,S1:104,445982,accepted_exact,445982
+Thedachloa annua,,C4,species_direct_measurement,S1:106,446377,accepted_exact,446377
+Brachiaria fragrans,,C3,species_literature,Yogadasan et al. 2023 Table S1,3331135,synonym_exact,3331135
+Brachiaria fragrans,,C4,species_taxonomic_inference,Taxonome C3/C4 discrepancy,3331135,synonym_exact,3331135

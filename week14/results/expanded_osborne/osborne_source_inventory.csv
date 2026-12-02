@@ -1,0 +1,7 @@
+source_file,source,acquisition,label,bytes,sha256,actual_format,parsed_rows,worksheet,rows,columns,merged_ranges
+nph12942-sup-0001-methodss1.doc,https://doi.org/10.1111/nph.12942,user_supplied_local,methodsS1,57856,7ee413ea3309b0c371fbccbec252b5029efb614915b72e882f76efe8c2e1e013,OLE Word binary,,,,,
+nph12942-sup-0002-notess1.docx,https://doi.org/10.1111/nph.12942,user_supplied_local,notesS1,37386,016e202476bd1ddd7bdcda6016f1c6df863bfc539d4cbe8c8e954f77fa8c4ab4,OOXML Word package,,,,,
+nph12942-sup-0003-tables1.doc,https://doi.org/10.1111/nph.12942,user_supplied_local,tableS1,97280,f89a9240d97271e00362ac09858a614c0ada3000342feef6ffc589b58a1cfe89,OLE Word binary,100,,,,
+nph12942-sup-0004-tables2.xls,https://doi.org/10.1111/nph.12942,user_supplied_local,tableS2,32256,ad01c6363c5eb225e04db8f64e178766e799ec358f51f3b24554084b18392f24,OLE/BIFF Excel workbook,45,Sheet1,50,5,0
+nph12942-sup-0005-tables3.xls,https://doi.org/10.1111/nph.12942,user_supplied_local,tableS3,181248,3b0f5196553059dd6f2d457875aeeaa09a4ba8db483a54276b1584398a478586,OLE/BIFF Excel workbook,708,Table S1,716,5,0
+nph12942-sup-0006-tables4.xls,https://doi.org/10.1111/nph.12942,user_supplied_local,tableS4,90624,c080258df97f6c48cab9a5cac5a63ea09f20475d8bad6b72ffef507229dd1d76,OLE/BIFF Excel workbook,463,Table S2,467,7,0

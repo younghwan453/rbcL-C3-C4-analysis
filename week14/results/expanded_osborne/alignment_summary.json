@@ -1,0 +1,73 @@
+{
+  "alignment": {
+    "species": 1363,
+    "unique_proteins_with_maize_reference": 508,
+    "protein_columns": 507,
+    "cds_columns": 1521,
+    "conserved_full_coverage_columns": 338,
+    "variable_columns": 153,
+    "reference_sites": {
+      "baseline": {
+        "149_C3_A": 0,
+        "149_C4_A": 0,
+        "309_C3_I": 1,
+        "309_C4_I": 203
+      },
+      "expanded": [
+        {
+          "alignment_column": 157,
+          "maize_position": 149,
+          "spinach_position": 149,
+          "residue": "A",
+          "c3_count": 0,
+          "c3_n": 793,
+          "c3_fraction": 0.0,
+          "c4_count": 0,
+          "c4_n": 570,
+          "c4_fraction": 0.0,
+          "delta_c4_minus_c3": 0.0,
+          "alignment_coverage": 1.0
+        },
+        {
+          "alignment_column": 317,
+          "maize_position": 309,
+          "spinach_position": 309,
+          "residue": "I",
+          "c3_count": 1,
+          "c3_n": 793,
+          "c3_fraction": 0.0012610340479192938,
+          "c4_count": 259,
+          "c4_n": 570,
+          "c4_fraction": 0.4543859649122807,
+          "delta_c4_minus_c3": 0.45312493086436145,
+          "alignment_coverage": 1.0
+        }
+      ]
+    }
+  },
+  "nuclear_tree": {
+    "published_tree_tips": 1153,
+    "matched_species": 454,
+    "matched_counts": {
+      "C3": 221,
+      "C4": 233
+    },
+    "pair_summary": [
+      {
+        "scope": "Poaceae",
+        "n_independent_tip_pairs": 3,
+        "mean_paired_c4_minus_c3_gc_pp": -0.32669971754392196
+      },
+      {
+        "scope": "PACMAD",
+        "n_independent_tip_pairs": 3,
+        "mean_paired_c4_minus_c3_gc_pp": -0.32669971754392196
+      },
+      {
+        "scope": "Panicoideae",
+        "n_independent_tip_pairs": 1,
+        "mean_paired_c4_minus_c3_gc_pp": -0.06973500697350232
+      }
+    ]
+  }
+}

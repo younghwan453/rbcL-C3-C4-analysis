@@ -1,0 +1,7 @@
+wcvp_id,accepted_name,historical_membership,historical_ids,historical_names,photosynthesis_type,evidence_level,evidence_sources,classification_reason
+412552,Eragrostis ferruginea,True,Kew2013:8953|Kew2013:3303,Eragrostis ferruginea|Poa orientalis,conflict,unresolved,S3:Table S1:239|S3:Table S1:511,current species includes conflicting or unresolved historical names
+451627,Neurachne annularis,True,Kew2013:7730,Neurachne annularis,conflict,unresolved,Osborne et al. 2014 Table 1=C3(species_literature)|Plant Physiology doi:10.1093/plphys/kiae424 Figure 1 (proto-Kranz)=intermediate(species_literature),
+425809,Neurachne lanigera,True,Kew2013:2139,Neurachne lanigera,conflict,unresolved,Osborne et al. 2014 Table 1=C3(species_literature)|Plant Physiology doi:10.1093/plphys/kiae424 Figure 1 (C2-like)=intermediate(species_literature),
+430654,Panicum trichoides,True,Kew2013:1962|Kew2013:11825,Panicum sabiense|Panicum trichoides,conflict,unresolved,S1:89=C4(species_direct_measurement)|S4:Table S2:378=C4(species_direct_measurement)|S4:Table S2:440=C3(species_literature),
+3331129,Urochloa bemarivensis,True,Kew2013:9263|Kew2013:2469,Acroceras parvulum|Brachiaria bemarivensis,conflict,unresolved,S3:Table S1:14|S3:Table S1:97,current species includes conflicting or unresolved historical names
+3331135,Urochloa fragrans,True,Kew2013:4414,Brachiaria fragrans,conflict,unresolved,Taxonome C3/C4 discrepancy=C4(species_taxonomic_inference)|Yogadasan et al. 2023 Table S1=C3(species_literature)|crosscheck pending=unknown(unresolved),

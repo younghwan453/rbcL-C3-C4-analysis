@@ -1,0 +1,47 @@
+{
+  "accession_records": 20871,
+  "accession_status": {
+    "excluded": 14239,
+    "validated": 6632
+  },
+  "unmapped_validated_accessions": 234,
+  "historical_coverage_unique_wcvp_species": {
+    "sequence_not_found": 7037,
+    "partial_sequence_only": 1731,
+    "validation_failed": 41,
+    "complete_cds_available": 1371
+  },
+  "historical_search_unique_wcvp_species": 10180,
+  "target_search_status": {
+    "completed": 8914
+  },
+  "historical_unresolved_taxonomy_names": 865,
+  "dataset_b": {
+    "C3": 793,
+    "C4": 570
+  },
+  "dataset_c": {
+    "C4": 16,
+    "C3": 14
+  },
+  "dataset_e": {
+    "C3": 795,
+    "C4": 571
+  },
+  "dataset_d_species": 1731,
+  "dataset_d_fragment_records": 4563,
+  "source_quality_review": {
+    "reviewed": 476,
+    "eligible_as_cds": 471,
+    "dataset_b_without_review": 1259
+  },
+  "cache_only_eligible_dataset_b": 1363,
+  "distinct_CDS_in_dataset_b": 843,
+  "baseline_comparison": {
+    "baseline_total": 1003,
+    "added": 360,
+    "removed": 0,
+    "representative_changes": 4,
+    "retained_type_changes": 0
+  }
+}

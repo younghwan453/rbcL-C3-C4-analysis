@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "species": 1363,
+  "historical_names": 11289,
+  "dataset_b_counts": {
+    "C3": 793,
+    "C4": 570
+  },
+  "checks": [
+    "unique species IDs",
+    "translation and gap projection for every species",
+    "independent GC recalculation",
+    "population and baseline reconciliation",
+    "PNG resolution"
+  ],
+  "png_300_dpi": [
+    "01_selection_flow.png",
+    "02_type_counts.png",
+    "03_subfamily_distribution.png",
+    "04_baseline_sample_sizes.png",
+    "05_gc_distribution.png",
+    "06_gc_by_codon_position.png",
+    "07_gc_violin.png",
+    "08_amino_acid_heatmap.png",
+    "09_rscu_heatmap.png",
+    "10_reference_residue_frequencies.png",
+    "11_baseline_expanded_effect.png",
+    "12_ncbi_coverage.png",
+    "13_evidence_sensitivity.png"
+  ],
+  "tests": {
+    "PASS": 55,
+    "FAIL": 0,
+    "NOT RUN": 0,
+    "preexisting": 37,
+    "added": 18
+  },
+  "original_supplements_sha256_rechecked": 6,
+  "baseline_and_pilot_unchanged": true
+}

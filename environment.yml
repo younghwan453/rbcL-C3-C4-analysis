@@ -13,3 +13,6 @@ dependencies:
   - statsmodels=0.15.0
   - jupyterlab=4.6.6
 # 외부 정렬기 MUSCLE 5.3.win64 설치 방법은 README.md 참조.
+
+  - xlrd=2.0.2
+  - olefile=0.47

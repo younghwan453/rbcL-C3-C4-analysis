@@ -1,0 +1,65 @@
+{
+  "counts": {
+    "archive_rows": 12206,
+    "binomial_rows": 12070,
+    "binomial_synonym_mentions": 33284,
+    "historical_status_flag": 554,
+    "historical_hybrid_flag": 235,
+    "infraspecific_rows": 136,
+    "qualified_binomial_rows": 11289,
+    "qualified_unique_binomials": 11289,
+    "historical_rows": 11289,
+    "current_poaceae_wcvp_accepted": 12484,
+    "linked_unique_wcvp_species": 10180,
+    "wcvp_linked_historical_names": 10424
+  },
+  "historical_match_status": {
+    "accepted_exact_authority_variant": 1616,
+    "accepted_exact_authority": 5327,
+    "accepted_exact": 1493,
+    "synonym_exact": 520,
+    "synonym_exact_authority": 1198,
+    "multiple_candidates": 563,
+    "historical_synonym_authority": 92,
+    "no_match": 227,
+    "historical_synonym_only": 75,
+    "synonym_exact_authority_variant": 178
+  },
+  "historical_traits": {
+    "C3": 6536,
+    "C4": 4691,
+    "variable": 1,
+    "conflict": 5,
+    "unknown": 49,
+    "intermediate": 7
+  },
+  "wcvp_linked_historical_traits": {
+    "C4": 4299,
+    "C3": 5833,
+    "unknown": 36,
+    "variable": 1,
+    "conflict": 6,
+    "intermediate": 5
+  },
+  "prior_mapping": {
+    "species_match": 9401,
+    "ambiguous_wcvp": 1494,
+    "historical_synonym_only_review": 167,
+    "flagged_historical_name": 786,
+    "unmatched_wcvp": 228,
+    "infraspecific_only": 130
+  },
+  "prior_linked_wcvp_species": 9225,
+  "prior_type_counts": {
+    "C4": 3893,
+    "C3": 5279
+  },
+  "supplemental_historical_name_review_rows": 1,
+  "normalized_unique_names": {
+    "S1_species": 96,
+    "S1_sampled_taxa": 100,
+    "S2_species": 43,
+    "S3_genera": 708,
+    "S4_species": 463
+  }
+}

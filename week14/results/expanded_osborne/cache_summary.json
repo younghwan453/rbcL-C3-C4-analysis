@@ -1,0 +1,9 @@
+{
+  "batches": 393,
+  "compressed_bytes": 759155698,
+  "accessions": 19610,
+  "status": {
+    "excluded": 12978,
+    "validated": 6632
+  }
+}

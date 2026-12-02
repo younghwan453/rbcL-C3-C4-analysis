@@ -70,7 +70,7 @@ Soreng 분류와 GrassBase 종·속·족·아과 표를 WCVP 학명으로 교차
 
 ## 재현 명령
 
-Python 3.13.18과 Biopython 1.88인 rbcL 환경에서 아래 명령을 실행한다. XLS 검사에는 이 환경에 현재 없는 `xlrd`가 필요하다. `inspect`에는 다운로드 또는 전달받은 파일을 지정한다.
+아래는 이전 실행에 사용한 명령이다. 보충자료 6개가 확보된 상태에서는 2026-12-02 보고서의 로컬 입력 실행 순서를 사용한다.
 
 ```powershell
 python scripts/week14_sources.py download
@@ -84,3 +84,7 @@ python -m unittest discover -s tests
 ## 2026-12-01 후속 작업
 
 [후속 실행 보고서](continuation_2026-12-01.md)에 복구한 Taxonome 원본, WCVP 대조, 후속 논문 교차검증 및 정렬 결과를 기록했다.
+
+## 2026-12-02 확장 분석
+
+[확장 보고서](continuation_2026-12-02.md)에 Table S1–S4, 역사적 모집단 및 현대 WCVP 연결, NCBI 검색 범위, 기존 1,003종과 비교 결과를 기록했다. [결과 폴더](results/expanded_osborne/)에 Dataset A–E, 선정·제외 감사표, 정렬과 300 dpi 그림을 저장했다.
